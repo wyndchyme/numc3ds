@@ -20,6 +20,18 @@ constexpr char NUMC3DS_SKIN_PACK_NAME[] = "Custom Skins";
 
 enum { SKIN_MODEL_REGULAR = 0, SKIN_MODEL_SLIM = 1, SKIN_MODEL_CUSTOM_3D = 2 };
 
+/* Server capes ride on the PlayerList skin data: skin pixels, then SKIN_CAPE_MARKER, then a 64x32 RGBA cape.
+   Servers only send this to clients that log in with "NuMC3DSCapes":true (older builds reject the length). */
+enum : u32 {
+    SKIN_CAPE_WIDTH = 64u,
+    SKIN_CAPE_HEIGHT = 32u,
+    SKIN_CAPE_RGBA_LENGTH = SKIN_CAPE_WIDTH * SKIN_CAPE_HEIGHT * 4u,
+    SKIN_CAPE_MARKER_LENGTH = 4u,
+    /* the player model's second geometry: SkinInfo::setSkinId builds the cape part from it */
+    SKIN_CAPE_GEOMETRY_KEY = 0x9963E573u,
+};
+inline constexpr char SKIN_CAPE_MARKER[SKIN_CAPE_MARKER_LENGTH + 1] = "NuCp";
+
 struct CustomSkinEntry {
     char name[48];
     char texture_path[96];

@@ -171,7 +171,7 @@ static int read_client_data(const ConnectionRequestView *request, LoginIdentity 
             }
         }
         if (!remote_skin_service_register(identity->uuid, skin_id, rgba, rgba_length, geometry_name, geometry_bytes,
-                                          geometry_length, registered, sizeof(registered))) {
+                                          geometry_length, nullptr, 0, registered, sizeof(registered))) {
             goto cleanup;
         }
         reinterpret_cast<void (*)(void *, const char *, u32 *)>(SEAM_StrCtor)(&identity->skin_id, registered, &scratch);
