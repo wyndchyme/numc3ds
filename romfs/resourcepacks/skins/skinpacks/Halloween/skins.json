@@ -1,0 +1,102 @@
+{
+  "serialize_name": "Halloween",
+  "localization_name": "skinpack.Halloween",
+  "skins": [
+    {
+      "localization_name": "skin.Halloween.CowCostume",
+      "geometry": "geometry.Halloween.CowCostume",
+      "texture": "CowCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.CreeperCostume",
+      "geometry": "geometry.Halloween.CreeperCostume",
+      "texture": "CreeperCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.EndermanCostume",
+      "geometry": "geometry.Halloween.EndermanCostume",
+      "texture": "EndermanCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.GhastCostume",
+      "geometry": "geometry.Halloween.GhastCostume",
+      "texture": "GhastCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.Halloween",
+      "geometry": "geometry.Halloween.CowCostume",
+      "texture": "Halloween.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.IronGolemCostume",
+      "geometry": "geometry.Halloween.IronGolemCostume",
+      "texture": "IronGolemCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.MooshroomCostume",
+      "geometry": "geometry.Halloween.MooshroomCostume",
+      "texture": "MooshroomCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.OcelotCostume",
+      "geometry": "geometry.Halloween.OcelotCostume",
+      "texture": "OcelotCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.PigCostume",
+      "geometry": "geometry.Halloween.PigCostume",
+      "texture": "PigCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.PinkSheepCostume",
+      "geometry": "geometry.Halloween.PinkSheepCostume",
+      "texture": "PinkSheepCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.RainbowSheepCostume",
+      "geometry": "geometry.Halloween.RainbowSheepCostume",
+      "texture": "RainbowSheepCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.SkeletonCostume",
+      "geometry": "geometry.Halloween.SkeletonCostume",
+      "texture": "SkeletonCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.SnowGolemCostume",
+      "geometry": "geometry.Halloween.SnowGolemCostume",
+      "texture": "SnowGolemCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.SpiderCostume",
+      "geometry": "geometry.Halloween.SpiderCostume",
+      "texture": "SpiderCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.ZombieCostume",
+      "geometry": "geometry.Halloween.ZombieCostume",
+      "texture": "ZombieCostume.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Halloween.ZombiePigmanCostume",
+      "geometry": "geometry.Halloween.ZombiePigmanCostume",
+      "texture": "ZombiePigmanCostume.3dst",
+      "type": "free"
+    }
+  ]
+}

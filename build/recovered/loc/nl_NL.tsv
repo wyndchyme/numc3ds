@@ -1,0 +1,50 @@
+# Entries present in the 2026-11-16 release but not produced by romfs/loc + message TSVs.
+# key hash	text
+#0c18d3c7	Fraaie bladeren
+#0ed5fef9	%s segmenten
+#1b9ecbe6	Fraai
+#246bf91c	Snel
+#353f211b	Sluit websocket-verbinding indien aanwezig.
+#35c81cd8	Hulpbronpakketten worden van onder naar boven toegepast. Dit betekent dat als iets in twee Gedragpakketten zit, het middel uit het hogere pakket voorrang krijgt. Deze pakketten in jouw wereld worden bovenop je algemene pakket(ten) toegepast.
+#37f6e331	De opgegeven protocolversie komt niet overeen met de protocolversie van Minecraft
+#39a40034	Verbruik:
+#39fb8137	Ongeldige salt verstrekt. 16 bytes verwacht vóór base 64-codering.
+#39fc8078	Geeft als resultaat de naam van de lokale speler.
+#3cce5a1b	Actieve pakketten
+#422805db	Er wordt momenteel een andere verbindingsaanvraag uitgevoerd
+#44a3f7b8	Hulpbronpakketten
+#45225388	Kan geen verbinding maken met server: %1$s
+#48b3bece	Wolken
+#4a6d9956	Mipmap-niveaus
+#4f14dcf8	Je kunt deze bewerken in Instellingen.
+#5de8afe3	Ongeldige openbare sleutel verstrekt. Sleutel van 120 byte verwacht na PEM-formattering.
+#5fe8bb98	Renderafstand
+#65c6bd64	Er is een probleem opgetreden bij het downloaden of toepassen van hulpbronpakket.
+#68471d18	Geavanceerde video-instellingen weergeven
+#7b0d3e16	Lichaam ontbreekt of is misvormd
+#7f9fc323	Extern
+#8003918b	Spelers moeten hulpbronpakketten accepteren
+#85c400e3	Beschikbare pakketten
+#86ec1f82	%s fluistert je toe: %s
+#9b7a755b	Vloeiende verlichting
+#9c1a4af7	Afhankelijkheden ontbreken
+#9f7303ed	Dit pakket is een vereiste afhankelijkheid van een ander pakket dat momenteel is toegepast.
+#a40731e2	Probeert een verbinding te maken met de websocket-server via de opgegeven URL
+#a6763066	Verbruik: %1$s
+#af40a8d5	Ongeldig aanvraagtype
+#ba469a44	Je bent geteleporteerd naar %1$s
+#bfe59ea1	Kan de inventaris van %1$s niet wissen
+#c282dc99	Kan pakket niet parseren. Klik om fouten weer te geven.
+#c702bb80	Spelmodus '%1$s' is ongeldig
+#cf7c00d1	[%s] %s
+#d2a5c95a	%s: %s
+#d36430d3	Verbinding gemaakt met: %1$s
+#d467b027	Weer
+#daee18a8	DevConsole
+#e38a73c2	Renderafstand deeltjes
+#ec936271	UIT
+#ecba18bf	Er ontbreken een of meer afhankelijkheden voor dit pakket. Wil je het toch toepassen?
+#f40e68db	Vereiste afhankelijkheid
+#f42c74d3	Speler %s is te ver weg om het geluid te horen
+#f8417221	Xbox Live-achievements zijn alleen beschikbaar met de instelling Overlevingsmodus met cheats uit.  Als je doorgaat, verdient niemand ooit meer achievements in deze wereld, zelfs als je teruggaat voor je begint te spelen.
+#f8c6c3d7	Globale hulpbronnen

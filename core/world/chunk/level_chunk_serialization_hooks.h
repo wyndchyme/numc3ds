@@ -1,0 +1,6 @@
+#ifndef NUMC3DS_LEVEL_CHUNK_SERIALIZATION_HOOKS_H
+#define NUMC3DS_LEVEL_CHUNK_SERIALIZATION_HOOKS_H
+
+int level_chunk_serialization_install_hooks();
+
+#endif

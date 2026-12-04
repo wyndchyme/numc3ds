@@ -1,0 +1,40 @@
+options.controllerLayout	搖桿配置
+controls.reset	重置
+controllerLayoutScreen.resetAllBindings	重設所有按鈕
+controllerLayoutScreen.confirmation.reset	要將所有按鈕初始化嗎？
+controllerLayoutScreen.unassigned	未指派
+controllerLayoutScreen.cancel	取消
+controllerLayoutScreen.activeBindingNameFormat	> %s <
+container.crafting	合成
+key.jump	跳躍/往上飛
+key.drop	丟棄物品
+key.attack	攻擊/破壞
+key.use	使用物品/放置方塊
+key.inventory	物品欄
+key.cycleItemLeft	向左選擇物品
+key.cycleItemRight	向右選擇物品
+key.togglePerspective	切換視角
+key.sneak	潛行/往下飛
+key.pause	暫停
+key.flyUpSlow	緩慢向上飛
+key.flyDownSlow	緩慢向下飛
+key.mobEffects	生物特效
+key.chat	開啟聊天視窗
+key.forward	往前
+key.back	後退
+key.left	往左
+key.right	往右
+controller.button.a	A
+controller.button.b	B
+controller.button.x	X
+controller.button.y	Y
+controller.button.l	L
+controller.button.r	R
+controller.button.zl	ZL
+controller.button.zr	ZR
+controller.button.start	START
+controller.button.select	SELECT
+controller.button.up	十字鍵 上
+controller.button.down	十字鍵 下
+controller.button.left	十字鍵 左
+controller.button.right	十字鍵 右

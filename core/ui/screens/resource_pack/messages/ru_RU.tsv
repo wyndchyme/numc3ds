@@ -1,0 +1,9 @@
+progressScreen.dialog.title.resourcePack	Загрузить наборы ресурсов для мира?
+progressScreen.dialog.message.resourcePackOptional	В этом мире используются наборы ресурсов. Вы хотите загрузить их перед подключением?
+progressScreen.dialog.message.resourcePackRequired	В этом мире используются наборы ресурсов, которые необходимо загрузить для подключения. Хотите загрузить их и подключиться?
+disconnectionScreen.resourcePack	Ошибка загрузки и применения набора ресурсов.
+progressScreen.title.downloading	Загрузка наборов %1
+progressScreen.title.applyingPacks	Набор синхронизируется с сервером...
+progressScreen.message.initializingDownload	Инициализация загрузки
+progressScreen.message.downloadingContent	Загрузка данных
+progressScreen.message.copyingPacks	Сохранение наборов ресурсов для мира

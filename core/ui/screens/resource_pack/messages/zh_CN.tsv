@@ -1,0 +1,9 @@
+progressScreen.dialog.title.resourcePack	下载世界资源包？
+progressScreen.dialog.message.resourcePackOptional	此世界已应用资源包。您要在加入前下载吗？
+progressScreen.dialog.message.resourcePackRequired	此世界已应用资源包，您必须下载才能加入。您要下载并加入吗？
+disconnectionScreen.resourcePack	下载或应用资源包时遇到问题。
+progressScreen.title.downloading	正在下载资源包 %1
+progressScreen.title.applyingPacks	正在与服务器同步资源包...
+progressScreen.message.initializingDownload	正在初始化下载
+progressScreen.message.downloadingContent	正在下载内容
+progressScreen.message.copyingPacks	保存世界资源包中

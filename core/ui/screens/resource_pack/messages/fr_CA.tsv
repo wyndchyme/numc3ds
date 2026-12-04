@@ -1,0 +1,9 @@
+progressScreen.dialog.title.resourcePack	Télécharger les packs de ressources du monde ?
+progressScreen.dialog.message.resourcePackOptional	Ce monde comporte des packs de ressources. Voulez-vous les télécharger avant d'y accéder ?
+progressScreen.dialog.message.resourcePackRequired	Ce monde comporte des packs de ressources que vous devez télécharger avant d'y accéder. Voulez-vous les télécharger pour accéder à ce monde ?
+disconnectionScreen.resourcePack	Nous avons rencontré un problème lors du téléchargement ou l'application du pack de ressources.
+progressScreen.title.downloading	Téléchargement des packs %1
+progressScreen.title.applyingPacks	Synchronisation du pack avec le serveur…
+progressScreen.message.initializingDownload	Début du téléchargement
+progressScreen.message.downloadingContent	Téléchargement du contenu
+progressScreen.message.copyingPacks	Sauvegarde des packs de ressources du monde

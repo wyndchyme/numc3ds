@@ -1,0 +1,42 @@
+disconnectionScreen.resourcePack	Ошибка загрузки и применения набора ресурсов. #
+menu.resourcepacks	Наборы ресурсов #
+menu.globalpacks	Глобальные ресурсы #
+resourcePack.available.title.packs	Доступные наборы #
+resourcePack.selected.title.packs	Активные наборы #
+resourcePack.description.default.level	Вы можете изменить это в настройках. #
+resourcePack.description.bottom.level	Наборы ресурсов применяются от нижнего к верхнему. Это значит, что для любого элемента в двух наборах определяющим будет верхний набор. Наборы в вашем мире имеют приоритет над вашими глобальными наборами. #
+resourcePack.header.level	Игроки должны принять наборы ресурсов, чтобы присоединиться. #
+resourcePack.requiredDependency.title	Обязательная взаимосвязь #
+resourcePack.requiredDependency.body	Этот набор требует взаимосвязи с другим набором, который сейчас используется. #
+resourcePack.missingDependency.title	Отсутствуют зависимости #
+resourcePack.missingDependency.body	В этом наборе отсутствует одна или несколько зависимостей. Все равно использовать? #
+resourcePack.invalid.description	Анализ набора не выполнен. Щелкните для отображения ошибок. #
+resourcePack.vanilla.name	Minecraft
+resourcePack.vanilla.description	Классические ресурсы Minecraft.
+resourcePack.city.name	Город
+resourcePack.city.description	Идеальный выбор для строительства сооружений.
+resourcePack.plastic.name	Пластик
+resourcePack.plastic.description	Яркие живые цвета и простота использования.
+resourcePack.natural.name	Натуральный
+resourcePack.natural.description	Предназначение этого набора текстур — придать естественность вашим игровым мирам.
+resourcePack.fantasy.name	Фэнтези
+resourcePack.fantasy.description	Перенеситесь во времена доблестных рыцарей и их героических подвигов.
+resourcePack.cartoon.name	Мультфильм
+resourcePack.cartoon.description	Глаза как у игрушек! Дурацкие ухмылки! С этим набором вы превратите весь мир в мультик.
+resourcePack.candy.name	Конфеты
+resourcePack.candy.description	Украсьте свои миры и превратите каждую текстуру в сладость.
+resourcePack.festive.description	С этим снежным сезонным набором вы создадите зимнюю страну чудес.
+resourcePack.steampunk.description	Создайте собственную промышленную революцию с этим набором текстур в стиле стимпанк, вдохновлённым викторианской эпохой!
+resourcePack.mario.description	Исследуйте особый мир в стиле Марио в наборе Super Mario™ Mash-Up!
+
+resourcePack.description.bottom.global	Наборы ресурсов применяются от нижнего к верхнему. Это значит, что для любого элемента в двух наборах определяющим будет верхний набор. Наборы в ваших мирах имеют приоритет перед глобальными наборами. Эти ресурсы — только ваши и не видны больше никому. Наборы ресурсов для вашего мира или миров, к которым вы присоединяетесь, применяются поверх глобальных ресурсов.
+
+resourcePack.error.ingame.packs	Нельзя изменить наборы ресурсов, пока вы играете в мире.
+menu.behaviors	Наборы параметров
+resourcePack.available.title.behaviorPacks	Доступные наборы параметров
+resourcePack.selected.title.behaviorPacks	Активные наборы параметров
+resourcePack.description.default.behaviorPacks	Стандартный игровой процесс Minecraft.
+resourcePack.description.bottom.behaviorPacks	Наборы параметров применяются от нижнего к верхнему. Это значит, что в любой группе из двух наборов определяющим будет верхний.
+resourcePack.header.behavior	Действующие наборы параметров применяются ко всем игрокам.
+resourcePack.warning.title	Это опасно!
+resourcePack.warning.body	Добавление и удаление наборов параметров после того, как вы поиграли в мире, может повредить его данные и привести к потере ваших игровых результатов.

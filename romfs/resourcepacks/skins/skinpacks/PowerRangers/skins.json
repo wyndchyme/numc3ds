@@ -1,0 +1,132 @@
+{
+  "serialize_name": "PowerRangers",
+  "localization_name": "skinpack.PowerRangers",
+  "skins": [
+    {
+      "localization_name": "skin.PowerRangers.Alpha5",
+      "geometry": "geometry.PowerRangers.Alpha5",
+      "texture": "Alpha5.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.BlackRanger",
+      "geometry": "geometry.PowerRangers.BlackRanger",
+      "texture": "BlackRanger.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.BlackRangerDragonShield",
+      "geometry": "geometry.PowerRangers.BlackRangerDragonShield",
+      "texture": "BlackRangerDragonShield.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.BlueRanger",
+      "geometry": "geometry.PowerRangers.BlueRanger",
+      "texture": "BlueRanger.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.Bulk",
+      "geometry": "geometry.PowerRangers.Bulk",
+      "texture": "Bulk.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.Goldar",
+      "geometry": "geometry.PowerRangers.Goldar",
+      "texture": "Goldar.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.GreenRanger",
+      "geometry": "geometry.PowerRangers.GreenRanger",
+      "texture": "GreenRanger.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.LordZedd",
+      "geometry": "geometry.PowerRangers.LordZedd",
+      "texture": "LordZedd.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.Megazord",
+      "geometry": "geometry.PowerRangers.Megazord",
+      "texture": "Megazord.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.Ninjor",
+      "geometry": "geometry.PowerRangers.Ninjor",
+      "texture": "Ninjor.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.PinkRanger",
+      "geometry": "geometry.PowerRangers.PinkRanger",
+      "texture": "PinkRanger.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.PowerRangers",
+      "geometry": "geometry.PowerRangers.Alpha5",
+      "texture": "PowerRangers.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.Putty",
+      "geometry": "geometry.PowerRangers.Putty",
+      "texture": "Putty.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.RedRanger",
+      "geometry": "geometry.PowerRangers.RedRanger",
+      "texture": "RedRanger.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.RedRangerDragonShield",
+      "geometry": "geometry.PowerRangers.RedRangerDragonShield",
+      "texture": "RedRangerDragonShield.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.RitaRepulsa",
+      "geometry": "geometry.PowerRangers.RitaRepulsa",
+      "texture": "RitaRepulsa.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.RitoRevolto",
+      "geometry": "geometry.PowerRangers.RitoRevolto",
+      "texture": "RitoRevolto.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.Scorpina",
+      "geometry": "geometry.PowerRangers.Scorpina",
+      "texture": "Scorpina.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.Skull",
+      "geometry": "geometry.PowerRangers.Skull",
+      "texture": "Skull.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.WhiteRanger",
+      "geometry": "geometry.PowerRangers.WhiteRanger",
+      "texture": "WhiteRanger.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PowerRangers.YellowRanger",
+      "geometry": "geometry.PowerRangers.YellowRanger",
+      "texture": "YellowRanger.3dst",
+      "type": "free"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+options.renderDistance	Distância de Renderização	#
+options.renderDistanceFormat	%s chunks	#
+options.sliderLabelFormat	%s: %s	#
+options.renderDistance.performanceWarning	O desempenho do jogo não é garantido nesta distância de renderização. Continuar?

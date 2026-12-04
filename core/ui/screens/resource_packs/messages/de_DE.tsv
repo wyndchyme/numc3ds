@@ -1,0 +1,42 @@
+disconnectionScreen.resourcePack	Beim Herunterladen oder Anwenden des Ressourcenpakets ist ein Problem aufgetreten. #
+menu.resourcepacks	Ressourcenpakete #
+menu.globalpacks	Globale Ressourcen #
+resourcePack.available.title.packs	Verfügbare Pakete #
+resourcePack.selected.title.packs	Aktive Pakete #
+resourcePack.description.default.level	Du kannst dies in den Einstellungen ändern. #
+resourcePack.description.bottom.level	Ressourcenpakete werden von unten nach oben angewendet. Dies bedeutet, dass jeder Posten, der sich in zwei Paketen befindet, durch das übergeordnete Paket überschrieben wird. Diese Pakete in deiner Welt werden zusätzlich zu deinen/deinem globalen Paket(en) angewendet. #
+resourcePack.header.level	Fordere von Spielern, für den Beitritt Ressourcenpakete anzunehmen #
+resourcePack.requiredDependency.title	Benötigte Abhängigkeit #
+resourcePack.requiredDependency.body	Dieses Paket ist eine erforderliche Abhängigkeit eines anderen Pakets, das gerade angewendet wird. #
+resourcePack.missingDependency.title	Fehlende Abhängigkeiten #
+resourcePack.missingDependency.body	Diesem Paket fehlt eine oder mehrere Abhängigkeit(en). Möchtest du es trotzdem benutzen? #
+resourcePack.invalid.description	Paket konnte nicht erfasst werden. Klicke hier, um Fehler anzuzeigen. #
+resourcePack.vanilla.name	Minecraft
+resourcePack.vanilla.description	Die klassischen Minecraft-Ressourcen.
+resourcePack.city.name	Stadt
+resourcePack.city.description	Ideal zum Bauen von Strukturen.
+resourcePack.plastic.name	Plastik
+resourcePack.plastic.description	Schlicht, farbenfroh und dynamisch.
+resourcePack.natural.name	Natur
+resourcePack.natural.description	So kannst du deinen Welten ein natürlicheres Aussehen geben.
+resourcePack.fantasy.name	Fantasy
+resourcePack.fantasy.description	Komm mit in eine Zeit, in der ritterliche Helden lebten.
+resourcePack.cartoon.name	Cartoon
+resourcePack.cartoon.description	Kulleraugen! Grinsegesichter! Verwandle mit diesem Paket deine Welt in einen Cartoon.
+resourcePack.candy.name	Süßigkeiten
+resourcePack.candy.description	Überzucker deine Welten, und mach die Texturen zu klebrigen Leckereien.
+resourcePack.festive.description	Erstelle mit diesem schneeigen Weihnachtspaket ein Winter-Wunderland.
+resourcePack.steampunk.description	Erschaffe deine eigene industrielle Revolution mit diesem viktorianisch inspirierten Steampunk-Texturenpaket!
+resourcePack.mario.description	Erkunde eine eigens gestaltete Mario-Welt im Super Mario™ Mash-Up-Paket!
+
+resourcePack.description.bottom.global	Ressourcenpakete werden von unten nach oben angewendet. Dies bedeutet, dass jeder Posten, der sich in zwei Paketen befindet, durch das übergeordnete Paket überschrieben wird. Pakete in deinen Welten werden zusätzlich zu diesen globalen Paketen angewendet. Diese Ressourcen sind nur für dich. Niemand sonst wird die Ressourcen sehen, die du hier einstellst. Ressourcenpakete in deinen Welten oder Welten, denen du betrittst, werden zusätzlich zu diesen globalen Ressourcen angewendet.
+
+resourcePack.error.ingame.packs	Du kannst Ressourcenpakete nicht verändern, während du in einer Welt spielst.
+menu.behaviors	Verhaltenspakete
+resourcePack.available.title.behaviorPacks	Verfügbare Verhaltenspakete
+resourcePack.selected.title.behaviorPacks	Aktive Verhaltenspakete
+resourcePack.description.default.behaviorPacks	Das Standard-Gameplay von Minecraft.
+resourcePack.description.bottom.behaviorPacks	Verhaltenspakete werden von unten nach oben angewendet. Dies bedeutet, dass alles, was sich in zwei Verhaltenspaketen befindet, durch das übergeordnete Paket überschrieben wird.
+resourcePack.header.behavior	Aktive Verhaltenspakete gelten für alle Spieler.
+resourcePack.warning.title	Das ist gefährlich!
+resourcePack.warning.body	Das Hinzufügen oder Entfernen von Verhaltenspaketen, nachdem eine Welt gespielt wurde, kann die Welt zerstören und dafür sorgen, dass du verlierst, was du erschaffen hast.

@@ -1,0 +1,4 @@
+#ifndef NUMC3DS_PACK_EXTENSION_TEXTURES_H
+#define NUMC3DS_PACK_EXTENSION_TEXTURES_H
+int pack_extension_textures_install();
+#endif

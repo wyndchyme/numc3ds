@@ -1,0 +1,246 @@
+{
+  "serialize_name": "MarioBrothers",
+  "localization_name": "skinpack.MarioBrothers",
+  "skins": [
+    {
+      "localization_name": "skin.MarioBrothers.Birdo",
+      "geometry": "geometry.MarioBrothers.Birdo",
+      "texture": "Birdo.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.BoomBoom",
+      "geometry": "geometry.MarioBrothers.BoomBoom",
+      "texture": "BoomBoom.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.BoomerangMario",
+      "geometry": "geometry.MarioBrothers.BoomerangMario",
+      "texture": "BoomerangMario.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Bowser",
+      "geometry": "geometry.MarioBrothers.Bowser",
+      "texture": "Bowser.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.BowserJr",
+      "geometry": "geometry.MarioBrothers.BowserJr",
+      "texture": "BowserJr.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.CaptainToad",
+      "geometry": "geometry.MarioBrothers.CaptainToad",
+      "texture": "CaptainToad.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.CatMario",
+      "geometry": "geometry.MarioBrothers.CatMario",
+      "texture": "CatMario.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.CatPeach",
+      "geometry": "geometry.MarioBrothers.CatPeach",
+      "texture": "CatPeach.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Daisy",
+      "geometry": "geometry.MarioBrothers.Daisy",
+      "texture": "Daisy.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.DiddyKong",
+      "geometry": "geometry.MarioBrothers.DiddyKong",
+      "texture": "DiddyKong.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.DonkeyKong",
+      "geometry": "geometry.MarioBrothers.DonkeyKong",
+      "texture": "DonkeyKong.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.DrMario",
+      "geometry": "geometry.MarioBrothers.DrMario",
+      "texture": "DrMario.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.DryBones",
+      "geometry": "geometry.MarioBrothers.DryBones",
+      "texture": "DryBones.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.FireMario",
+      "geometry": "geometry.MarioBrothers.FireMario",
+      "texture": "FireMario.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.HammerBro",
+      "geometry": "geometry.MarioBrothers.HammerBro",
+      "texture": "HammerBro.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Iggy",
+      "geometry": "geometry.MarioBrothers.Iggy",
+      "texture": "Iggy.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Kamek",
+      "geometry": "geometry.MarioBrothers.Kamek",
+      "texture": "Kamek.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.KitsuneLuigi",
+      "geometry": "geometry.MarioBrothers.KitsuneLuigi",
+      "texture": "KitsuneLuigi.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.KoopaTroopa",
+      "geometry": "geometry.MarioBrothers.KoopaTroopa",
+      "texture": "KoopaTroopa.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Larry",
+      "geometry": "geometry.MarioBrothers.Larry",
+      "texture": "Larry.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Lemmy",
+      "geometry": "geometry.MarioBrothers.Lemmy",
+      "texture": "Lemmy.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Ludwig",
+      "geometry": "geometry.MarioBrothers.Ludwig",
+      "texture": "Ludwig.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Luigi",
+      "geometry": "geometry.MarioBrothers.Luigi",
+      "texture": "Luigi.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.LuigiwithPoltergust",
+      "geometry": "geometry.MarioBrothers.LuigiwithPoltergust",
+      "texture": "LuigiwithPoltergust.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Mario",
+      "geometry": "geometry.MarioBrothers.Mario",
+      "texture": "Mario.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.MariowithFLUDD",
+      "geometry": "geometry.MarioBrothers.MariowithFLUDD",
+      "texture": "MariowithFLUDD.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Morton",
+      "geometry": "geometry.MarioBrothers.Morton",
+      "texture": "Morton.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Peach",
+      "geometry": "geometry.MarioBrothers.Peach",
+      "texture": "Peach.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.PeteyPiranha",
+      "geometry": "geometry.MarioBrothers.PeteyPiranha",
+      "texture": "PeteyPiranha.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.PropellerMario",
+      "geometry": "geometry.MarioBrothers.PropellerMario",
+      "texture": "PropellerMario.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Rosalina",
+      "geometry": "geometry.MarioBrothers.Rosalina",
+      "texture": "Rosalina.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Roy",
+      "geometry": "geometry.MarioBrothers.Roy",
+      "texture": "Roy.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.ShyGuy",
+      "geometry": "geometry.MarioBrothers.ShyGuy",
+      "texture": "ShyGuy.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.TanookiMario",
+      "geometry": "geometry.MarioBrothers.TanookiMario",
+      "texture": "TanookiMario.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Toad",
+      "geometry": "geometry.MarioBrothers.Toad",
+      "texture": "Toad.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Toadette",
+      "geometry": "geometry.MarioBrothers.Toadette",
+      "texture": "Toadette.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Waluigi",
+      "geometry": "geometry.MarioBrothers.Waluigi",
+      "texture": "Waluigi.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Wario",
+      "geometry": "geometry.MarioBrothers.Wario",
+      "texture": "Wario.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Wendy",
+      "geometry": "geometry.MarioBrothers.Wendy",
+      "texture": "Wendy.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MarioBrothers.Yoshi",
+      "geometry": "geometry.MarioBrothers.Yoshi",
+      "texture": "Yoshi.3dst",
+      "type": "free"
+    }
+  ]
+}

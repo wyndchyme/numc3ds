@@ -1,0 +1,162 @@
+{
+  "serialize_name": "Moana",
+  "localization_name": "skinpack.Moana",
+  "skins": [
+    {
+      "localization_name": "skin.Moana.ChiefTui",
+      "geometry": "geometry.Moana.ChiefTui",
+      "texture": "ChiefTui.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.FishMonster",
+      "geometry": "geometry.Moana.FishMonster",
+      "texture": "FishMonster.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.GrammaTala",
+      "geometry": "geometry.Moana.GrammaTala",
+      "texture": "GrammaTala.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.GrammaTalaGhost",
+      "geometry": "geometry.Moana.GrammaTalaGhost",
+      "texture": "GrammaTalaGhost.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.Heihei",
+      "geometry": "geometry.Moana.Heihei",
+      "texture": "Heihei.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.Kakamora1",
+      "geometry": "geometry.Moana.Kakamora1",
+      "texture": "Kakamora1.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.Kakamora2",
+      "geometry": "geometry.Moana.Kakamora2",
+      "texture": "Kakamora2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.Kakamora3",
+      "geometry": "geometry.Moana.Kakamora3",
+      "texture": "Kakamora3.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.KakamoraChief",
+      "geometry": "geometry.Moana.KakamoraChief",
+      "texture": "KakamoraChief.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.MataiVasa",
+      "geometry": "geometry.Moana.MataiVasa",
+      "texture": "MataiVasa.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.Maui",
+      "geometry": "geometry.Moana.Maui",
+      "texture": "Maui.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.MauiHalfShark",
+      "geometry": "geometry.Moana.MauiHalfShark",
+      "texture": "MauiHalfShark.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.MauiHawk",
+      "geometry": "geometry.Moana.MauiHawk",
+      "texture": "MauiHawk.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.Moana",
+      "geometry": "geometry.Moana.Moana",
+      "texture": "Moana.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.MoanaCeremony",
+      "geometry": "geometry.Moana.MoanaCeremony",
+      "texture": "MoanaCeremony.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.Moana_Thumbnail",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Moana_Thumbnail.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.Ocean",
+      "geometry": "geometry.Moana.Ocean",
+      "texture": "Ocean.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.PolynesianFemale1",
+      "geometry": "geometry.Moana.PolynesianFemale1",
+      "texture": "PolynesianFemale1.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.PolynesianFemale2",
+      "geometry": "geometry.Moana.PolynesianFemale2",
+      "texture": "PolynesianFemale2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.PolynesianMale1",
+      "geometry": "geometry.Moana.PolynesianMale1",
+      "texture": "PolynesianMale1.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.PolynesianMale2",
+      "geometry": "geometry.Moana.PolynesianMale2",
+      "texture": "PolynesianMale2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.Pua",
+      "geometry": "geometry.Moana.Pua",
+      "texture": "Pua.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.Sina",
+      "geometry": "geometry.Moana.Sina",
+      "texture": "Sina.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.SlothMonster",
+      "geometry": "geometry.Moana.SlothMonster",
+      "texture": "SlothMonster.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.Tamatoa",
+      "geometry": "geometry.Moana.Tamatoa",
+      "texture": "Tamatoa.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Moana.TamatoaBioluminescent",
+      "geometry": "geometry.Moana.TamatoaBioluminescent",
+      "texture": "TamatoaBioluminescent.3dst",
+      "type": "free"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+createWorldScreen.gameMode.adventure	Приключение
+createWorldScreen.levelSize.infinite	Бесконечный
+createWorldScreen.infiniteWarning	Бесконечные миры являются экспериментальной функцией. На больших расстояниях стабильная работа не гарантируется. Продолжить?
+createWorldScreen.action.editLocal	Сделать бесконечным
+generator.old	Старый
+menu.convertingLevel	Преобразование мира...
+menu.makingBackup	Создание резервной копии...
+menu.saving	Сохранение...
+numc3ds.worldConversion.failed	Не удалось преобразовать мир.

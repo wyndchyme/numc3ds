@@ -1,0 +1,9 @@
+createWorldScreen.gameMode.adventure	アドベンチャー
+createWorldScreen.levelSize.infinite	無限
+createWorldScreen.infiniteWarning	無限ワールドは実験的な機能です。遠く離れた場所では、安定した動作は保証されません。続けますか？
+createWorldScreen.action.editLocal	世界を無限に!
+generator.old	古い
+menu.convertingLevel	ワールドを変換中...
+menu.makingBackup	バックアップを作成中...
+menu.saving	保存中...
+numc3ds.worldConversion.failed	ワールドを変換できませんでした。

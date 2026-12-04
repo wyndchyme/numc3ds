@@ -1,0 +1,42 @@
+disconnectionScreen.resourcePack	Nous avons rencontré un problème lors du téléchargement ou l'application du pack de ressources. #
+menu.resourcepacks	Packs de ressources #
+menu.globalpacks	Ressources globales #
+resourcePack.available.title.packs	Packs disponibles #
+resourcePack.selected.title.packs	Packs actifs #
+resourcePack.description.default.level	Vous pouvez modifier ces choix dans les paramètres. #
+resourcePack.description.bottom.level	Les packs de ressources sont appliqués de bas en haut. Toute ressource se trouvant dans deux packs sera donc écrasée par le pack supérieur. Ces packs dans votre monde s'appliquent par-dessus votre ou vos packs globaux. #
+resourcePack.header.level	Imposer les packs de ressources pour se connecter #
+resourcePack.requiredDependency.title	Dépendance nécessaire #
+resourcePack.requiredDependency.body	Ce pack est une dépendance nécessaire à un autre pack déjà appliqué. #
+resourcePack.missingDependency.title	Dépendances manquantes #
+resourcePack.missingDependency.body	Il manque au moins une dépendance pour ce pack. Voulez-vous l'appliquer quand même ? #
+resourcePack.invalid.description	L'analyse syntaxique du pack n'a pas abouti. Cliquez pour afficher les erreurs. #
+resourcePack.vanilla.name	Minecraft
+resourcePack.vanilla.description	Les ressources classiques de Minecraft.
+resourcePack.city.name	Ville
+resourcePack.city.description	Idéal pour construire des infrastructures.
+resourcePack.plastic.name	Plastique
+resourcePack.plastic.description	Simple, coloré et plein de vie.
+resourcePack.natural.name	Nature
+resourcePack.natural.description	Conçu pour donner à vos mondes un aspect plus naturel.
+resourcePack.fantasy.name	Fantasy
+resourcePack.fantasy.description	Transportez-vous à l'époque de l'héroïsme et de la chevalerie.
+resourcePack.cartoon.name	Cartoon
+resourcePack.cartoon.description	Des yeux rigolo ! De grands sourires ! Transformez votre monde en dessin animé avec ce pack.
+resourcePack.candy.name	Bonbons
+resourcePack.candy.description	Enrobez vos mondes de douceur et transformez vos textures en délicieuses sucreries.
+resourcePack.festive.description	Créez un paradis hivernal avec ce pack de saison enneigé.
+resourcePack.steampunk.description	Créez votre propre révolution industrielle avec ce pack de textures steampunk inspiré de l’époque victorienne !
+resourcePack.mario.description	Explorez un monde personnalisé sur le thème de Mario dans le pack Super Mario™ Mash-Up !
+
+resourcePack.description.bottom.global	Les packs de ressources sont appliqués de bas en haut. Toute ressource se trouvant dans deux packs sera donc écrasée par le pack supérieur. Les packs de vos mondes s'appliquent par-dessus ces packs globaux, et uniquement pour vous. Personne d'autre ne verra les ressources placées ici. Les packs de ressources de vos mondes ou des mondes que vous rejoindrez s'appliquent par-dessus ces ressources globales.
+
+resourcePack.error.ingame.packs	Vous ne pouvez modifier les packs de ressources en jouant.
+menu.behaviors	Packs de comportement
+resourcePack.available.title.behaviorPacks	Packs de comportement disponibles
+resourcePack.selected.title.behaviorPacks	Packs de comportement actifs
+resourcePack.description.default.behaviorPacks	La jouabilité par défaut de Minecraft.
+resourcePack.description.bottom.behaviorPacks	Les packs de comportement sont appliqués de bas en haut. Tout ce qui se trouve dans deux packs de comportement sera donc écrasé par le pack supérieur.
+resourcePack.header.behavior	Les packs de comportement actifs s'appliquent à tous les joueurs.
+resourcePack.warning.title	Attention danger !
+resourcePack.warning.body	L'ajout ou la suppression de packs de comportement après avoir joué à un monde risque de le rendre dysfonctionnel et de vous faire perdre ce que vous avez créé.

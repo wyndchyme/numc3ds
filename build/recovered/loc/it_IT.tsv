@@ -1,0 +1,50 @@
+# Entries present in the 2026-11-16 release but not produced by romfs/loc + message TSVs.
+# key hash	text
+#0c18d3c7	Foglie avanzate
+#0ed5fef9	%s tranci
+#1b9ecbe6	Avanzata
+#246bf91c	Semplificata
+#353f211b	Interrompe la connessione WebSocket, se attiva.
+#35c81cd8	I pacchetti di risorse vengono applicati dal basso verso l'alto. Pertanto, una risorsa presente in due pacchetti differenti sarà sovrascritta da quella nel pacchetto superiore. Questi pacchetti vengono applicati ai tuoi mondi sopra a quelli globali.
+#37f6e331	La versione del protocollo fornita non corrisponde a quella di Minecraft
+#39a40034	Utilizzo:
+#39fb8137	È stato fornito un sale non valido. È richiesto un sale di 16 byte prima della codifica Base64.
+#39fc8078	Restituisce il nome del giocatore locale.
+#3cce5a1b	Pacchetti attivi
+#422805db	È in esecuzione un'altra richiesta di connessione
+#44a3f7b8	Pacchetti di risorse
+#45225388	Impossibile connettersi al server: %1$s
+#48b3bece	Nuvole
+#4a6d9956	Livello di mipmap
+#4f14dcf8	Modificabile nelle impostazioni.
+#5de8afe3	È stata fornita una chiave pubblica non valida. È richiesta una chiave di 120 byte dopo la formattazione PEM.
+#5fe8bb98	Distanza di renderizzazione
+#65c6bd64	Si è verificato un errore durante il download o l'applicazione del pacchetto di risorse.
+#68471d18	Mostra impostazioni grafiche avanzate
+#7b0d3e16	Corpo mancante o malformato
+#7f9fc323	Esterno
+#8003918b	Richiedi ai giocatori di accettare i pacchetti di risorse prima di unirsi
+#85c400e3	Pacchetti disponibili
+#86ec1f82	%s ti ha sussurrato: %s
+#9b7a755b	Luce soffusa
+#9c1a4af7	Prerequisiti mancanti
+#9f7303ed	Questo pacchetto è un prerequisito necessario di un altro pacchetto già applicato.
+#a40731e2	Tenta la connessione al server WebSocket all'URL indicato
+#a6763066	Utilizzo: %1$s
+#af40a8d5	Tipo richiesta non valido
+#ba469a44	Sei stato teletrasportato presso: %1$s
+#bfe59ea1	Impossibile svuotare l'inventario di %1$s
+#c282dc99	Impossibile analizzare il pacchetto. Fai clic per visualizzare gli errori.
+#c702bb80	La modalità di gioco "%1$s" non è valida
+#cf7c00d1	[%s] %s
+#d2a5c95a	%s: %s
+#d36430d3	Connessione stabilita con il server: %1$s
+#d467b027	Meteo
+#daee18a8	DevConsole
+#e38a73c2	Distanza renderizzazione particelle
+#ec936271	No
+#ecba18bf	Questo pacchetto è sprovvisto di uno o più prerequisiti. Applicarlo comunque?
+#f40e68db	Prerequisito necessario
+#f42c74d3	Il giocatore %s è troppo lontano per sentire il suono
+#f8417221	Gli obiettivi di Xbox Live sono disponibili solo nei mondi impostati in modalità Sopravvivenza senza trucchi attivi. Se continui, nessun giocatore sbloccherà mai obiettivi in questo mondo, neppure modificando le impostazioni prima di giocare.
+#f8c6c3d7	Risorse globali

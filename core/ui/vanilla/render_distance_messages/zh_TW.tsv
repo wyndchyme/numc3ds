@@ -1,0 +1,4 @@
+options.renderDistance	呈現距離	#
+options.renderDistanceFormat	%s 個區塊	#
+options.sliderLabelFormat	%s：%s	#
+options.renderDistance.performanceWarning	無法保證遊戲在此渲染距離下的執行效能。是否繼續？

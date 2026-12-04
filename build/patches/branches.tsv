@@ -1,0 +1,9 @@
+# Branches from game code into the code.ips payloads.
+# site seam	kind (b|bl)	target symbol (payload ELF)
+SEAM_Process_startupHeapCall	bl	numc3ds_startup_before_heaps
+SEAM_MinecraftGame_resourceLoaderHook	bl	numc3ds_bootstrap
+SEAM_Patch_early_native_bootstrap_before_SkinRepository_ctor	bl	numc3ds_bootstrap_before_skin_repository
+SEAM_LevelChunk_setBlockData_writeHook	b	numc3ds_levelchunk_metadata_write_patch
+SEAM_SoundEngine_catalogLoadCall	bl	numc3ds_preload_sound
+SEAM_AchievementManager_registerLeaderCall	bl	numc3ds_register_iron_golem_and_leader
+SEAM_Wolf_onTame	b	numc3ds_wolf_on_tame

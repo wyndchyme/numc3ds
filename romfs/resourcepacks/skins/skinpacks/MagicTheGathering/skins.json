@@ -1,0 +1,102 @@
+{
+  "serialize_name": "MagicTheGathering",
+  "localization_name": "skinpack.MagicTheGathering",
+  "skins": [
+    {
+      "localization_name": "skin.MagicTheGathering.Ajani",
+      "geometry": "geometry.MagicTheGathering.Ajani",
+      "texture": "Ajani.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.Avacyn",
+      "geometry": "geometry.MagicTheGathering.Avacyn",
+      "texture": "Avacyn.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.Chandra",
+      "geometry": "geometry.MagicTheGathering.Chandra",
+      "texture": "Chandra.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.DovinBaan",
+      "geometry": "geometry.MagicTheGathering.DovinBaan",
+      "texture": "DovinBaan.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.Emrakul",
+      "geometry": "geometry.MagicTheGathering.Emrakul",
+      "texture": "Emrakul.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.Gideon",
+      "geometry": "geometry.MagicTheGathering.Gideon",
+      "texture": "Gideon.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.Hazoret",
+      "geometry": "geometry.MagicTheGathering.Hazoret",
+      "texture": "Hazoret.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.Jace",
+      "geometry": "geometry.MagicTheGathering.Jace",
+      "texture": "Jace.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.Liliana",
+      "geometry": "geometry.MagicTheGathering.Liliana",
+      "texture": "Liliana.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.MagicTheGathering",
+      "geometry": "geometry.MagicTheGathering.Ajani",
+      "texture": "MagicTheGathering.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.NicolBolas",
+      "geometry": "geometry.MagicTheGathering.NicolBolas",
+      "texture": "NicolBolas.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.Nissa",
+      "geometry": "geometry.MagicTheGathering.Nissa",
+      "texture": "Nissa.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.SaheeliRai",
+      "geometry": "geometry.MagicTheGathering.SaheeliRai",
+      "texture": "SaheeliRai.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.Samut",
+      "geometry": "geometry.MagicTheGathering.Samut",
+      "texture": "Samut.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.Tamiyo",
+      "geometry": "geometry.MagicTheGathering.Tamiyo",
+      "texture": "Tamiyo.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.MagicTheGathering.Tezzeret",
+      "geometry": "geometry.MagicTheGathering.Tezzeret",
+      "texture": "Tezzeret.3dst",
+      "type": "free"
+    }
+  ]
+}

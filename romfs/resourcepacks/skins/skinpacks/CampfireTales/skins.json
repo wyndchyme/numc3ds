@@ -1,0 +1,108 @@
+{
+  "serialize_name": "CampfireTales",
+  "localization_name": "skinpack.CampfireTales",
+  "skins": [
+    {
+      "localization_name": "skin.CampfireTales.Bedlam",
+      "geometry": "geometry.CampfireTales.Bedlam",
+      "texture": "Bedlam.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.CampfireTales",
+      "geometry": "geometry.CampfireTales.Bedlam",
+      "texture": "CampfireTales.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.Crisp",
+      "geometry": "geometry.CampfireTales.Crisp",
+      "texture": "Crisp.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.Cropsy",
+      "geometry": "geometry.CampfireTales.Cropsy",
+      "texture": "Cropsy.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.Farlander",
+      "geometry": "geometry.CampfireTales.Farlander",
+      "texture": "Farlander.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.LumberingJack",
+      "geometry": "geometry.CampfireTales.LumberingJack",
+      "texture": "LumberingJack.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.OLDiggy",
+      "geometry": "geometry.CampfireTales.OlDiggy",
+      "texture": "OLDiggy.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.RancidAnne",
+      "geometry": "geometry.CampfireTales.RancidAnne",
+      "texture": "RancidAnne.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.Silksnatcher",
+      "geometry": "geometry.CampfireTales.Silksnatcher",
+      "texture": "Silksnatcher.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.TheArisenRose",
+      "geometry": "geometry.CampfireTales.TheArisenRose",
+      "texture": "TheArisenRose.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.TheBlocksquatch",
+      "geometry": "geometry.CampfireTales.TheBlocksquatch",
+      "texture": "TheBlocksquatch.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.TheEnderall",
+      "geometry": "geometry.CampfireTales.TheEnderall",
+      "texture": "TheEnderall.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.TheHeadlessHaunter",
+      "geometry": "geometry.CampfireTales.TheHeadlessHaunter",
+      "texture": "TheHeadlessHaunter.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.TheLapisLady",
+      "geometry": "geometry.CampfireTales.TheLapisLady",
+      "texture": "TheLapisLady.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.TheSeaSwallowedCaptain",
+      "geometry": "geometry.CampfireTales.TheSeaSwallowedCaptain",
+      "texture": "TheSeaSwallowedCaptain.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.TheUnshorn",
+      "geometry": "geometry.CampfireTales.TheUnshorn",
+      "texture": "TheUnshorn.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CampfireTales.TheWellWisher",
+      "geometry": "geometry.CampfireTales.TheWellWisher",
+      "texture": "TheWellWisher.3dst",
+      "type": "free"
+    }
+  ]
+}

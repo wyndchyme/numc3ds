@@ -1,0 +1,348 @@
+{
+  "serialize_name": "StarWarsClassic",
+  "localization_name": "skinpack.StarWarsClassic",
+  "skins": [
+    {
+      "localization_name": "skin.StarWarsClassic.4LOM",
+      "geometry": "geometry.StarWarsClassic.4LOM",
+      "texture": "4LOM.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.ATATPilot",
+      "geometry": "geometry.StarWarsClassic.ATATPilot",
+      "texture": "ATATPilot.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.AdmiralAckbar",
+      "geometry": "geometry.StarWarsClassic.AdmiralAckbar",
+      "texture": "AdmiralAckbar.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.BenKenobi",
+      "geometry": "geometry.StarWarsClassic.BenKenobi",
+      "texture": "BenKenobi.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.BespinLandoCalrissian",
+      "geometry": "geometry.StarWarsClassic.BespinLandoCalrissian",
+      "texture": "BespinLandoCalrissian.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.BespinLandoCalrissian_cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "BespinLandoCalrissian_cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.BespinLukeSkywalkerv2",
+      "geometry": "geometry.StarWarsClassic.BespinLukeSkywalkerv2",
+      "texture": "BespinLukeSkywalkerv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.BespinPrincessLeiaOrganav2",
+      "geometry": "geometry.StarWarsClassic.BespinPrincessLeiaOrganav2",
+      "texture": "BespinPrincessLeiaOrganav2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.BibFortuna",
+      "geometry": "geometry.StarWarsClassic.BibFortuna",
+      "texture": "BibFortuna.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.BlockadeRunnerSoldier",
+      "geometry": "geometry.StarWarsClassic.BlockadeRunnerSoldier",
+      "texture": "BlockadeRunnerSoldier.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.BobaFett",
+      "geometry": "geometry.StarWarsClassic.BobaFett",
+      "texture": "BobaFett.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Bossk",
+      "geometry": "geometry.StarWarsClassic.Bossk",
+      "texture": "Bossk.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.BoushhPrincessLeiaOrganav2",
+      "geometry": "geometry.StarWarsClassic.BoushhPrincessLeiaOrganav2",
+      "texture": "BoushhPrincessLeiaOrganav2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.C3PO",
+      "geometry": "geometry.StarWarsClassic.C3PO",
+      "texture": "C3PO.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.CantinaBandMember",
+      "geometry": "geometry.StarWarsClassic.CantinaBandMember",
+      "texture": "CantinaBandMember.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Chewbacca",
+      "geometry": "geometry.StarWarsClassic.Chewbacca",
+      "texture": "Chewbacca.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.DagobahLukeSkywalkerv2",
+      "geometry": "geometry.StarWarsClassic.DagobahLukeSkywalkerv2",
+      "texture": "DagobahLukeSkywalkerv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.DarthVader",
+      "geometry": "geometry.StarWarsClassic.DarthVader",
+      "texture": "DarthVader.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Dengar",
+      "geometry": "geometry.StarWarsClassic.Dengar",
+      "texture": "Dengar.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Emperor",
+      "geometry": "geometry.StarWarsClassic.Emperor",
+      "texture": "Emperor.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.EmperorsRoyalGuard",
+      "geometry": "geometry.StarWarsClassic.EmperorsRoyalGuard",
+      "texture": "EmperorsRoyalGuard.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.EndorHanSolov2",
+      "geometry": "geometry.StarWarsClassic.EndorHanSolov2",
+      "texture": "EndorHanSolov2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.EndorLukeSkywalkerv2",
+      "geometry": "geometry.StarWarsClassic.EndorLukeSkywalkerv2",
+      "texture": "EndorLukeSkywalkerv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.EndorPrincessLeiaOrganav2",
+      "geometry": "geometry.StarWarsClassic.EndorPrincessLeiaOrganav2",
+      "texture": "EndorPrincessLeiaOrganav2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.GamorreanGuard",
+      "geometry": "geometry.StarWarsClassic.GamorreanGuard",
+      "texture": "GamorreanGuard.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.GovernorTarkin",
+      "geometry": "geometry.StarWarsClassic.GovernorTarkin",
+      "texture": "GovernorTarkin.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Greedo",
+      "geometry": "geometry.StarWarsClassic.Greedo",
+      "texture": "Greedo.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.HammerheadMomawNadon",
+      "geometry": "geometry.StarWarsClassic.HammerheadMomawNadon",
+      "texture": "HammerheadMomawNadon.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.HothHanSolov2",
+      "geometry": "geometry.StarWarsClassic.HothHanSolov2",
+      "texture": "HothHanSolov2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.HothLukeSkywalkerv2",
+      "geometry": "geometry.StarWarsClassic.HothLukeSkywalkerv2",
+      "texture": "HothLukeSkywalkerv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.HothPrincessLeiaOrganav2",
+      "geometry": "geometry.StarWarsClassic.HothPrincessLeiaOrganav2",
+      "texture": "HothPrincessLeiaOrganav2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.IG88",
+      "geometry": "geometry.StarWarsClassic.IG88",
+      "texture": "IG88.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.JabbasPalacePrincessLeiaOrganav2",
+      "geometry": "geometry.StarWarsClassic.JabbasPalacePrincessLeiaOrganav2",
+      "texture": "JabbasPalacePrincessLeiaOrganav2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Jawa",
+      "geometry": "geometry.StarWarsClassic.Jawa",
+      "texture": "Jawa.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.JediKnightLukeSkywalkerv2",
+      "geometry": "geometry.StarWarsClassic.JediKnightLukeSkywalkerv2",
+      "texture": "JediKnightLukeSkywalkerv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Lobot",
+      "geometry": "geometry.StarWarsClassic.Lobot",
+      "texture": "Lobot.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.NienNunb",
+      "geometry": "geometry.StarWarsClassic.NienNunb",
+      "texture": "NienNunb.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Oola",
+      "geometry": "geometry.StarWarsClassic.Oola",
+      "texture": "Oola.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.R2D2",
+      "geometry": "geometry.StarWarsClassic.R2D2",
+      "texture": "R2D2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Rancor",
+      "geometry": "geometry.StarWarsClassic.Rancor",
+      "texture": "Rancor.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.RancorKeeper",
+      "geometry": "geometry.StarWarsClassic.RancorKeeper",
+      "texture": "RancorKeeper.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.ScoutTrooper",
+      "geometry": "geometry.StarWarsClassic.ScoutTrooper",
+      "texture": "ScoutTrooper.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.SenatorPrincessLeiaOrgana",
+      "geometry": "geometry.StarWarsClassic.SenatorPrincessLeiaOrgana",
+      "texture": "SenatorPrincessLeiaOrgana.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.SkiffGuardLandoCalrissianv2",
+      "geometry": "geometry.StarWarsClassic.SkiffGuardLandoCalrissianv2",
+      "texture": "SkiffGuardLandoCalrissianv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.SmugglerHanSolo",
+      "geometry": "geometry.StarWarsClassic.SmugglerHanSolo",
+      "texture": "SmugglerHanSolo.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.StarWarsClassic",
+      "geometry": "geometry.StarWarsClassic.4LOM",
+      "texture": "StarWarsClassic.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Stormtrooper",
+      "geometry": "geometry.StarWarsClassic.Stormtrooper",
+      "texture": "Stormtrooper.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.TIEFighterPilot",
+      "geometry": "geometry.StarWarsClassic.TIEFighterPilot",
+      "texture": "TIEFighterPilot.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.TatooineLukeSkywalker",
+      "geometry": "geometry.StarWarsClassic.TatooineLukeSkywalker",
+      "texture": "TatooineLukeSkywalker.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.TuskenRaider",
+      "geometry": "geometry.StarWarsClassic.TuskenRaider",
+      "texture": "TuskenRaider.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.WalrusManPondaBaba",
+      "geometry": "geometry.StarWarsClassic.WalrusManPondaBaba",
+      "texture": "WalrusManPondaBaba.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.WampaIceCreature",
+      "geometry": "geometry.StarWarsClassic.WampaIceCreature",
+      "texture": "WampaIceCreature.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.WicketWarrick",
+      "geometry": "geometry.StarWarsClassic.WicketWarrick",
+      "texture": "WicketWarrick.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.XwingPilotLukeSkywalkerv2",
+      "geometry": "geometry.StarWarsClassic.XwingPilotLukeSkywalkerv2",
+      "texture": "XwingPilotLukeSkywalkerv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Yavin4PrincessLeiaOrganav2",
+      "geometry": "geometry.StarWarsClassic.Yavin4PrincessLeiaOrganav2",
+      "texture": "Yavin4PrincessLeiaOrganav2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Yoda",
+      "geometry": "geometry.StarWarsClassic.Yoda",
+      "texture": "Yoda.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsClassic.Zuckuss",
+      "geometry": "geometry.StarWarsClassic.Zuckuss",
+      "texture": "Zuckuss.3dst",
+      "type": "free"
+    }
+  ]
+}

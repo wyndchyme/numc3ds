@@ -1,0 +1,22 @@
+{
+  "versions": [
+    {
+      "description": "Temporarily expands the loaded chunk radius for world generation testing",
+      "permission": "op",
+      "is_hidden": true,
+      "allows_indirect_exec": false,
+      "overloads": {
+        "radius": {
+          "input": {
+            "parameters": [
+              {
+                "name": "extra_chunks",
+                "type": "int"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+createWorldScreen.gameMode.adventure	Aventura
+createWorldScreen.levelSize.infinite	Infinito
+createWorldScreen.infiniteWarning	Os mundos infinitos são experimentais. A estabilidade não é garantida a grandes distâncias. Continuar?
+createWorldScreen.action.editLocal	Tornar Infinito!
+generator.old	Antigo
+menu.convertingLevel	A converter o mundo...
+menu.makingBackup	A fazer cópia de segurança...
+menu.saving	A guardar...
+numc3ds.worldConversion.failed	Não foi possível converter o mundo.

@@ -1,0 +1,148 @@
+{
+  "block_overlay": {
+    "states": [
+      "PolygonOffset",
+      "Blending",
+      "DisableDepthWrite",
+      "DisableAlphaWrite",
+      "EnableAlphaTest"
+    ],
+    "polygonOffsetLevel": 5,
+    "depthFunc": "LessEqual",
+    "vertexShader": "shaders/block_overlay.vertex",
+    "fragmentShader": "7"
+  },
+  "selection_overlay:block_overlay": {
+    "blendSrc": "DestColor",
+    "blendDst": "SourceColor"
+  },
+  "fullscreen_cube_overlay": {
+    "vertexShader": "shaders/uv.vertex",
+    "fragmentShader": "shaders/texture_ccolor.fragment"
+  },
+  "fullscreen_cube_overlay_blend:fullscreen_cube_overlay": {
+    "states": [ "Blending" ]
+  },
+  "fullscreen_cube_overlay_opaque:fullscreen_cube_overlay": {
+    "states": [ "DisableCulling" ]
+  },
+  "selection_overlay_opaque:selection_overlay": {
+    "fragmentShader": "1"
+  },
+  "selection_overlay_double_sided:selection_overlay": {
+    "states": [
+      "DisableCulling"
+    ]
+  },
+  "cracks_overlay:block_overlay": {
+    "blendSrc": "DestColor",
+    "blendDst": "Zero",
+    "depthFunc": "LessEqual",
+    "fragmentShader": "2"
+  },
+  "cracks_overlay_alpha_test:cracks_overlay": {
+    "states": [
+      "DisableCulling",
+      "EnableAlphaTest"
+    ]
+  },
+  "cracks_overlay_tile_entity:cracks_overlay": {
+    "vertexShader": "shaders/uv_scale.vertex",
+    "samplerStates": [
+      {
+        "samplerIndex": 0,
+        "textureWrap": "Repeat"
+      }
+    ]
+  },
+  "name_tag": {
+    "states": [
+      "Blending"
+    ],
+    "depthFunc": "Always",
+    "vertexShader": "shaders/position_ccolor.vertex",
+    "fragmentShader": "1"
+  },
+  "name_tag_depth_tested:name_tag": {
+    "depthFunc": "LessEqual"
+  },
+  "sign_text": {
+    "states": [
+      "PolygonOffset",
+      "Blending",
+      "DisableDepthWrite",
+      "EnableAlphaTest"
+    ],
+    "alphaRef": 1,
+    "depthFunc": "LessEqual",
+    "samplerStates": [
+      {
+        "samplerIndex": 0,
+        "textureFilter": "Bilinear"
+      }
+    ],
+    "vertexShader": "shaders/color_uv.vertex",
+    "fragmentShader": "shaders/text.fragment"
+  },
+  "name_text_depth_tested": {
+    "states": [
+      "PolygonOffset",
+      "Blending",
+      "EnableAlphaTest"
+    ],
+    "depthFunc": "LessEqual",
+    "vertexShader": "shaders/color_uv.vertex",
+    "fragmentShader": "shaders/text.fragment"
+  },
+  "white_mat": {
+    "vertexShader": "shaders/position.vertex",
+    "fragmentShader": "shaders/flat_white.fragment"
+  },
+  "rain": {
+    "states": [
+      "DisableCulling",
+      "DisableDepthWrite",
+      "Blending"
+    ],
+    "blendSrc": "SourceAlpha",
+    "blendDst": "OneMinusSrcAlpha",
+    "vertexShader": "shaders/rain_snow.vertex",
+    "fragmentShader": "16"
+  },
+  "snow": {
+    "states": [
+      "DisableCulling",
+      "DisableDepthWrite",
+      "Blending"
+    ],
+    "blendSrc": "SourceAlpha",
+    "blendDst": "OneMinusSrcAlpha",
+    "vertexShader": "shaders/rain_snow.vertex",
+    "fragmentShader": "16"
+  },
+  "weather": {
+    "states": [
+      "DisableCulling",
+      "EnableAlphaTest"
+    ],
+    "depthFunc": "LessEqual",
+    "vertexShader": "shaders/weather.vertex",
+    "fragmentShader": "shaders/weather.fragment"
+  },
+  "lightning": {
+    "states": [
+      "DisableCulling",
+      "Blending"
+    ],
+    "depthFunc": "LessEqual",
+    "blendSrc": "SourceAlpha",
+    "blendDst": "One",
+    "vertexShader": "shaders/color.vertex",
+    "fragmentShader": "shaders/color.fragment"
+  },
+  "debug": {
+    "depthFunc": "LessEqual",
+    "vertexShader": "shaders/color.vertex",
+    "fragmentShader": "shaders/color.fragment"
+  }
+}

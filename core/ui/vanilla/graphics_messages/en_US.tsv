@@ -1,0 +1,23 @@
+options.hideHand	Hide Hand
+options.fog	Fog
+options.showAdvancedVideoSettings	Show Advanced Video Settings
+options.transparentleaves	Fancy Leaves
+options.renderClouds	Clouds
+options.smooth_lighting	Smooth Lighting
+options.mipmapLevels	Mipmap Levels
+options.particleRenderDistance	Particle Render Distance
+options.graphics.fast	Fast
+options.graphics.fancy	Fancy
+options.off	OFF
+options.renderWeather	Weather Effects
+options.particles	Particles
+options.particles.reduced	Reduced
+options.entityRenderDistance	Entity Render Distance
+options.unlimited	Unlimited
+options.numc3ds.hudLocation	HUD location
+options.numc3ds.hudTop	Top screen
+options.numc3ds.hudBottom	Bottom screen
+options.numc3ds.chatSize	Chat Size
+options.numc3ds.chatSmall	Small
+options.numc3ds.chatMedium	Medium
+options.numc3ds.chatDefault	Default

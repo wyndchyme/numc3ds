@@ -1,0 +1,42 @@
+disconnectionScreen.resourcePack	Encountered a problem while downloading or applying resource pack.
+menu.resourcepacks	Resource Packs
+menu.globalpacks	Global Resources
+resourcePack.available.title.packs	Available Packs
+resourcePack.selected.title.packs	Active Packs
+resourcePack.description.default.level	You can edit these in Settings.
+resourcePack.description.bottom.level	Resource packs are applied bottom to top. This means any asset that is in two packs will be overridden by the higher pack. These packs in your world apply on top of your global pack(s).
+resourcePack.header.level	Require players to accept resource packs to join
+resourcePack.requiredDependency.title	Required Dependency
+resourcePack.requiredDependency.body	This pack is a required dependency of another pack that is currently applied.
+resourcePack.missingDependency.title	Missing Dependencies
+resourcePack.missingDependency.body	This pack is missing one or more dependencies.  Would you like to apply it anyway?
+resourcePack.invalid.description	Couldn't parse pack successfully. Click to display errors.
+resourcePack.vanilla.name	Minecraft
+resourcePack.vanilla.description	The classic Minecraft resources.
+resourcePack.city.name	City
+resourcePack.city.description	Ideal for building structures.
+resourcePack.plastic.name	Plastic
+resourcePack.plastic.description	Simple, colorful, and vibrant.
+resourcePack.natural.name	Natural
+resourcePack.natural.description	Designed to give your worlds a more natural look.
+resourcePack.fantasy.name	Fantasy
+resourcePack.fantasy.description	Transport yourselves to a time when knights were heroes.
+resourcePack.cartoon.name	Cartoon
+resourcePack.cartoon.description	Googly eyes! Goofy grins! Turn your world into a toon with this pack.
+resourcePack.candy.name	Candy
+resourcePack.candy.description	Sugarcoat your world and turn every texture into a syrupy snack.
+resourcePack.festive.description	Create a winter wonderland with this snowy seasonal pack.
+resourcePack.steampunk.description	Create your own Industrial Revolution with this Victorian inspired Steampunk texture pack!
+resourcePack.mario.description	Explore a custom Mario-themed world in the Super Mario™ Mash-Up Pack!
+
+resourcePack.description.bottom.global	Resource packs are applied bottom to top. This means any asset that is in two packs will be overridden by the higher pack. Packs in your worlds will apply on top of these global packs. These resources are just for you. No one else will see the resources you set here. Resource Packs in your worlds or worlds you join will apply on top of these global resources.
+
+resourcePack.error.ingame.packs	You cannot change Resource Packs while playing in a world.
+menu.behaviors	Behavior Packs
+resourcePack.available.title.behaviorPacks	Available Behavior Packs
+resourcePack.selected.title.behaviorPacks	Active Behavior Packs
+resourcePack.description.default.behaviorPacks	The default gameplay of Minecraft.
+resourcePack.description.bottom.behaviorPacks	Behavior Packs are applied bottom to top. That means anything that is in two Behavior Packs will be overridden by the higher one.
+resourcePack.header.behavior	Active Behavior Packs apply to all players.
+resourcePack.warning.title	This Is Dangerous!
+resourcePack.warning.body	Adding or removing Behavior Packs after playing a world might break the world and cause you to lose what you created.

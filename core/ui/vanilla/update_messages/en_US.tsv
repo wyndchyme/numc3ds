@@ -1,0 +1,10 @@
+numc3ds.update.check	Check for Updates
+numc3ds.update.title	NuMC3DS Update
+numc3ds.update.checking	Checking for updates...
+numc3ds.update.available	A new update is available.
+numc3ds.update.install	Install Update
+numc3ds.update.installing	Downloading and installing update...
+numc3ds.update.current	NuMC3DS is up to date.
+numc3ds.update.error	Could not update NuMC3DS.
+numc3ds.update.recovery	The old files could not be restored. Backups are in luma/.numc3ds-update.
+numc3ds.update.restart	Update installed. Please close and reopen Minecraft.

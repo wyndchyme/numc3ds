@@ -1,0 +1,8 @@
+addExternalServerScreen.removeButtonLabel	削除
+addExternalServerScreen.removeConfirmation	本当にこのサーバーを削除しますか?
+gui.ok	OK
+gui.cancel	キャンセル
+numc3ds.server.featured	特集サーバー
+numc3ds.server.saved	保存したサーバー
+numc3ds.server.useAddress	アドレスで接続
+numc3ds.server.useInvite	招待コードで接続

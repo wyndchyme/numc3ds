@@ -1,0 +1,132 @@
+{
+  "serialize_name": "CityFolk",
+  "localization_name": "skinpack.CityFolk",
+  "skins": [
+    {
+      "localization_name": "skin.CityFolk.Baker",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Baker.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Barmaid_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Barmaid_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Barman",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Barman.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Baron",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Baron.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Baroness",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Baroness.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Blacksmith",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Blacksmith.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.ButcherSkin",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "ButcherSkin.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Carpenter",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Carpenter.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Chef",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Chef.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.CityFolk",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "CityFolk.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.HolyMan",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "HolyMan.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.HolyWoman",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "HolyWoman.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Jailer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Jailer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.King",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "King.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Mage",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Mage.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Postman",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Postman.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Queen",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Queen.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Shoemaker",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Shoemaker.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Victorian",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Victorian.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.Watchman",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Watchman.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.CityFolk.WeaponSmith",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "WeaponSmith.3dst",
+      "type": "free"
+    }
+  ]
+}

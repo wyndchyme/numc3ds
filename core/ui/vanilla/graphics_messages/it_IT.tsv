@@ -1,0 +1,19 @@
+options.hideHand	Nascondi la mano
+options.fog	Nebbia
+options.showAdvancedVideoSettings	Mostra impostazioni grafiche avanzate #
+options.transparentleaves	Foglie avanzate #
+options.renderClouds	Nuvole #
+options.smooth_lighting	Luce soffusa #
+options.mipmapLevels	Livello di mipmap #
+options.particleRenderDistance	Distanza renderizzazione particelle #
+options.graphics.fast	Semplificata #
+options.graphics.fancy	Avanzata #
+options.off	No #
+options.renderWeather	Meteo	#
+options.numc3ds.hudLocation	Posizione HUD
+options.numc3ds.hudTop	Schermo superiore
+options.numc3ds.hudBottom	Schermo inferiore
+options.numc3ds.chatSize	Dimensione chat
+options.numc3ds.chatSmall	Piccola
+options.numc3ds.chatMedium	Media
+options.numc3ds.chatDefault	Predefinita

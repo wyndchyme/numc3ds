@@ -1,0 +1,40 @@
+options.controllerLayout	컨트롤러 레이아웃
+controls.reset	초기화
+controllerLayoutScreen.resetAllBindings	모든 버튼 초기화
+controllerLayoutScreen.confirmation.reset	모든 버튼을 기본값으로 재설정하시겠습니까?
+controllerLayoutScreen.unassigned	지정 안 됨
+controllerLayoutScreen.cancel	취소
+controllerLayoutScreen.activeBindingNameFormat	> %s <
+container.crafting	제작
+key.jump	점프/위로 비행
+key.drop	아이템 떨어뜨리기
+key.attack	공격 / 파괴
+key.use	아이템 사용/블록 놓기
+key.inventory	소지품
+key.cycleItemLeft	왼쪽 아이템 반복
+key.cycleItemRight	오른쪽 아이템 반복
+key.togglePerspective	시야 전환
+key.sneak	조용히 걷기/아래로 비행
+key.pause	일시 중지
+key.flyUpSlow	저속 고공 비행
+key.flyDownSlow	저속 저공 비행
+key.mobEffects	몹 효과
+key.chat	대화 열기
+key.forward	앞으로 걷기
+key.back	뒤로 걷기
+key.left	왼쪽 움직임
+key.right	오른쪽 움직임
+controller.button.a	A
+controller.button.b	B
+controller.button.x	X
+controller.button.y	Y
+controller.button.l	L
+controller.button.r	R
+controller.button.zl	ZL
+controller.button.zr	ZR
+controller.button.start	START
+controller.button.select	SELECT
+controller.button.up	십자 버튼 위
+controller.button.down	십자 버튼 아래
+controller.button.left	십자 버튼 왼쪽
+controller.button.right	십자 버튼 오른쪽

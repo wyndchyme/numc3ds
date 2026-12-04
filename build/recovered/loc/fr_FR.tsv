@@ -1,0 +1,50 @@
+# Entries present in the 2026-11-16 release but not produced by romfs/loc + message TSVs.
+# key hash	text
+#0c18d3c7	Feuilles élaborées
+#0ed5fef9	%s tronçons
+#1b9ecbe6	Élaborés
+#246bf91c	Rapides
+#353f211b	Ferme la connexion WebSocket, le cas échéant.
+#35c81cd8	Les packs de ressources sont appliqués de bas en haut. Toute ressource se trouvant dans deux packs sera donc écrasée par le pack supérieur. Ces packs dans votre monde s'appliquent par-dessus votre ou vos packs globaux.
+#37f6e331	La version du protocole fournie ne correspond pas à celle de Minecraft
+#39a40034	Utilisation :
+#39fb8137	Mauvais Salt donné. 16 octets attendu avant l'encodage base 64.
+#39fc8078	Renvoie le nom du joueur local.
+#3cce5a1b	Packs actifs
+#422805db	Une autre demande de connexion est active
+#44a3f7b8	Packs de ressources
+#45225388	Échec de connexion au serveur : %1$s
+#48b3bece	Nuages
+#4a6d9956	Niveaux de détails
+#4f14dcf8	Vous pouvez modifier ces choix dans les paramètres.
+#5de8afe3	Clé publique donnée incorrecte. Clé de 120 octets attendue après le formatage PEM.
+#5fe8bb98	Dist. d'affichage
+#65c6bd64	Nous avons rencontré un problème lors du téléchargement ou l'application du pack de ressources.
+#68471d18	Afficher options graphiques avancées
+#7b0d3e16	Corps manquant ou incorrect
+#7f9fc323	Externe
+#8003918b	Imposer les packs de ressources pour se connecter
+#85c400e3	Packs disponibles
+#86ec1f82	%s vous chuchote : %s
+#9b7a755b	Éclairage adouci
+#9c1a4af7	Dépendances manquantes
+#9f7303ed	Ce pack est une dépendance nécessaire à un autre pack déjà appliqué.
+#a40731e2	Tente de se connecter au serveur WebSocket à l'URL indiquée
+#a6763066	Syntaxe : %1$s
+#af40a8d5	Type de requête non valide
+#ba469a44	Vous venez de vous téléporter à %1$s
+#bfe59ea1	Impossible de vider l'inventaire de %1$s car il ne contient aucun objet
+#c282dc99	L'analyse syntaxique du pack n'a pas abouti. Cliquez pour afficher les erreurs.
+#c702bb80	Mode de jeu "%1$s" non valide
+#cf7c00d1	[%s] %s
+#d2a5c95a	%s : %s
+#d36430d3	Connexion établie au serveur : %1$s
+#d467b027	Météo
+#daee18a8	Console de développement
+#e38a73c2	Distance d'affichage des particules
+#ec936271	OFF
+#ecba18bf	Il manque au moins une dépendance pour ce pack. Voulez-vous l'appliquer quand même ?
+#f40e68db	Dépendance nécessaire
+#f42c74d3	Le joueur %s est trop loin pour entendre le son
+#f8417221	Les succès Xbox Live ne sont disponibles que dans les mondes en mode Survie avec commandes de triche désactivées. Si vous continuez, plus aucun succès ne sera gagné dans ce monde, même en modifiant ce choix par la suite.
+#f8c6c3d7	Ressources globales

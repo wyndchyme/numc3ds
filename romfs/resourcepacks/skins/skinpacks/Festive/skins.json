@@ -1,0 +1,96 @@
+{
+  "serialize_name": "Festive",
+  "localization_name": "skinpack.Festive",
+  "skins": [
+    {
+      "localization_name": "skin.Festive.Festive_Pajama_Kid_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Festive_Pajama_Kid_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.Festive_Ski_Bibs_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Festive_Ski_Bibs_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.Festive_Snow_Suit_Kid",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Festive_Snow_Suit_Kid.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.Festive_Sweater_Alex_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Festive_Sweater_Alex_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.father_christmas",
+      "geometry": "geometry.Festive.father_christmas",
+      "texture": "father_christmas.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.gingerbread",
+      "geometry": "geometry.Festive.gingerbreadman",
+      "texture": "gingerbread.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.gingerbread_creeperSlim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "gingerbread_creeperSlim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.greenelf",
+      "geometry": "geometry.Festive.greenelf",
+      "texture": "greenelf.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.mother_christmas",
+      "geometry": "geometry.Festive.mother_christmas",
+      "texture": "mother_christmas.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.mrs_claus_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "mrs_claus_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.parka_steve",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "parka_steve.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.rudolph",
+      "geometry": "geometry.Festive.rudolph",
+      "texture": "rudolph.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.santa",
+      "geometry": "geometry.Festive.santa",
+      "texture": "santa.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.sweater_steve",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "sweater_steve.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Festive.tomte",
+      "geometry": "geometry.Festive.tomte",
+      "texture": "tomte.3dst",
+      "type": "free"
+    }
+  ]
+}

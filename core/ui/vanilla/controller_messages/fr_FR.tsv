@@ -1,0 +1,40 @@
+options.controllerLayout	Configuration de la manette
+controls.reset	Réinit.
+controllerLayoutScreen.resetAllBindings	Rétablir touches par défaut
+controllerLayoutScreen.confirmation.reset	Rétablir la configuration par défaut de tous les boutons ?
+controllerLayoutScreen.unassigned	Non assigné
+controllerLayoutScreen.cancel	Annuler
+controllerLayoutScreen.activeBindingNameFormat	> %s <
+container.crafting	Fabrication
+key.jump	Sauter/Voler Haut
+key.drop	Jeter objet
+key.attack	Attaquer/détruire
+key.use	Utiliser un objet/placer un bloc
+key.inventory	Inventaire
+key.cycleItemLeft	Cycle objet gauche
+key.cycleItemRight	Cycle objet droit
+key.togglePerspective	Changer de point de vue
+key.sneak	Se faufiler/Voler Bas
+key.pause	Pause
+key.flyUpSlow	Voler doucement vers le haut
+key.flyDownSlow	Voler doucement vers le bas
+key.mobEffects	Effets créatures
+key.chat	Ouvrir le tchat
+key.forward	Avancer
+key.back	Reculer
+key.left	Aller à gauche
+key.right	Aller à droite
+controller.button.a	A
+controller.button.b	B
+controller.button.x	X
+controller.button.y	Y
+controller.button.l	L
+controller.button.r	R
+controller.button.zl	ZL
+controller.button.zr	ZR
+controller.button.start	START
+controller.button.select	SELECT
+controller.button.up	Croix directionnelle Haut
+controller.button.down	Croix directionnelle Bas
+controller.button.left	Croix directionnelle Gauche
+controller.button.right	Croix directionnelle Droite

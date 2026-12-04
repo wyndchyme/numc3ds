@@ -1,0 +1,19 @@
+options.hideHand	손 숨기기
+options.fog	안개
+options.showAdvancedVideoSettings	고급 비디오 설정 표시 #
+options.transparentleaves	장식용 잎 #
+options.renderClouds	구름 #
+options.smooth_lighting	부드러운 조명 효과 #
+options.mipmapLevels	밉맵 레벨 #
+options.particleRenderDistance	파티클 렌더링 거리 #
+options.graphics.fast	빠르게 #
+options.graphics.fancy	장식용 #
+options.off	끄기 #
+options.renderWeather	날씨	#
+options.numc3ds.hudLocation	HUD 위치
+options.numc3ds.hudTop	위 화면
+options.numc3ds.hudBottom	아래 화면
+options.numc3ds.chatSize	채팅 크기
+options.numc3ds.chatSmall	작게
+options.numc3ds.chatMedium	중간
+options.numc3ds.chatDefault	기본

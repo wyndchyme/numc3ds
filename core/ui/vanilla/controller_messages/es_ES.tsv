@@ -1,0 +1,40 @@
+options.controllerLayout	Diseño de controles
+controls.reset	Reiniciar
+controllerLayoutScreen.resetAllBindings	Restablecer todos los botones
+controllerLayoutScreen.confirmation.reset	¿Restablecer los botones por defecto?
+controllerLayoutScreen.unassigned	Sin asignar
+controllerLayoutScreen.cancel	Cancelar
+controllerLayoutScreen.activeBindingNameFormat	> %s <
+container.crafting	Fabricación
+key.jump	Saltar/Volar hacia arriba
+key.drop	Soltar objeto
+key.attack	Atacar/Destruir
+key.use	Usar objeto/Colocar bloque
+key.inventory	Inventario
+key.cycleItemLeft	Cambiar objeto (izda)
+key.cycleItemRight	Cambiar objeto (dcha.)
+key.togglePerspective	Cambiar perspectiva
+key.sneak	Agachar/Volar hacia abajo
+key.pause	Pausa
+key.flyUpSlow	Volar arriba despacio
+key.flyDownSlow	Volar abajo despacio
+key.mobEffects	Efecto de la criatura
+key.chat	Abrir chat
+key.forward	Caminar hacia delante
+key.back	Caminar hacia atrás
+key.left	Caminar hacia la izquierda
+key.right	Caminar hacia la derecha
+controller.button.a	A
+controller.button.b	B
+controller.button.x	X
+controller.button.y	Y
+controller.button.l	L
+controller.button.r	R
+controller.button.zl	ZL
+controller.button.zr	ZR
+controller.button.start	START
+controller.button.select	SELECT
+controller.button.up	Cruz de control Arriba
+controller.button.down	Cruz de control Abajo
+controller.button.left	Cruz de control Izquierda
+controller.button.right	Cruz de control Derecha

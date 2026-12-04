@@ -1,0 +1,9 @@
+progressScreen.dialog.title.resourcePack	Download World Resource Packs?
+progressScreen.dialog.message.resourcePackOptional	This world has Resource Packs applied to it. Would you like to download them before you join?
+progressScreen.dialog.message.resourcePackRequired	This world has Resource Packs applied to it that you must download to join. Would you like to download them and join?
+disconnectionScreen.resourcePack	Encountered a problem while downloading or applying resource pack.
+progressScreen.title.downloading	Downloading packs %1
+progressScreen.title.applyingPacks	Syncing pack with server...
+progressScreen.message.initializingDownload	Initializing Download
+progressScreen.message.downloadingContent	Downloading Content
+progressScreen.message.copyingPacks	Saving World Resource Packs

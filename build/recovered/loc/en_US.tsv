@@ -1,0 +1,23 @@
+# Entries present in the 2026-11-16 release but not produced by romfs/loc + message TSVs.
+# key hash	text
+#353f211b	Closes websocket connection if there is one.
+#37f6e331	Provided protocol version doesn't match Minecraft's protocol version
+#39a40034	Usage:
+#39fb8137	Bad salt given. Expected a 16 bytes before base 64 encoding.
+#39fc8078	Returns the local player name.
+#422805db	Another connection request is currently running
+#45225388	Could not connect to server: %1$s
+#5de8afe3	Bad public key given. Expected 120 byte key after PEM formatting.
+#7b0d3e16	Body is missing or malformed
+#7f9fc323	External
+#86ec1f82	%s whispers to you: %s
+#a40731e2	Attempts to connect to the websocket server on the provided URL
+#a6763066	Usage: %1$s
+#af40a8d5	Invalid request type
+#ba469a44	You have been teleported to %1$s
+#bfe59ea1	Could not clear the inventory of %1$s
+#c702bb80	Game mode '%1$s' is invalid
+#cf7c00d1	[%s] %s
+#d36430d3	Connection established to server: %1$s
+#daee18a8	DevConsole
+#f42c74d3	Player %s is too far away to hear the sound

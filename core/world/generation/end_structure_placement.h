@@ -1,0 +1,4 @@
+#ifndef NUMC3DS_END_STRUCTURE_PLACEMENT_H
+#define NUMC3DS_END_STRUCTURE_PLACEMENT_H
+int end_structure_placement_install();
+#endif

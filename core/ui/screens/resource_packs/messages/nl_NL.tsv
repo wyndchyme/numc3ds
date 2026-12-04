@@ -1,0 +1,42 @@
+disconnectionScreen.resourcePack	Er is een probleem opgetreden bij het downloaden of toepassen van hulpbronpakket. #
+menu.resourcepacks	Hulpbronpakketten #
+menu.globalpacks	Globale hulpbronnen #
+resourcePack.available.title.packs	Beschikbare pakketten #
+resourcePack.selected.title.packs	Actieve pakketten #
+resourcePack.description.default.level	Je kunt deze bewerken in Instellingen. #
+resourcePack.description.bottom.level	Hulpbronpakketten worden van onder naar boven toegepast. Dit betekent dat als iets in twee Gedragpakketten zit, het middel uit het hogere pakket voorrang krijgt. Deze pakketten in jouw wereld worden bovenop je algemene pakket(ten) toegepast. #
+resourcePack.header.level	Spelers moeten hulpbronpakketten accepteren #
+resourcePack.requiredDependency.title	Vereiste afhankelijkheid #
+resourcePack.requiredDependency.body	Dit pakket is een vereiste afhankelijkheid van een ander pakket dat momenteel is toegepast. #
+resourcePack.missingDependency.title	Afhankelijkheden ontbreken #
+resourcePack.missingDependency.body	Er ontbreken een of meer afhankelijkheden voor dit pakket. Wil je het toch toepassen? #
+resourcePack.invalid.description	Kan pakket niet parseren. Klik om fouten weer te geven. #
+resourcePack.vanilla.name	Minecraft
+resourcePack.vanilla.description	De klassieke Minecraft-hulpbronnen.
+resourcePack.city.name	Stad
+resourcePack.city.description	Ideaal voor de constructie van bouwwerken.
+resourcePack.plastic.name	Plastic
+resourcePack.plastic.description	Eenvoudig, kleurrijk en levendig.
+resourcePack.natural.name	Natural
+resourcePack.natural.description	Ontworpen om je werelden een meer natuurlijke uitstraling te geven.
+resourcePack.fantasy.name	Fantasie
+resourcePack.fantasy.description	Breng jezelf naar de tijd toen ridders helden waren.
+resourcePack.cartoon.name	Tekenfilm
+resourcePack.cartoon.description	Wiebeloogjes! Gekke bekken! Met dit pakket wordt je wereld een tekenfilm.
+resourcePack.candy.name	Candy
+resourcePack.candy.description	Strooi wat suiker over je werelden en verander elke texture in een stroperig snoepje.
+resourcePack.festive.description	Creëer een prachtig winterlandschap met dit sneeuwgevulde pakket.
+resourcePack.steampunk.description	Creëer je eigen industriële revolutie met dit door het Victoriaanse tijdperk geïnspireerde steampunk-textuurpakket!
+resourcePack.mario.description	Verken een speciaal ontworpen Mario-wereld in het Super Mario™ Mash-Up-pakket!
+
+resourcePack.description.bottom.global	Hulpbronpakketten worden van onder naar boven toegepast. Dit betekent dat als een middel zich in twee pakketten bevindt, het middel uit het hogere pakket voorrang krijgt. Pakketten in jouw wereld worden toegepast bovenop deze algemene pakketten. Deze hulpbronnen zijn er alleen voor jou. Niemand anders ziet de hulpbronnen die je hier instelt. Hulpbronpakketten in jouw wereld of de werelden waar je aan meedoet, worden toegepast bovenop deze algemene hulpbronnen.
+
+resourcePack.error.ingame.packs	Je kunt geen Hulpbronpakketten wijzigen tijdens het spelen.
+menu.behaviors	Gedragspakketten
+resourcePack.available.title.behaviorPacks	Beschikbare gedragspakketten
+resourcePack.selected.title.behaviorPacks	Actieve gedragspakketten
+resourcePack.description.default.behaviorPacks	De standaardgameplay van Minecraft.
+resourcePack.description.bottom.behaviorPacks	Gedragspakketten worden van onder naar boven toegepast. Dit betekent dat als iets in twee gedragspakketten zit, het middel uit het hogere pakket voorrang krijgt.
+resourcePack.header.behavior	Actieve gedragspakketten gelden voor alle spelers.
+resourcePack.warning.title	Dit is gevaarlijk!
+resourcePack.warning.body	Als je Gedragspakketten toevoegt of verwijdert nadat je een wereld speelt, kan de wereld breken en kun je verliezen wat je al hebt gemaakt.

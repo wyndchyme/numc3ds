@@ -1,0 +1,4 @@
+/build/obj/
+/build/gen/
+/build/out/
+__pycache__/

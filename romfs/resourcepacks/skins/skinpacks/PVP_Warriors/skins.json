@@ -1,0 +1,150 @@
+{
+  "serialize_name": "PVP_Warriors",
+  "localization_name": "skinpack.PVP_Warriors",
+  "skins": [
+    {
+      "localization_name": "skin.PVP_Warriors.Desert_Archer_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Desert_Archer_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Desert_Brawler_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Desert_Brawler_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Desert_Brewer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Desert_Brewer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Desert_Engineer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Desert_Engineer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Desert_Griefer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Desert_Griefer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Desert_Hunter",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Desert_Hunter.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Desert_Husk_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Desert_Husk_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Desert_Tamer_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Desert_Tamer_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Forest_Archer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Forest_Archer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Forest_Brawler",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Forest_Brawler.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Forest_Brewer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Forest_Brewer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Forest_Engineer_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Forest_Engineer_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Forest_Griefer_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Forest_Griefer_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Forest_Hunter_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Forest_Hunter_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Forest_Tamer_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Forest_Tamer_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.Forest_Woodbeast_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Forest_Woodbeast_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.tundra_archer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "tundra_archer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.tundra_brawler",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "tundra_brawler.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.tundra_brewer_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "tundra_brewer_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.tundra_engineer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "tundra_engineer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.tundra_griefer_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "tundra_griefer_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.tundra_hunter_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "tundra_hunter_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.tundra_stray",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "tundra_stray.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.PVP_Warriors.tundra_tamer_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "tundra_tamer_slim.3dst",
+      "type": "free"
+    }
+  ]
+}

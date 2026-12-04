@@ -1,0 +1,9 @@
+progressScreen.dialog.title.resourcePack	Welt-Ressourcenpakete herunterladen?
+progressScreen.dialog.message.resourcePackOptional	Zu dieser Welt gibt es Ressourcenpakete. Möchtest du sie herunterladen, bevor du beitrittst?
+progressScreen.dialog.message.resourcePackRequired	Zu dieser Welt gibt es Ressourcenpakete, die du zum Beitritt herunterladen musst. Möchtest du sie herunterladen und beitreten?
+disconnectionScreen.resourcePack	Beim Herunterladen oder Anwenden des Ressourcenpakets ist ein Problem aufgetreten.
+progressScreen.title.downloading	Pakete %1 werden heruntergeladen
+progressScreen.title.applyingPacks	Paket wird mit dem Server synchronisiert ...
+progressScreen.message.initializingDownload	Download wird initialisiert
+progressScreen.message.downloadingContent	Inhalt wird heruntergeladen ...
+progressScreen.message.copyingPacks	Welt-Ressourcenpakete werden gespeichert

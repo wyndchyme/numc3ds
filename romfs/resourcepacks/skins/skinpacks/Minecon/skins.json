@@ -1,0 +1,60 @@
+{
+  "serialize_name": "Minecon",
+  "localization_name": "skinpack.Minecon",
+  "skins": [
+    {
+      "localization_name": "skin.Minecon.Minecon2011Cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Minecon2011Cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Minecon.Minecon2012Cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Minecon2012Cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Minecon.Minecon2013Cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Minecon2013Cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Minecon.Minecon2015Cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Minecon2015Cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Minecon.Minecon2016Cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Minecon2016Cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Minecon.forest_pvp",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "forest_pvp.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Minecon.ice_explorer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "ice_explorer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Minecon.mesa_crafter",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "mesa_crafter.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Minecon.ocean_inventor",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "ocean_inventor.3dst",
+      "type": "free"
+    }
+  ]
+}

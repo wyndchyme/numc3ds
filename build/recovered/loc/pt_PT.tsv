@@ -1,0 +1,50 @@
+# Entries present in the 2026-11-16 release but not produced by romfs/loc + message TSVs.
+# key hash	text
+#0c18d3c7	Folhas de Fantasia
+#0ed5fef9	%s chunks
+#1b9ecbe6	Fantasia
+#246bf91c	Rápidos
+#353f211b	Fecha a ligação por websocket, se houver.
+#35c81cd8	Os pacotes de recursos são aplicados de baixo para cima. Isto quer dizer que um artigo que esteja em dois pacotes será substituído pelo pacote mais acima. Estes pacotes no teu mundo sobrepõem-se ao teu pacote global, ou aos teus pacotes globais.
+#37f6e331	A versão do protocolo fornecida não corresponde à versão do protocolo de Minecraft
+#39a40034	Uso:
+#39fb8137	Fornecido salt incorreto. Esperados 16 bytes antes da codificação base 64.
+#39fc8078	Devolve o nome do jogador local.
+#3cce5a1b	Pacotes Ativos
+#422805db	Outro pedido de ligação está atualmente em execução
+#44a3f7b8	Pacotes de Recursos
+#45225388	Não foi possível ligar ao servidor: %1$s
+#48b3bece	Nuvens
+#4a6d9956	Níveis mipmap
+#4f14dcf8	Podes editá-los nas Definições.
+#5de8afe3	Fornecida chave pública incorreta. Esperada chave de 120 bytes após a formatação de PEM.
+#5fe8bb98	Distância de Processamento
+#65c6bd64	Foi encontrado um problema ao transferir ou aplicar o pacote de recursos.
+#68471d18	Mostrar Configurações de Vídeo Avançadas
+#7b0d3e16	Falta o corpo, ou este está deformado
+#7f9fc323	Exterior
+#8003918b	Exige que os jogadores aceitem os pacotes de recursos para se juntarem ao jogo
+#85c400e3	Pacotes Disponíveis
+#86ec1f82	%s sussurrou para ti: %s
+#9b7a755b	Iluminação Suave
+#9c1a4af7	Dependências em Falta
+#9f7303ed	Este pacote é uma dependência necessária de outro pacote que está atualmente aplicado.
+#a40731e2	Tentativas para ligar ao servidor websocket no URL fornecido
+#a6763066	Utilização: %1$s
+#af40a8d5	Tipo de pedido inválido
+#ba469a44	Foste teletransportado para %1$s
+#bfe59ea1	Não foi possível apagar o inventário de %1$s
+#c282dc99	A análise do pacote não foi bem-sucedida. Clica para apresentar os erros.
+#c702bb80	O modo de jogo '%1$s' é inválido
+#cf7c00d1	[%s] %s
+#d2a5c95a	%s: %s
+#d36430d3	Ligação estabelecida ao servidor: %1$s
+#d467b027	Clima
+#daee18a8	DevConsole
+#e38a73c2	Distância de Composição de Partículas
+#ec936271	Desligado
+#ecba18bf	Falta uma ou mais dependências a este pacote. Queres aplicá-lo na mesma?
+#f40e68db	Dependência Necessária
+#f42c74d3	O(A) jogador(a) %s está muito longe para ouvir o som
+#f8417221	As conquistas Xbox Live só estão disponíveis em mundos no Modo de Sobrevivência e sem cheats. Se continuares, ninguém obterá conquistas enquanto jogar neste mundo, ainda que alteres as definições antes de jogares.
+#f8c6c3d7	Recursos Globais

@@ -1,0 +1,10 @@
+numc3ds.update.check	アップデートを確認
+numc3ds.update.title	NuMC3DS のアップデート
+numc3ds.update.checking	アップデートを確認中…
+numc3ds.update.available	新しいアップデートがあります。
+numc3ds.update.install	アップデートをインストール
+numc3ds.update.installing	アップデートをダウンロードしてインストール中…
+numc3ds.update.current	NuMC3DS は最新版です。
+numc3ds.update.error	NuMC3DS を更新できませんでした。
+numc3ds.update.recovery	ファイルを復元できませんでした。バックアップは luma/.numc3ds-update にあります。
+numc3ds.update.restart	アップデートが完了しました。Minecraft を終了して再起動してください。

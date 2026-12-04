@@ -1,0 +1,19 @@
+options.hideHand	Ocultar mão
+options.fog	Nevoeiro
+options.showAdvancedVideoSettings	Mostrar Configurações de Vídeo Avançadas #
+options.transparentleaves	Folhas de Fantasia #
+options.renderClouds	Nuvens #
+options.smooth_lighting	Iluminação Suave #
+options.mipmapLevels	Níveis mipmap #
+options.particleRenderDistance	Distância de Composição de Partículas #
+options.graphics.fast	Rápidos #
+options.graphics.fancy	Fantasia #
+options.off	Desligado #
+options.renderWeather	Clima	#
+options.numc3ds.hudLocation	Posição do HUD
+options.numc3ds.hudTop	Ecrã superior
+options.numc3ds.hudBottom	Ecrã inferior
+options.numc3ds.chatSize	Tamanho da conversa
+options.numc3ds.chatSmall	Pequeno
+options.numc3ds.chatMedium	Médio
+options.numc3ds.chatDefault	Predefinido

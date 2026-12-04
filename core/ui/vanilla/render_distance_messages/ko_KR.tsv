@@ -1,0 +1,4 @@
+options.renderDistance	렌더링 거리	#
+options.renderDistanceFormat	%s 청크	#
+options.sliderLabelFormat	%s: %s	#
+options.renderDistance.performanceWarning	이 렌더 거리에서는 게임 성능이 보장되지 않습니다. 계속하시겠습니까?

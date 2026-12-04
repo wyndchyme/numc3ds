@@ -1,0 +1,8 @@
+addExternalServerScreen.removeButtonLabel	Remove
+addExternalServerScreen.removeConfirmation	Are you sure you want to remove this server?
+gui.ok	OK
+gui.cancel	Cancel
+numc3ds.server.featured	Featured Servers
+numc3ds.server.saved	Saved Servers
+numc3ds.server.useAddress	Use server address
+numc3ds.server.useInvite	Use invite code

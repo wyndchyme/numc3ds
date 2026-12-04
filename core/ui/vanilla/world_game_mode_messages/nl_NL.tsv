@@ -1,0 +1,9 @@
+createWorldScreen.gameMode.adventure	Avontuur
+createWorldScreen.levelSize.infinite	Oneindig
+createWorldScreen.infiniteWarning	Oneindige werelden zijn experimenteel. Op grote afstanden is de stabiliteit niet gegarandeerd. Doorgaan?
+createWorldScreen.action.editLocal	Oneindig maken!
+generator.old	Oud
+menu.convertingLevel	Wereld converteren...
+menu.makingBackup	Back-up maken...
+menu.saving	Opslaan...
+numc3ds.worldConversion.failed	De wereld kon niet worden geconverteerd.

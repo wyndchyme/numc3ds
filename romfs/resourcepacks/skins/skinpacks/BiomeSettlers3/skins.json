@@ -1,0 +1,162 @@
+{
+  "serialize_name": "BiomeSettlers3",
+  "localization_name": "skinpack.BiomeSettlers3",
+  "skins": [
+    {
+      "localization_name": "skin.BiomeSettlers3.BiomeSettlers3",
+      "geometry": "geometry.BiomeSettlers3.EndArcher",
+      "texture": "BiomeSettlers3.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.EndArcher",
+      "geometry": "geometry.BiomeSettlers3.EndArcher",
+      "texture": "EndArcher.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.EndBrawler",
+      "geometry": "geometry.BiomeSettlers3.EndBrawler",
+      "texture": "EndBrawler.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.EndBrewer",
+      "geometry": "geometry.BiomeSettlers3.EndBrewer",
+      "texture": "EndBrewer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.EndEngineer",
+      "geometry": "geometry.BiomeSettlers3.EndEngineer",
+      "texture": "EndEngineer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.EndGriefer",
+      "geometry": "geometry.BiomeSettlers3.EndGriefer",
+      "texture": "EndGriefer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.EndHunter",
+      "geometry": "geometry.BiomeSettlers3.EndHunter",
+      "texture": "EndHunter.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.EndTamer",
+      "geometry": "geometry.BiomeSettlers3.EndTamer",
+      "texture": "EndTamer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.EndZealot",
+      "geometry": "geometry.BiomeSettlers3.EndZealot",
+      "texture": "EndZealot.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.FarlandArcher",
+      "geometry": "geometry.BiomeSettlers3.FarlandArcher",
+      "texture": "FarlandArcher.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.FarlandBrawler",
+      "geometry": "geometry.BiomeSettlers3.FarlandBrawler",
+      "texture": "FarlandBrawler.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.FarlandBrewer",
+      "geometry": "geometry.BiomeSettlers3.FarlandBrewer",
+      "texture": "FarlandBrewer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.FarlandEngineer",
+      "geometry": "geometry.BiomeSettlers3.FarlandEngineer",
+      "texture": "FarlandEngineer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.FarlandGriefer",
+      "geometry": "geometry.BiomeSettlers3.FarlandGriefer",
+      "texture": "FarlandGriefer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.FarlandHunter",
+      "geometry": "geometry.BiomeSettlers3.FarlandHunter",
+      "texture": "FarlandHunter.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.FarlandMiner",
+      "geometry": "geometry.BiomeSettlers3.FarlandMiner",
+      "texture": "FarlandMiner.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.FarlandTamer",
+      "geometry": "geometry.BiomeSettlers3.FarlandTamer",
+      "texture": "FarlandTamer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.FarlandZealot",
+      "geometry": "geometry.BiomeSettlers3.FarlandZealot",
+      "texture": "FarlandZealot.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.OceanArcher",
+      "geometry": "geometry.BiomeSettlers3.OceanArcher",
+      "texture": "OceanArcher.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.OceanBrawler",
+      "geometry": "geometry.BiomeSettlers3.OceanBrawler",
+      "texture": "OceanBrawler.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.OceanBrewer",
+      "geometry": "geometry.BiomeSettlers3.OceanBrewer",
+      "texture": "OceanBrewer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.OceanEngineer",
+      "geometry": "geometry.BiomeSettlers3.OceanEngineer",
+      "texture": "OceanEngineer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.OceanGriefer",
+      "geometry": "geometry.BiomeSettlers3.OceanGriefer",
+      "texture": "OceanGriefer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.OceanHunter",
+      "geometry": "geometry.BiomeSettlers3.OceanHunter",
+      "texture": "OceanHunter.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.OceanTamer",
+      "geometry": "geometry.BiomeSettlers3.OceanTamer",
+      "texture": "OceanTamer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BiomeSettlers3.OceanZealot",
+      "geometry": "geometry.BiomeSettlers3.OceanZealot",
+      "texture": "OceanZealot.3dst",
+      "type": "free"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+progressScreen.dialog.title.resourcePack	¿Descargar paquetes de recursos del mundo?
+progressScreen.dialog.message.resourcePackOptional	A este mundo se le han aplicado packs de recursos. ¿Quieres descargarlos antes de unirte?
+progressScreen.dialog.message.resourcePackRequired	A este mundo se le han aplicado packs de recursos que debes descargar para unirte. ¿Quieres descargarlos y unirte?
+disconnectionScreen.resourcePack	Se ha encontrado un problema mientras se descargaba o aplicaba el paquete de recursos.
+progressScreen.title.downloading	Descargando packs %1.
+progressScreen.title.applyingPacks	Sincronizando pack con el servidor...
+progressScreen.message.initializingDownload	Iniciando descarga
+progressScreen.message.downloadingContent	Descargando contenido
+progressScreen.message.copyingPacks	Guardando paquetes de recursos del mundo

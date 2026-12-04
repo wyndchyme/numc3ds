@@ -1,0 +1,4 @@
+options.renderDistance	表示距離	#
+options.renderDistanceFormat	%s チャンク	#
+options.sliderLabelFormat	%s: %s	#
+options.renderDistance.performanceWarning	この描画距離ではゲームの動作を保証できません。続行しますか？

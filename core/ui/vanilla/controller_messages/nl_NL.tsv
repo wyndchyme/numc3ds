@@ -1,0 +1,40 @@
+options.controllerLayout	Controllerindeling
+controls.reset	Herstellen
+controllerLayoutScreen.resetAllBindings	Alle knoppen opnieuw instellen
+controllerLayoutScreen.confirmation.reset	Alle knoppen opnieuw instellen op de standaardinstelling?
+controllerLayoutScreen.unassigned	Niet-toegewezen
+controllerLayoutScreen.cancel	Annuleren
+controllerLayoutScreen.activeBindingNameFormat	> %s <
+container.crafting	Vervaardiging
+key.jump	Springen/omhoog vliegen
+key.drop	Item laten vallen
+key.attack	Aanvallen/Vernietigen
+key.use	Item gebruiken/Blok plaatsen
+key.inventory	Inventaris
+key.cycleItemLeft	Item naar links verwisselen
+key.cycleItemRight	Item naar rechts verwisselen
+key.togglePerspective	Schakelen tussen perspectief
+key.sneak	Sluipen/omlaag vliegen
+key.pause	Pauzeren
+key.flyUpSlow	Vlieg langzaam omhoog
+key.flyDownSlow	Vlieg langzaam omlaag
+key.mobEffects	Mobeffecten
+key.chat	Chat openen
+key.forward	Vooruit lopen
+key.back	Achteruit lopen
+key.left	Zijwaarts naar links
+key.right	Zijwaarts naar rechts
+controller.button.a	A
+controller.button.b	B
+controller.button.x	X
+controller.button.y	Y
+controller.button.l	L
+controller.button.r	R
+controller.button.zl	ZL
+controller.button.zr	ZR
+controller.button.start	START
+controller.button.select	SELECT
+controller.button.up	Richtingsknop Omhoog
+controller.button.down	Richtingsknop Omlaag
+controller.button.left	Richtingsknop Links
+controller.button.right	Richtingsknop Rechts

@@ -1,0 +1,96 @@
+{
+  "serialize_name": "Redstone",
+  "localization_name": "skinpack.Redstone",
+  "skins": [
+    {
+      "localization_name": "skin.Redstone.Redstone_Architect_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Redstone_Architect_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Artisan_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Redstone_Artisan_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Chemist",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Redstone_Chemist.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Composer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Redstone_Composer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Electrician",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Redstone_Electrician.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Experimenter_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Redstone_Experimenter_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Golem",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Redstone_Golem.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Hoarder",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Redstone_Hoarder.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Miner_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Redstone_Miner_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Programmer_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Redstone_Programmer_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Prospector_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Redstone_Prospector_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Rail_Rider_Slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Redstone_Rail_Rider_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_TNT_Technician",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Redstone_TNT_Technician.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Tinkerer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Redstone_Tinkerer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Redstone.Redstone_Trapper",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Redstone_Trapper.3dst",
+      "type": "free"
+    }
+  ]
+}

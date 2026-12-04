@@ -1,0 +1,9 @@
+progressScreen.dialog.title.resourcePack	世界のリソース パックをダウンロードしますか?
+progressScreen.dialog.message.resourcePackOptional	この世界にはリソース パックが適用されています。参加する前にダウンロードしますか?
+progressScreen.dialog.message.resourcePackRequired	この世界にはリソース パックが適用されていて、参加するにはダウンロードが必要です。ダウンロードして参加しますか?
+disconnectionScreen.resourcePack	リソース パックをダウンロードまたは適用中に問題が発生しました。
+progressScreen.title.downloading	パックをダウンロード中 %1
+progressScreen.title.applyingPacks	パックをサーバーと同期しています...
+progressScreen.message.initializingDownload	ダウンロードを初期化中
+progressScreen.message.downloadingContent	コンテンツをダウンロードしています
+progressScreen.message.copyingPacks	世界のリソース パックを保存中

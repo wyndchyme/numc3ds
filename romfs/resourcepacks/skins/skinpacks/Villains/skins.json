@@ -1,0 +1,114 @@
+{
+  "serialize_name": "Villains",
+  "localization_name": "skinpack.Villains",
+  "skins": [
+    {
+      "localization_name": "skin.Villains.Bisector",
+      "geometry": "geometry.Villains.Bisector",
+      "texture": "Bisector.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.CakeManiac",
+      "geometry": "geometry.Villains.CakeManiac",
+      "texture": "CakeManiac.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.Doorman",
+      "geometry": "geometry.Villains.Doorman",
+      "texture": "Doorman.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.DungeonSpector",
+      "geometry": "geometry.Villains.DungeonSpector",
+      "texture": "DungeonSpector.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.Enchantro",
+      "geometry": "geometry.Villains.Enchantro",
+      "texture": "Enchantro.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.Eyece",
+      "geometry": "geometry.Villains.Eyece",
+      "texture": "Eyece.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.Frankencrafter",
+      "geometry": "geometry.Villains.Frankencrafter",
+      "texture": "Frankencrafter.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.LavaFiend",
+      "geometry": "geometry.Villains.LavaFiend",
+      "texture": "LavaFiend.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.Patchkin",
+      "geometry": "geometry.Villains.Patchkin",
+      "texture": "Patchkin.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.RedstoneZealot",
+      "geometry": "geometry.Villains.RedstoneZealot",
+      "texture": "RedstoneZealot.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.SilverfishMonger",
+      "geometry": "geometry.Villains.SilverfishMonger",
+      "texture": "SilverfishMonger.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.Slymime",
+      "geometry": "geometry.Villains.Slymime",
+      "texture": "Slymime.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.StrongholdMonarch",
+      "geometry": "geometry.Villains.StrongholdMonarch",
+      "texture": "StrongholdMonarch.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.StrongholdSeer",
+      "geometry": "geometry.Villains.StrongholdSeer",
+      "texture": "StrongholdSeer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.Swindler",
+      "geometry": "geometry.Villains.Swindler",
+      "texture": "Swindler.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.TerrorSpawner",
+      "geometry": "geometry.Villains.TerrorSpawner",
+      "texture": "TerrorSpawner.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.Villains",
+      "geometry": "geometry.Villains.Bisector",
+      "texture": "Villains.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Villains.endergaunt",
+      "geometry": "geometry.Villains.Endergaunt",
+      "texture": "endergaunt.3dst",
+      "type": "free"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "serialize_name": "JTTW",
+  "localization_name": "skinpack.JTTW",
+  "skins": [
+    {
+      "localization_name": "skin.JTTW.Baigujing_Slim",
+      "geometry": "skin.JourneyToTheWest.baigujing_slim",
+      "texture": "Baigujing_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.Jade_Emperor",
+      "geometry": "skin.JourneyToTheWest.jade_emperor",
+      "texture": "Jade_Emperor.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.Many_Eyed_Demon_Lord",
+      "geometry": "skin.JourneyToTheWest.many_eyed_demon_lord",
+      "texture": "Many_Eyed_Demon_Lord.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.Red_Boy",
+      "geometry": "skin.JourneyToTheWest.red_boy",
+      "texture": "Red_Boy.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.Scorpion_Demon_Slim",
+      "geometry": "skin.JourneyToTheWest.scorpion_demon_slim",
+      "texture": "Scorpion_Demon_Slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.blackwinddemon",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "blackwinddemon.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.bull_demon_king",
+      "geometry": "skin.JourneyToTheWest.bull_demon_king",
+      "texture": "bull_demon_king.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.guanyin_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "guanyin_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.lady_earth_flow_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "lady_earth_flow_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.monkeyking",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "monkeyking.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.princess_iron_fan_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "princess_iron_fan_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.sha_wujing",
+      "geometry": "skin.JourneyToTheWest.sha_wujing",
+      "texture": "sha_wujing.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.spider_demon_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "spider_demon_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.xuangzang_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "xuangzang_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.JTTW.zhu_bajie",
+      "geometry": "skin.JourneyToTheWest.zhu_bajie",
+      "texture": "zhu_bajie.3dst",
+      "type": "free"
+    }
+  ]
+}

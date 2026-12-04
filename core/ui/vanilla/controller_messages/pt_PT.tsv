@@ -1,0 +1,40 @@
+options.controllerLayout	Esquema de Comando
+controls.reset	Repor
+controllerLayoutScreen.resetAllBindings	Repor Todos os Botões
+controllerLayoutScreen.confirmation.reset	Repor todos os botões para padrão?
+controllerLayoutScreen.unassigned	Não atribuído
+controllerLayoutScreen.cancel	Cancelar
+controllerLayoutScreen.activeBindingNameFormat	> %s <
+container.crafting	Criação
+key.jump	Saltar/Voar Para Cima
+key.drop	Largar Item
+key.attack	Atacar/Destruir
+key.use	Usar Item/Colocar Bloco
+key.inventory	Inventário
+key.cycleItemLeft	Mudar Item (esq.)
+key.cycleItemRight	Mudar Item (dir.)
+key.togglePerspective	Mudar Câmara
+key.sneak	Agachar/Voar Para Baixo
+key.pause	Pausar
+key.flyUpSlow	Voo Lento p/ Cima
+key.flyDownSlow	Voo Lento p/ Baixo
+key.mobEffects	Efeitos de Criaturas
+key.chat	Abrir o Chat
+key.forward	Andar para a frente
+key.back	Andar para trás
+key.left	Andar para a esquerda
+key.right	Andar para a direita
+controller.button.a	A
+controller.button.b	B
+controller.button.x	X
+controller.button.y	Y
+controller.button.l	L
+controller.button.r	R
+controller.button.zl	ZL
+controller.button.zr	ZR
+controller.button.start	START
+controller.button.select	SELECT
+controller.button.up	Botão direcional Cima
+controller.button.down	Botão direcional Baixo
+controller.button.left	Botão direcional Esquerda
+controller.button.right	Botão direcional Direita

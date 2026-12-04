@@ -1,0 +1,4 @@
+options.renderDistance	Sichtweite	#
+options.renderDistanceFormat	%s Chunks	#
+options.sliderLabelFormat	%s: %s	#
+options.renderDistance.performanceWarning	Die Spielleistung ist bei dieser Sichtweite nicht garantiert. Fortfahren?

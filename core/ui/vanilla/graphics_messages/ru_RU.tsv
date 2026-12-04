@@ -1,0 +1,19 @@
+options.hideHand	Скрыть руку
+options.fog	Туман
+options.showAdvancedVideoSettings	Показать расширенные настройки видео #
+options.transparentleaves	Пышная листва #
+options.renderClouds	Облака #
+options.smooth_lighting	Мягкое освещение #
+options.mipmapLevels	Уровень MIP-текстур #
+options.particleRenderDistance	Дистанция визуализации частиц #
+options.graphics.fast	Быстрая #
+options.graphics.fancy	Причудливое #
+options.off	Выкл. #
+options.renderWeather	Погода	#
+options.numc3ds.hudLocation	Расположение интерфейса
+options.numc3ds.hudTop	Верхний экран
+options.numc3ds.hudBottom	Нижний экран
+options.numc3ds.chatSize	Размер чата
+options.numc3ds.chatSmall	Маленький
+options.numc3ds.chatMedium	Средний
+options.numc3ds.chatDefault	По умолчанию

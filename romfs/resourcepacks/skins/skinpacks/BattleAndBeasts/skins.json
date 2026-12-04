@@ -1,0 +1,294 @@
+{
+  "serialize_name": "BattleAndBeasts",
+  "localization_name": "skinpack.BattleAndBeasts",
+  "skins": [
+    {
+      "localization_name": "skin.BattleAndBeasts.Aardvark",
+      "geometry": "geometry.BattleAndBeasts.Aardvark",
+      "texture": "Aardvark.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.AfricanWarrior",
+      "geometry": "geometry.BattleAndBeasts.AfricanWarrior",
+      "texture": "AfricanWarrior.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.AfricanWarriorv2",
+      "geometry": "geometry.BattleAndBeasts.AfricanWarriorv2",
+      "texture": "AfricanWarriorv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Antelope",
+      "geometry": "geometry.BattleAndBeasts.Antelope",
+      "texture": "Antelope.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.BattleAndBeasts",
+      "geometry": "geometry.BattleAndBeasts.Aardvark",
+      "texture": "BattleAndBeasts.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.BushBaby",
+      "geometry": "geometry.BattleAndBeasts.BushBaby",
+      "texture": "BushBaby.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.CaveSpiderinaSuit",
+      "geometry": "geometry.BattleAndBeasts.CaveSpiderinaSuit",
+      "texture": "CaveSpiderinaSuit.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.ChickeninaSuit",
+      "geometry": "geometry.BattleAndBeasts.ChickeninaSuit",
+      "texture": "ChickeninaSuit.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Cowhand",
+      "geometry": "geometry.BattleAndBeasts.Cowhand",
+      "texture": "Cowhand.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Cowhandv2",
+      "geometry": "geometry.BattleAndBeasts.Cowhandv2",
+      "texture": "Cowhandv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Crocodile",
+      "geometry": "geometry.BattleAndBeasts.Crocodile",
+      "texture": "Crocodile.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Elephant",
+      "geometry": "geometry.BattleAndBeasts.Elephant",
+      "texture": "Elephant.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.EndermaninaSuit",
+      "geometry": "geometry.BattleAndBeasts.EndermaninaSuit",
+      "texture": "EndermaninaSuit.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Gnu",
+      "geometry": "geometry.BattleAndBeasts.Gnu",
+      "texture": "Gnu.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Gorilla",
+      "geometry": "geometry.BattleAndBeasts.Gorilla",
+      "texture": "Gorilla.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Hippopotamus",
+      "geometry": "geometry.BattleAndBeasts.Hippopotamus",
+      "texture": "Hippopotamus.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Hyena",
+      "geometry": "geometry.BattleAndBeasts.Hyena",
+      "texture": "Hyena.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.ImperialBritishSoldier",
+      "geometry": "geometry.BattleAndBeasts.ImperialBritishSoldier",
+      "texture": "ImperialBritishSoldier.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.ImperialBritishSoldierv2",
+      "geometry": "geometry.BattleAndBeasts.ImperialBritishSoldierv2",
+      "texture": "ImperialBritishSoldierv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.ImperialFrenchSoldier",
+      "geometry": "geometry.BattleAndBeasts.ImperialFrenchSoldier",
+      "texture": "ImperialFrenchSoldier.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.ImperialFrenchSoldierv2",
+      "geometry": "geometry.BattleAndBeasts.ImperialFrenchSoldierv2",
+      "texture": "ImperialFrenchSoldierv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Leopard",
+      "geometry": "geometry.BattleAndBeasts.Leopard",
+      "texture": "Leopard.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Lion",
+      "geometry": "geometry.BattleAndBeasts.Lion",
+      "texture": "Lion.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.MandrillBaboon",
+      "geometry": "geometry.BattleAndBeasts.MandrillBaboon",
+      "texture": "MandrillBaboon.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.MedievalKnight",
+      "geometry": "geometry.BattleAndBeasts.MedievalKnight",
+      "texture": "MedievalKnight.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.MedievalKnightv2",
+      "geometry": "geometry.BattleAndBeasts.MedievalKnightv2",
+      "texture": "MedievalKnightv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Meerkat",
+      "geometry": "geometry.BattleAndBeasts.Meerkat",
+      "texture": "Meerkat.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.NativeAmerican",
+      "geometry": "geometry.BattleAndBeasts.NativeAmerican",
+      "texture": "NativeAmerican.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.NativeAmericanv2",
+      "geometry": "geometry.BattleAndBeasts.NativeAmericanv2",
+      "texture": "NativeAmericanv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.NorseRaider",
+      "geometry": "geometry.BattleAndBeasts.NorseRaider",
+      "texture": "NorseRaider.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.NorseRaiderv2",
+      "geometry": "geometry.BattleAndBeasts.NorseRaiderv2",
+      "texture": "NorseRaiderv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Panther",
+      "geometry": "geometry.BattleAndBeasts.Panther",
+      "texture": "Panther.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Rhinoceros",
+      "geometry": "geometry.BattleAndBeasts.Rhinoceros",
+      "texture": "Rhinoceros.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Roman",
+      "geometry": "geometry.BattleAndBeasts.Roman",
+      "texture": "Roman.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Romanv2",
+      "geometry": "geometry.BattleAndBeasts.Romanv2",
+      "texture": "Romanv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.SamuraiWarrior",
+      "geometry": "geometry.BattleAndBeasts.SamuraiWarrior",
+      "texture": "SamuraiWarrior.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.SamuraiWarriorv2",
+      "geometry": "geometry.BattleAndBeasts.SamuraiWarriorv2",
+      "texture": "SamuraiWarriorv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.SouthernAfricanWarrior",
+      "geometry": "geometry.BattleAndBeasts.SouthernAfricanWarrior",
+      "texture": "SouthernAfricanWarrior.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.SouthernAfricanWarriorv2",
+      "geometry": "geometry.BattleAndBeasts.SouthernAfricanWarriorv2",
+      "texture": "SouthernAfricanWarriorv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Spartan",
+      "geometry": "geometry.BattleAndBeasts.Spartan",
+      "texture": "Spartan.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Spartan_cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Spartan_cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Spartanv2",
+      "geometry": "geometry.BattleAndBeasts.Spartanv2",
+      "texture": "Spartanv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Spartanv2_cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Spartanv2_cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.SteppesWarrior",
+      "geometry": "geometry.BattleAndBeasts.SteppesWarrior",
+      "texture": "SteppesWarrior.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.SteppesWarriorv2",
+      "geometry": "geometry.BattleAndBeasts.SteppesWarriorv2",
+      "texture": "SteppesWarriorv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Warthog",
+      "geometry": "geometry.BattleAndBeasts.Warthog",
+      "texture": "Warthog.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.Zebra",
+      "geometry": "geometry.BattleAndBeasts.Zebra",
+      "texture": "Zebra.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.BattleAndBeasts.ZombieinaSuit",
+      "geometry": "geometry.BattleAndBeasts.ZombieinaSuit",
+      "texture": "ZombieinaSuit.3dst",
+      "type": "free"
+    }
+  ]
+}

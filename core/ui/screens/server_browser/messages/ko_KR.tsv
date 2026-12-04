@@ -1,0 +1,8 @@
+addExternalServerScreen.removeButtonLabel	제거
+addExternalServerScreen.removeConfirmation	이 서버를 제거하시겠습니까?
+gui.ok	확인
+gui.cancel	취소
+numc3ds.server.featured	추천 서버
+numc3ds.server.saved	저장된 서버
+numc3ds.server.useAddress	서버 주소 사용
+numc3ds.server.useInvite	초대 코드 사용

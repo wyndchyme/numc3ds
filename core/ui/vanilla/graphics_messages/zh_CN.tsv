@@ -1,0 +1,19 @@
+options.hideHand	隐藏手
+options.fog	雾
+options.showAdvancedVideoSettings	显示高级视频设置 #
+options.transparentleaves	花俏的树叶 #
+options.renderClouds	云 #
+options.smooth_lighting	平滑光照 #
+options.mipmapLevels	Mipmap 级别 #
+options.particleRenderDistance	粒子能见度 #
+options.graphics.fast	流畅 #
+options.graphics.fancy	花俏的 #
+options.off	关 #
+options.renderWeather	天气	#
+options.numc3ds.hudLocation	HUD位置
+options.numc3ds.hudTop	上屏
+options.numc3ds.hudBottom	下屏
+options.numc3ds.chatSize	聊天大小
+options.numc3ds.chatSmall	小
+options.numc3ds.chatMedium	中
+options.numc3ds.chatDefault	默认

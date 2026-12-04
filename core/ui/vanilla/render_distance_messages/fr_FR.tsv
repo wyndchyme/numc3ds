@@ -1,0 +1,4 @@
+options.renderDistance	Dist. d'affichage	#
+options.renderDistanceFormat	%s tronçons	#
+options.sliderLabelFormat	%s : %s	#
+options.renderDistance.performanceWarning	Les performances du jeu ne sont pas garanties avec cette distance de rendu. Continuer ?

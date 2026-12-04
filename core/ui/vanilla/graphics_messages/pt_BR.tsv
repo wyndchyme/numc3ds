@@ -1,0 +1,19 @@
+options.hideHand	Ocultar mão
+options.fog	Neblina
+options.showAdvancedVideoSettings	Configurações de Vídeo Avançadas #
+options.transparentleaves	Folhas melhores #
+options.renderClouds	Nuvens #
+options.smooth_lighting	Iluminação Suave #
+options.mipmapLevels	Níveis de Mipmap #
+options.particleRenderDistance	Distância de Renderização de partículas #
+options.graphics.fast	Rápidos #
+options.graphics.fancy	Bonitos #
+options.off	OFF #
+options.renderWeather	Clima	#
+options.numc3ds.hudLocation	Posição do HUD
+options.numc3ds.hudTop	Tela superior
+options.numc3ds.hudBottom	Tela inferior
+options.numc3ds.chatSize	Tamanho do chat
+options.numc3ds.chatSmall	Pequeno
+options.numc3ds.chatMedium	Médio
+options.numc3ds.chatDefault	Padrão

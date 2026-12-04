@@ -1,0 +1,9 @@
+createWorldScreen.gameMode.adventure	冒险
+createWorldScreen.levelSize.infinite	无限
+createWorldScreen.infiniteWarning	无限世界是一项实验性功能。在较远的地方，无法保证运行稳定。是否继续？
+createWorldScreen.action.editLocal	创造无限！
+generator.old	旧的
+menu.convertingLevel	转换世界中…
+menu.makingBackup	制作备份中...
+menu.saving	保存中……
+numc3ds.worldConversion.failed	无法转换世界。

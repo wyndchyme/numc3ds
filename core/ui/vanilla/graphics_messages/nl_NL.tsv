@@ -1,0 +1,19 @@
+options.hideHand	Hand verbergen
+options.fog	Mist
+options.showAdvancedVideoSettings	Geavanceerde video-instellingen weergeven #
+options.transparentleaves	Fraaie bladeren #
+options.renderClouds	Wolken #
+options.smooth_lighting	Vloeiende verlichting #
+options.mipmapLevels	Mipmap-niveaus #
+options.particleRenderDistance	Renderafstand deeltjes #
+options.graphics.fast	Snel #
+options.graphics.fancy	Fraai #
+options.off	UIT #
+options.renderWeather	Weer	#
+options.numc3ds.hudLocation	HUD-locatie
+options.numc3ds.hudTop	Bovenste scherm
+options.numc3ds.hudBottom	Onderste scherm
+options.numc3ds.chatSize	Chatgrootte
+options.numc3ds.chatSmall	Klein
+options.numc3ds.chatMedium	Gemiddeld
+options.numc3ds.chatDefault	Standaard

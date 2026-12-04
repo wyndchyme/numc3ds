@@ -1,0 +1,19 @@
+options.hideHand	Hand ausblenden
+options.fog	Nebel
+options.showAdvancedVideoSettings	Erweiterte Grafikeinstellungen anzeigen #
+options.transparentleaves	Schöne Blätter #
+options.renderClouds	Wolken #
+options.smooth_lighting	Weiche Beleuchtung #
+options.mipmapLevels	Mipmap-Level #
+options.particleRenderDistance	Partikelsichtweite #
+options.graphics.fast	Schnell #
+options.graphics.fancy	Schön #
+options.off	AUS #
+options.renderWeather	Wetter	#
+options.numc3ds.hudLocation	HUD-Position
+options.numc3ds.hudTop	Oberer Bildschirm
+options.numc3ds.hudBottom	Unterer Bildschirm
+options.numc3ds.chatSize	Chatgröße
+options.numc3ds.chatSmall	Klein
+options.numc3ds.chatMedium	Mittel
+options.numc3ds.chatDefault	Standard

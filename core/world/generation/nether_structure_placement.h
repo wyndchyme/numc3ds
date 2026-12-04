@@ -1,0 +1,4 @@
+#ifndef NUMC3DS_NETHER_STRUCTURE_PLACEMENT_H
+#define NUMC3DS_NETHER_STRUCTURE_PLACEMENT_H
+int nether_structure_placement_install();
+#endif

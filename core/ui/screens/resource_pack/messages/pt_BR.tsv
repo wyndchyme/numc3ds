@@ -1,0 +1,9 @@
+progressScreen.dialog.title.resourcePack	Baixar pacotes de textura do mundo?
+progressScreen.dialog.message.resourcePackOptional	Este mundo possui pacotes de recursos aplicados a ele. Gostaria de baixá-los antes de entrar?
+progressScreen.dialog.message.resourcePackRequired	Este mundo possui pacotes de recursos que você deve baixar para poder entrar. Gostaria de baixá-los agora?
+disconnectionScreen.resourcePack	Houve um problema ao baixar ou aplicar o pacote de recursos.
+progressScreen.title.downloading	Baixando pacotes %1
+progressScreen.title.applyingPacks	Sincronizando pacote com servidor...
+progressScreen.message.initializingDownload	Iniciando download
+progressScreen.message.downloadingContent	Baixando conteúdo
+progressScreen.message.copyingPacks	Salvando pacotes de recursos do mundo

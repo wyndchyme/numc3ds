@@ -1,0 +1,19 @@
+options.hideHand	手を隠す
+options.fog	霧
+options.showAdvancedVideoSettings	高度なビデオ設定を表示 #
+options.transparentleaves	ファンシーな葉っぱ #
+options.renderClouds	雲 #
+options.smooth_lighting	スムースライティング #
+options.mipmapLevels	ミップマップレベル #
+options.particleRenderDistance	パーティクル表示距離 #
+options.graphics.fast	処理優先 #
+options.graphics.fancy	描画優先 #
+options.off	オフ #
+options.renderWeather	天候	#
+options.numc3ds.hudLocation	HUDの位置
+options.numc3ds.hudTop	上画面
+options.numc3ds.hudBottom	下画面
+options.numc3ds.chatSize	チャットの大きさ
+options.numc3ds.chatSmall	小
+options.numc3ds.chatMedium	中
+options.numc3ds.chatDefault	標準

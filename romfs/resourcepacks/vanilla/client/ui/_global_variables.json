@@ -1,0 +1,12 @@
+{
+  "$body_text_color": [0.2980392157, 0.2980392157, 0.2980392157],
+  "$dark_body_text_color": [1, 1, 1],
+  "$title_text_color": [0.3, 0.3, 0.3],
+  "$light_button_default_text_color": [0.2980392157, 0.2980392157, 0.2980392157],
+  "$light_button_hover_text_color": [0.2980392157, 0.2980392157, 0.2980392157],
+  "$light_button_pressed_text_color": [0.2980392157, 0.2980392157, 0.2980392157],
+  "$light_button_locked_text_color": [0.55, 0.55, 0.55],
+  "$dark_button_default_text_color": [1, 1, 1],
+  "$dark_button_locked_text_color": [1, 1, 1, 0.5],
+  "$text_shadow_color": null
+}

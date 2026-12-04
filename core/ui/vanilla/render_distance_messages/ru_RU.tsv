@@ -1,0 +1,4 @@
+options.renderDistance	Дальность прорисовки	#
+options.renderDistanceFormat	%s фрагмента(-ов)	#
+options.sliderLabelFormat	%s: %s	#
+options.renderDistance.performanceWarning	При этой дальности прорисовки производительность игры не гарантируется. Продолжить?

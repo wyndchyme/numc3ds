@@ -1,0 +1,42 @@
+disconnectionScreen.resourcePack	下載或套用資源包時遇到問題。 #
+menu.resourcepacks	資源包 #
+menu.globalpacks	全球資源包 #
+resourcePack.available.title.packs	可用的資源包 #
+resourcePack.selected.title.packs	啟用的資源包 #
+resourcePack.description.default.level	您可在 [設定] 中加以編輯。 #
+resourcePack.description.bottom.level	資源包由下往上套用，換句話說，同在兩個資源包中的資源會被較高的資源包覆寫。您世界中的資源包會套用在全球資源包的上方。 #
+resourcePack.header.level	需要玩家接受資源包方能加入 #
+resourcePack.requiredDependency.title	需要相依性 #
+resourcePack.requiredDependency.body	此套件是目前套用中另一套件的必要相依性。 #
+resourcePack.missingDependency.title	欠缺相依性 #
+resourcePack.missingDependency.body	此套件欠缺一或多個相依性，您要現在套用嗎？ #
+resourcePack.invalid.description	未能成功解析套件。請按一下以顯示錯誤。 #
+resourcePack.vanilla.name	Minecraft
+resourcePack.vanilla.description	傳統 Minecraft 資源。
+resourcePack.city.name	城市
+resourcePack.city.description	最適合用來搭蓋建築物。
+resourcePack.plastic.name	塑膠
+resourcePack.plastic.description	簡單、多彩又鮮活。
+resourcePack.natural.name	自然
+resourcePack.natural.description	讓您的世界有更自然的外觀設計。
+resourcePack.fantasy.name	奇幻
+resourcePack.fantasy.description	把自己送到騎士英雄當道的年代。
+resourcePack.cartoon.name	卡漫風格
+resourcePack.cartoon.description	大眼睛！傻笑！讓這個套件把你的世界變成卡通。
+resourcePack.candy.name	糖果
+resourcePack.candy.description	用糖衣裝飾您的世界，把所有的材質都變成糖漿甜點。
+resourcePack.festive.description	用這個雪白一片的應景套件創造出冬意特濃的奇幻世界。
+resourcePack.steampunk.description	使用這款受維多利亞時代啟發的蒸汽龐克材質套件，創造你自己的工業革命！
+resourcePack.mario.description	在超級瑪利歐™混搭套件中探索特別打造的瑪利歐主題世界！
+
+resourcePack.description.bottom.global	資源包由下往上套用，換句話說，同在兩個資源包中的資源會被較高的資源包覆寫。您世界中的資源包會套用在這些全球資源包的上方。這些資源專為您提供。其他人不會看見您在此設定的資源。您的世界或您所加入世界內的資源包會套用在這些全球資源的上方。
+
+resourcePack.error.ingame.packs	您無法在世界中遊玩時變更資源包。
+menu.behaviors	行為模式包
+resourcePack.available.title.behaviorPacks	可用的行為模式包
+resourcePack.selected.title.behaviorPacks	啟用的行為模式包
+resourcePack.description.default.behaviorPacks	Minecraft 的預設遊戲控制。
+resourcePack.description.bottom.behaviorPacks	行為模式包由下往上套用，換句話說，同在兩個行為模式包中的內容會被較高的覆寫。
+resourcePack.header.behavior	啟用的行為模式包適用於所有玩家。
+resourcePack.warning.title	這樣做很危險！
+resourcePack.warning.body	在世界遊玩後新增或移除行為模式包，可能會破壞世界，造成失去您已建立的項目。

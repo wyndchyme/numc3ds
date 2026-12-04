@@ -1,0 +1,4 @@
+options.renderDistance	Renderafstand	#
+options.renderDistanceFormat	%s segmenten	#
+options.sliderLabelFormat	%s: %s	#
+options.renderDistance.performanceWarning	De spelprestaties zijn niet gegarandeerd bij deze renderafstand. Doorgaan?

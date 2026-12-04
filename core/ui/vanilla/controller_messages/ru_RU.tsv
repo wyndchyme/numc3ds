@@ -1,0 +1,40 @@
+options.controllerLayout	Раскладка контроллера
+controls.reset	Сброс
+controllerLayoutScreen.resetAllBindings	Сбросить все кнопки
+controllerLayoutScreen.confirmation.reset	Использовать стандартные кнопки?
+controllerLayoutScreen.unassigned	Не назначено
+controllerLayoutScreen.cancel	Отмена
+controllerLayoutScreen.activeBindingNameFormat	> %s <
+container.crafting	Создание
+key.jump	Прыгнуть/лететь вверх
+key.drop	Выбросить предмет
+key.attack	Атаковать/уничтожить
+key.use	Использовать/поставить
+key.inventory	Инвентарь
+key.cycleItemLeft	Перебор предметов влево
+key.cycleItemRight	Перебор предметов вправо
+key.togglePerspective	Изменить перспективу
+key.sneak	Красться/лететь вниз
+key.pause	Пауза
+key.flyUpSlow	Взлетать медленно
+key.flyDownSlow	Опускаться медленно
+key.mobEffects	Эффекты мобов
+key.chat	Открыть чат
+key.forward	Ходьба вперед
+key.back	Ходьба назад
+key.left	Шаг влево
+key.right	Шаг вправо
+controller.button.a	A
+controller.button.b	B
+controller.button.x	X
+controller.button.y	Y
+controller.button.l	L
+controller.button.r	R
+controller.button.zl	ZL
+controller.button.zr	ZR
+controller.button.start	START
+controller.button.select	SELECT
+controller.button.up	Крестовина Вверх
+controller.button.down	Крестовина Вниз
+controller.button.left	Крестовина Влево
+controller.button.right	Крестовина Вправо

@@ -1,0 +1,40 @@
+options.controllerLayout	Layout controller
+controls.reset	Ripristina
+controllerLayoutScreen.resetAllBindings	Ripristina tutti i pulsanti
+controllerLayoutScreen.confirmation.reset	Ripristinare le impostazioni predefinite dei pulsanti?
+controllerLayoutScreen.unassigned	Non assegnato
+controllerLayoutScreen.cancel	Annulla
+controllerLayoutScreen.activeBindingNameFormat	> %s <
+container.crafting	Fabbricazione
+key.jump	Salta/vola su
+key.drop	Rilascia oggetto
+key.attack	Attacca/distruggi
+key.use	Usa oggetto/posiziona blocco
+key.inventory	Inventario
+key.cycleItemLeft	Scorri oggetto a sinistra
+key.cycleItemRight	Scorri oggetto a destra
+key.togglePerspective	Cambia la modalità di visuale
+key.sneak	Muoviti furtivamente/vola giù
+key.pause	Pausa
+key.flyUpSlow	Vola su piano
+key.flyDownSlow	Vola giù piano
+key.mobEffects	Effetti creature
+key.chat	Apri la chat
+key.forward	Cammina in avanti
+key.back	Cammina all'indietro
+key.left	Spostati a sinistra
+key.right	Spostati a destra
+controller.button.a	A
+controller.button.b	B
+controller.button.x	X
+controller.button.y	Y
+controller.button.l	L
+controller.button.r	R
+controller.button.zl	ZL
+controller.button.zr	ZR
+controller.button.start	START
+controller.button.select	SELECT
+controller.button.up	Pulsantiera Su
+controller.button.down	Pulsantiera Giù
+controller.button.left	Pulsantiera Sinistra
+controller.button.right	Pulsantiera Destra

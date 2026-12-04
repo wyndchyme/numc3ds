@@ -1,0 +1,4 @@
+#ifndef NUMC3DS_WORLD_DELETE_CONFIRMATION_H
+#define NUMC3DS_WORLD_DELETE_CONFIRMATION_H
+int world_delete_confirmation_install();
+#endif

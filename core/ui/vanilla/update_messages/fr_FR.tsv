@@ -1,0 +1,10 @@
+numc3ds.update.check	Rechercher des mises à jour
+numc3ds.update.title	Mise à jour de NuMC3DS
+numc3ds.update.checking	Recherche de mises à jour...
+numc3ds.update.available	Une nouvelle mise à jour est disponible.
+numc3ds.update.install	Installer la mise à jour
+numc3ds.update.installing	Téléchargement et installation de la mise à jour...
+numc3ds.update.current	NuMC3DS est à jour.
+numc3ds.update.error	Impossible de mettre NuMC3DS à jour.
+numc3ds.update.recovery	La restauration des fichiers a échoué. Les sauvegardes sont dans luma/.numc3ds-update.
+numc3ds.update.restart	Mise à jour installée. Fermez et relancez Minecraft.

@@ -1,0 +1,150 @@
+{
+  "serialize_name": "StarWarsRebels",
+  "localization_name": "skinpack.StarWarsRebels",
+  "skins": [
+    {
+      "localization_name": "skin.StarWarsRebels.ATDPPilot",
+      "geometry": "geometry.StarWarsRebels.ATDPPilot",
+      "texture": "ATDPPilot.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.AgentKallus",
+      "geometry": "geometry.StarWarsRebels.AgentKallus",
+      "texture": "AgentKallus.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.Azmorigan",
+      "geometry": "geometry.StarWarsRebels.Azmorigan",
+      "texture": "Azmorigan.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.Chopper",
+      "geometry": "geometry.StarWarsRebels.Chopper",
+      "texture": "Chopper.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.CikatroVizago",
+      "geometry": "geometry.StarWarsRebels.CikatroVizago",
+      "texture": "CikatroVizago.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.CommandantAresko",
+      "geometry": "geometry.StarWarsRebels.CommandantAresko",
+      "texture": "CommandantAresko.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.EzraBridger",
+      "geometry": "geometry.StarWarsRebels.EzraBridger",
+      "texture": "EzraBridger.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.Gotal",
+      "geometry": "geometry.StarWarsRebels.Gotal",
+      "texture": "Gotal.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.HeraSyndulla",
+      "geometry": "geometry.StarWarsRebels.HeraSyndulla",
+      "texture": "HeraSyndulla.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.IGRMDroidVariant1",
+      "geometry": "geometry.StarWarsRebels.IGRMDroidVariant1",
+      "texture": "IGRMDroidVariant1.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.IGRMDroidVariant2",
+      "geometry": "geometry.StarWarsRebels.IGRMDroidVariant2",
+      "texture": "IGRMDroidVariant2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.ImperialCadetEzraBridgerv2",
+      "geometry": "geometry.StarWarsRebels.ImperialCadetEzraBridgerv2",
+      "texture": "ImperialCadetEzraBridgerv2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.Inquisitor",
+      "geometry": "geometry.StarWarsRebels.Inquisitor",
+      "texture": "Inquisitor.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.KananJarrus",
+      "geometry": "geometry.StarWarsRebels.KananJarrus",
+      "texture": "KananJarrus.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.LothalFarmer",
+      "geometry": "geometry.StarWarsRebels.LothalFarmer",
+      "texture": "LothalFarmer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.MinisterMakethTua",
+      "geometry": "geometry.StarWarsRebels.MinisterMakethTua",
+      "texture": "MinisterMakethTua.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.RX24",
+      "geometry": "geometry.StarWarsRebels.RX24",
+      "texture": "RX24.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.SabineWren",
+      "geometry": "geometry.StarWarsRebels.SabineWren",
+      "texture": "SabineWren.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.SenatorGallTrayvis",
+      "geometry": "geometry.StarWarsRebels.SenatorGallTrayvis",
+      "texture": "SenatorGallTrayvis.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.StarWarsRebels",
+      "geometry": "geometry.StarWarsRebels.AgentKallus",
+      "texture": "StarWarsRebels.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.StormtrooperCommander",
+      "geometry": "geometry.StarWarsRebels.StormtrooperCommander",
+      "texture": "StormtrooperCommander.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.StormtrooperTagged",
+      "geometry": "geometry.StarWarsRebels.StormtrooperTagged",
+      "texture": "StormtrooperTagged.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.Tseebo",
+      "geometry": "geometry.StarWarsRebels.Tseebo",
+      "texture": "Tseebo.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsRebels.ZebOrrelios",
+      "geometry": "geometry.StarWarsRebels.ZebOrrelios",
+      "texture": "ZebOrrelios.3dst",
+      "type": "free"
+    }
+  ]
+}

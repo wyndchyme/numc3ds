@@ -1,0 +1,9 @@
+progressScreen.dialog.title.resourcePack	Transferir pacotes de recursos do mundo?
+progressScreen.dialog.message.resourcePackOptional	Este mundo tem pacotes de recursos aplicados. Queres transferir antes de te juntares a ele?
+progressScreen.dialog.message.resourcePackRequired	Este mundo tem pacotes de recursos aplicados que tens de transferir para te juntares a ele. Queres transferir antes de te juntares ao mundo?
+disconnectionScreen.resourcePack	Foi encontrado um problema ao transferir ou aplicar o pacote de recursos.
+progressScreen.title.downloading	A transferir pacotes %1
+progressScreen.title.applyingPacks	A sincronizar o pack com o servidor...
+progressScreen.message.initializingDownload	A inicializar transferência
+progressScreen.message.downloadingContent	A Transferir Conteúdo
+progressScreen.message.copyingPacks	A guardar pacotes de recursos do mundo

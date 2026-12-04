@@ -1,0 +1,6 @@
+AOSP OpenWnn, commit 5067ec8ec5a80ab12218c961f9b083fbccc71b93
+https://android.googlesource.com/platform/packages/inputmethods/OpenWnn/
+Apache-2.0; upstream notices preserved in source.
+Local change: NJ_INT32/NJ_UINT32 use int rather than long to preserve 32-bit width on LP64 hosts.
+English WnnEngDic.c is from the same upstream commit. Its four exported dic_data,
+con_data, dic_size and dic_type symbols have an eng_ prefix to coexist with Japanese.

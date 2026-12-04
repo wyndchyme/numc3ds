@@ -1,0 +1,8 @@
+addExternalServerScreen.removeButtonLabel	移除
+addExternalServerScreen.removeConfirmation	确定要移除此服务器吗？
+gui.ok	确定
+gui.cancel	取消
+numc3ds.server.featured	精选服务器
+numc3ds.server.saved	已保存的服务器
+numc3ds.server.useAddress	使用服务器地址
+numc3ds.server.useInvite	使用邀请码

@@ -1,0 +1,9 @@
+createWorldScreen.gameMode.adventure	모험
+createWorldScreen.levelSize.infinite	무한
+createWorldScreen.infiniteWarning	무한 월드는 실험적인 기능입니다. 먼 거리에서는 안정적인 작동이 보장되지 않습니다. 계속하시겠습니까?
+createWorldScreen.action.editLocal	무한맵 만들기!
+generator.old	올드맵
+menu.convertingLevel	월드 변환 중...
+menu.makingBackup	백업 만드는 중...
+menu.saving	저장 중...
+numc3ds.worldConversion.failed	월드를 변환할 수 없습니다.

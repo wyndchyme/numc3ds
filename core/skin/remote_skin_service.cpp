@@ -1,0 +1,459 @@
+#include "skin/skin_native_views.h"
+#include "remote_skin_service.h"
+#include "skin_picker_hooks.h"
+#include "skin_service.h"
+#include "skin_wire.h"
+#include "skin_types.h"
+#include "skin_geometry_batch.h"
+#include "../util/string_util.h"
+#include "../util/binary_json_limits.h"
+#include "../world_transfer/world_transfer_fs.h"
+#include "../commands/native_types.h"
+#include "../../state.h"
+#include "../../seams.h"
+
+using StrCtorFn = void (*)(void *out, const char *text, void *scratch);
+using StrDtorFn = void (*)(void *out);
+using ResourceLocationCtorFn = void (*)(void *out, const char *path, int loader_id);
+using SkinCtorFn = void *(*)(void *skin, const void *serializable_name, const void *display_name, u32 category,
+                             const void *texture, u32 enabled, u32 outer_layer_geometry, float scale);
+using SkinDtorFn = void *(*)(void *skin);
+using SkinInfoGetModelFn = void *(*)(void *skin_info);
+using SkinRepositoryGetSkinFn = void *(*)(void *repo, const NativeGstdString *skin_name);
+
+enum {
+    REMOTE_SKIN_MAX_SLOTS = 256,
+    REMOTE_SKIN_3DST_MAX = 0x20 + 64 * 64 * 4,
+    REMOTE_GEOMETRY_BYTE_LIMIT = 1024 * 1024,
+    REMOTE_SKIN_NAME_LIMIT = 256
+};
+
+struct RemoteSkinSlot {
+    char uuid_hex[33];
+    char registered_name[48];
+    u32 content_hash;
+    u32 native_skin[0x38 / sizeof(u32)];
+    u32 skin_name_str;
+    u32 skin_name_scratch;
+    u32 display_name_str;
+    u32 wire_skin_id_str;
+    u32 display_name_scratch;
+    u32 texture_location[0x14 / sizeof(u32)];
+    int is_valid;
+};
+
+constinit static RemoteSkinSlot *s_remote_slots{};
+constinit static u32 s_remote_slot_count{};
+constinit static u32 s_remote_geometry_bytes{};
+constinit static NuMC3DS_Hook s_skin_repo_get_skin_hook{};
+constinit static NuMC3DS_Hook s_skin_info_get_model_hook{};
+
+const char *remote_skin_service_wire_id(const void *skin) {
+    for (u32 i = 0; i < s_remote_slot_count; i++) {
+        RemoteSkinSlot *slot = &s_remote_slots[i];
+        if (slot->is_valid && skin == slot->native_skin) {
+            return reinterpret_cast<const char *>(slot->wire_skin_id_str);
+        }
+    }
+    return nullptr;
+}
+
+static void format_uuid_hex(const u8 *uuid, char *out_hex) {
+    static const char hex_chars[] = "0123456789abcdef";
+    for (int i = 0; i < 16; i++) {
+        out_hex[i * 2] = hex_chars[(uuid[i] >> 4) & 0x0Fu];
+        out_hex[i * 2 + 1] = hex_chars[uuid[i] & 0x0Fu];
+    }
+    out_hex[32] = '\0';
+}
+
+static void format_u32_hex(u32 value, char *out_hex) {
+    static const char hex_chars[] = "0123456789abcdef";
+    for (int index = 0; index < 8; index++) {
+        out_hex[index] = hex_chars[(value >> (28 - index * 4)) & 0x0Fu];
+    }
+    out_hex[8] = '\0';
+}
+
+static u32 hash_skin_content(const char *skin_id, const u8 *rgba_bytes, u32 rgba_len, const char *geometry_name) {
+    u32 hash = 2166136261u;
+    if (skin_id) {
+        for (u32 index = 0; skin_id[index]; index++) {
+            hash ^= static_cast<u8>(skin_id[index]);
+            hash *= 16777619u;
+        }
+    }
+    if (geometry_name) {
+        for (u32 index = 0; geometry_name[index]; index++) {
+            hash ^= static_cast<u8>(geometry_name[index]);
+            hash *= 16777619u;
+        }
+    }
+    for (u32 index = 0; index < rgba_len; index++) {
+        hash ^= rgba_bytes[index];
+        hash *= 16777619u;
+    }
+    return hash;
+}
+
+static void string_concat(char *dst, unsigned max_size, const char *src) {
+    unsigned dst_len = text_len(dst);
+    unsigned i = 0;
+    if (dst_len >= max_size) {
+        return;
+    }
+    while (src && src[i] && (dst_len + i + 1 < max_size)) {
+        dst[dst_len + i] = src[i];
+        i++;
+    }
+    dst[dst_len + i] = '\0';
+}
+
+static int compare_mem(const char *a, const char *b, u32 len) {
+    for (u32 i = 0; i < len; i++) {
+        if (static_cast<u8>(a[i]) != static_cast<u8>(b[i])) {
+            return static_cast<int>(static_cast<u8>(a[i]) - static_cast<u8>(b[i]));
+        }
+    }
+    return 0;
+}
+
+static int skin_name_equals(const void *skin, const char *wanted) {
+    if (!skin || !wanted) {
+        return 0;
+    }
+    const char *actual = static_cast<const SkinNativeView *>(skin)->name;
+    if (!actual) {
+        return 0;
+    }
+    while (*actual && *wanted) {
+        if (*actual++ != *wanted++) {
+            return 0;
+        }
+    }
+    return *actual == *wanted;
+}
+
+static void *find_local_skin_by_id(void *repo, const char *skin_id) {
+    SkinRepositoryGetSkinFn original = reinterpret_cast<SkinRepositoryGetSkinFn>(s_skin_repo_get_skin_hook.trampoline);
+    NativeGstdString native_id;
+    u32 scratch = 0;
+    void *skin = nullptr;
+
+    if (!skin_id || !skin_id[0]) {
+        return nullptr;
+    }
+    zero(&native_id, sizeof(native_id));
+    reinterpret_cast<StrCtorFn>(SEAM_StrCtor)(&native_id, skin_id, &scratch);
+
+    /* check SkinRepository first so retail skins keep their native model data, then fall back to injected packs
+       either way, only take a skin whose serialized name matches the SkinId */
+    if (repo && original) {
+        skin = original(repo, &native_id);
+        if (!skin_name_equals(skin, skin_id)) {
+            skin = nullptr;
+        }
+    }
+    if (!skin) {
+        skin = skin_service_find_dynamic_skin(&native_id);
+        if (!skin_name_equals(skin, skin_id)) {
+            skin = nullptr;
+        }
+    }
+
+    if (native_id.handle) {
+        reinterpret_cast<StrDtorFn>(SEAM_StrDtor)(&native_id);
+    }
+    return skin;
+}
+
+static void *fallback_skin_for_repo(void *repo) {
+    void *skin = find_local_skin_by_id(repo, "Standard_Steve");
+    if (!skin) {
+        skin = find_local_skin_by_id(repo, "Standard_Alex");
+    }
+    return skin;
+}
+
+static void *fallback_skin() {
+    return fallback_skin_for_repo(skin_picker_get_repository());
+}
+
+void *remote_skin_service_find(const char *name, u32 name_len) {
+    if (!name || !name_len || !s_remote_slots) {
+        return nullptr;
+    }
+    for (u32 i = 0; i < s_remote_slot_count; i++) {
+        RemoteSkinSlot *slot = &s_remote_slots[i];
+        if (slot->is_valid) {
+            u32 slot_len = text_len(slot->registered_name);
+            if (slot_len == name_len && compare_mem(slot->registered_name, name, name_len) == 0) {
+                return slot->native_skin;
+            }
+        }
+    }
+    return nullptr;
+}
+
+int remote_skin_service_register(const u8 *uuid_16, const char *skin_id, const u8 *rgba_bytes, u32 rgba_len,
+                                 const char *geometry_name, const u8 *geometry_data, u32 geometry_data_len,
+                                 char *out_registered_name, u32 out_capacity) {
+    char uuid_hex[33];
+    char reg_name[41];
+    char file_path[128];
+    char png_path[128];
+    u32 width = 64u;
+    u32 height;
+    u32 category;
+    u32 outer_layer_geometry = 0;
+    float scale = 1.0f;
+    u32 encoded_len = 0;
+    WtFsFile file;
+
+    if (!uuid_16 || !rgba_bytes || !out_registered_name || out_capacity < sizeof(reg_name)) {
+        return 0;
+    }
+    if ((skin_id && text_len(skin_id) > REMOTE_SKIN_NAME_LIMIT) ||
+        (geometry_name && text_len(geometry_name) > REMOTE_SKIN_NAME_LIMIT)) {
+        return 0;
+    }
+    if (rgba_len == 8192u) {
+        height = 32u;
+    } else if (rgba_len == 16384u) {
+        height = 64u;
+    } else {
+        return 0;
+    }
+
+    format_uuid_hex(uuid_16, uuid_hex);
+    u32 content_hash = hash_skin_content(skin_id, rgba_bytes, rgba_len, geometry_name);
+    copy_text(reg_name, uuid_hex, sizeof(reg_name) - 1);
+    format_u32_hex(content_hash, reg_name + 32);
+
+    for (u32 i = 0; i < s_remote_slot_count; i++) {
+        RemoteSkinSlot *existing = &s_remote_slots[i];
+        if (existing->is_valid && existing->content_hash == content_hash &&
+            compare_mem(existing->uuid_hex, uuid_hex, 33u) == 0) {
+            copy_text(out_registered_name, existing->registered_name, out_capacity - 1);
+            return 1;
+        }
+    }
+    if (s_remote_slot_count >= REMOTE_SKIN_MAX_SLOTS || !s || !s->host.heap_alloc || !s->host.heap_free) {
+        return 0;
+    }
+    if (geometry_data_len && (geometry_data_len > REMOTE_GEOMETRY_BYTE_LIMIT - s_remote_geometry_bytes ||
+                              !binary_json_limits_validate(geometry_data, geometry_data_len))) {
+        return 0;
+    }
+    if (!s_remote_slots) {
+        s_remote_slots =
+            static_cast<RemoteSkinSlot *>(s->host.heap_alloc(REMOTE_SKIN_MAX_SLOTS * sizeof(*s_remote_slots)));
+        if (!s_remote_slots) {
+            return 0;
+        }
+        zero(s_remote_slots, REMOTE_SKIN_MAX_SLOTS * sizeof(*s_remote_slots));
+    }
+
+    u8 *encoded_3dst = static_cast<u8 *>(s->host.heap_alloc(REMOTE_SKIN_3DST_MAX));
+    if (!encoded_3dst) {
+        return 0;
+    }
+    if (!skin_wire_encode_3dst(rgba_bytes, width, height, encoded_3dst, REMOTE_SKIN_3DST_MAX, &encoded_len)) {
+        s->host.heap_free(encoded_3dst);
+        return 0;
+    }
+
+    if (!wt_fs_mkdirs(NUMC3DS_SKINS_DIR "/remote")) {
+        s->host.heap_free(encoded_3dst);
+        return 0;
+    }
+
+    file_path[0] = '\0';
+    string_concat(file_path, sizeof(file_path), NUMC3DS_SKINS_DIR "/remote/");
+    string_concat(file_path, sizeof(file_path), reg_name);
+    string_concat(file_path, sizeof(file_path), ".3dst");
+
+    wt_fs_delete_file(file_path);
+    if (!wt_fs_create_file(file_path, static_cast<long long>(encoded_len)) || !wt_fs_open_file(file_path, 1, &file)) {
+        s->host.heap_free(encoded_3dst);
+        return 0;
+    }
+    {
+        u32 written = 0;
+        int write_ok = wt_fs_write(&file, 0, encoded_3dst, encoded_len, &written) && written == encoded_len;
+        wt_fs_close_file(&file);
+        s->host.heap_free(encoded_3dst);
+        if (!write_ok) {
+            wt_fs_delete_file(file_path);
+            return 0;
+        }
+    }
+
+    if (geometry_data && geometry_data_len > 0) {
+        char geom_path[128];
+        char json_path[128];
+        geom_path[0] = '\0';
+        string_concat(geom_path, sizeof(geom_path), NUMC3DS_SKINS_DIR "/remote/");
+        string_concat(geom_path, sizeof(geom_path), reg_name);
+        string_concat(geom_path, sizeof(geom_path), ".bjson");
+
+        json_path[0] = '\0';
+        string_concat(json_path, sizeof(json_path), NUMC3DS_SKINS_DIR "/remote/");
+        string_concat(json_path, sizeof(json_path), reg_name);
+        string_concat(json_path, sizeof(json_path), ".json");
+
+        wt_fs_delete_file(geom_path);
+        if (wt_fs_create_file(geom_path, static_cast<long long>(geometry_data_len)) &&
+            wt_fs_open_file(geom_path, 1, &file)) {
+            u32 written = 0;
+            int write_ok =
+                wt_fs_write(&file, 0, reinterpret_cast<const char *>(geometry_data), geometry_data_len, &written) &&
+                written == geometry_data_len;
+            wt_fs_close_file(&file);
+            if (write_ok) {
+                void *repo = skin_picker_get_repository();
+                void *skin_geom_group = repo ? static_cast<SkinRepositoryView *>(repo)->geometry_group : nullptr;
+                if (skin_geom_group) {
+                    skin_geometry_batch_begin(skin_geom_group, 1);
+                    skin_geometry_batch_load(json_path);
+                    skin_geometry_batch_finish();
+                    s_remote_geometry_bytes += geometry_data_len;
+                }
+            }
+        }
+    }
+
+    RemoteSkinSlot *slot = &s_remote_slots[s_remote_slot_count];
+    zero(slot, sizeof(*slot));
+
+    copy_text(slot->uuid_hex, uuid_hex, sizeof(slot->uuid_hex) - 1);
+    copy_text(slot->registered_name, reg_name, sizeof(slot->registered_name) - 1);
+    slot->content_hash = content_hash;
+
+    slot->skin_name_scratch = 0;
+    reinterpret_cast<StrCtorFn>(SEAM_StrCtor)(&slot->skin_name_str, slot->registered_name, &slot->skin_name_scratch);
+    slot->display_name_scratch = 0;
+    reinterpret_cast<StrCtorFn>(SEAM_StrCtor)(&slot->display_name_str, slot->registered_name,
+                                              &slot->display_name_scratch);
+    reinterpret_cast<StrCtorFn>(SEAM_StrCtor)(&slot->wire_skin_id_str, skin_id ? skin_id : "Standard_Custom",
+                                              &slot->display_name_scratch);
+
+    png_path[0] = '\0';
+    string_concat(png_path, sizeof(png_path), NUMC3DS_SKINS_DIR "/remote/");
+    string_concat(png_path, sizeof(png_path), reg_name);
+    string_concat(png_path, sizeof(png_path), ".png");
+
+    zero(slot->texture_location, sizeof(slot->texture_location));
+    reinterpret_cast<ResourceLocationCtorFn>(SEAM_ResourceLocation_ctor)(slot->texture_location, png_path, 1);
+
+    const auto *local_skin = static_cast<const SkinNativeView *>(
+        find_local_skin_by_id(skin_picker_get_repository(), skin_id));
+    if (local_skin) {
+        category = local_skin->category;
+        outer_layer_geometry = local_skin->outer_layer_geometry;
+        scale = local_skin->scale;
+    } else if (geometry_name && geometry_name[0]) {
+        category = skin_hash_geometry_name(geometry_name);
+    } else {
+        // PlayerList transmits the skin ID and pixels, Recover the slim model from the ID
+        bool slim = skin_id && (streq(skin_id, SKIN_WIRE_CUSTOM_SLIM_ID) || streq(skin_id, "Standard_Alex"));
+        category = slim ? 0xf28d5423u : 0xc0bfc9b3u;
+    }
+
+    reinterpret_cast<SkinCtorFn>(SEAM_Skin_ctor)(slot->native_skin, &slot->skin_name_str, &slot->display_name_str,
+                                               category, slot->texture_location, 1, outer_layer_geometry, scale);
+
+    slot->is_valid = 1;
+    s_remote_slot_count++;
+
+    copy_text(out_registered_name, slot->registered_name, out_capacity - 1);
+    return 1;
+}
+
+void remote_skin_service_reset() {
+    for (u32 i = 0; i < s_remote_slot_count; i++) {
+        RemoteSkinSlot *slot = &s_remote_slots[i];
+        if (slot->is_valid) {
+            reinterpret_cast<SkinDtorFn>(SEAM_Skin_dtor)(slot->native_skin);
+            if (slot->skin_name_str) {
+                reinterpret_cast<StrDtorFn>(SEAM_StrDtor)(&slot->skin_name_str);
+            }
+            if (slot->display_name_str) {
+                reinterpret_cast<StrDtorFn>(SEAM_StrDtor)(&slot->display_name_str);
+            }
+            if (slot->wire_skin_id_str) {
+                reinterpret_cast<StrDtorFn>(SEAM_StrDtor)(&slot->wire_skin_id_str);
+            }
+            slot->is_valid = 0;
+        }
+    }
+    if (s_remote_slots && s && s->host.heap_free) {
+        s->host.heap_free(s_remote_slots);
+    }
+    s_remote_slots = nullptr;
+    s_remote_slot_count = 0;
+    s_remote_geometry_bytes = 0;
+    wt_fs_delete_tree(NUMC3DS_SKINS_DIR "/remote");
+}
+
+static void *on_skin_repository_get_skin(void *repo, const NativeGstdString *skin_name) {
+    SkinRepositoryGetSkinFn original = reinterpret_cast<SkinRepositoryGetSkinFn>(s_skin_repo_get_skin_hook.trampoline);
+    const char *name_bytes = nullptr;
+    u32 name_len = 0;
+    void *skin = nullptr;
+    if (!repo || !skin_name || !native_string_view(skin_name, &name_bytes, &name_len) || !name_bytes) {
+        return fallback_skin_for_repo(repo);
+    }
+    skin = remote_skin_service_find(name_bytes, name_len);
+    if (skin) {
+        return skin;
+    }
+    skin = skin_service_find_dynamic_skin(skin_name);
+    if (skin) {
+        return skin;
+    }
+
+    skin = original(repo, skin_name);
+    return skin ? skin : fallback_skin_for_repo(repo);
+}
+
+static void *on_skin_info_get_model(void *skin_info) {
+    SkinInfoGetModelFn original = reinterpret_cast<SkinInfoGetModelFn>(s_skin_info_get_model_hook.trampoline);
+    void *model = original(skin_info);
+    if (!model && skin_info) {
+        void *fallback = fallback_skin();
+        if (!fallback) {
+            return nullptr;
+        }
+        /* SkinInfo resolves its model separately from its texture and name */
+        reinterpret_cast<void (*)(void *, u32, u32)>(SEAM_SkinInfo_setSkinId)(
+            skin_info, static_cast<SkinNativeView *>(fallback)->category,
+            static_cast<SkinNativeView *>(fallback)->outer_layer_geometry);
+        model = static_cast<SkinInfoView *>(skin_info)->model;
+    }
+    return model;
+}
+
+int remote_skin_service_install_hook() {
+    remote_skin_service_reset();
+
+    zero(&s_skin_repo_get_skin_hook, sizeof(s_skin_repo_get_skin_hook));
+    s_skin_repo_get_skin_hook.target = SEAM_SkinRepository_getSkin;
+    s_skin_repo_get_skin_hook.replacement = reinterpret_cast<u32>(on_skin_repository_get_skin);
+    s_skin_repo_get_skin_hook.expected[0] = 0xE92D4FF0u;
+    s_skin_repo_get_skin_hook.expected[1] = 0xE24DD014u;
+    if (s->host.install_hook(&s_skin_repo_get_skin_hook)) {
+        return -90;
+    }
+
+    zero(&s_skin_info_get_model_hook, sizeof(s_skin_info_get_model_hook));
+    s_skin_info_get_model_hook.target = SEAM_SkinInfo_getSkinModel;
+    s_skin_info_get_model_hook.replacement = reinterpret_cast<u32>(on_skin_info_get_model);
+    s_skin_info_get_model_hook.expected[0] = 0xE92D4010u;
+    s_skin_info_get_model_hook.expected[1] = 0xE1A04000u;
+    if (s->host.install_hook(&s_skin_info_get_model_hook)) {
+        return -91;
+    }
+
+    return 0;
+}

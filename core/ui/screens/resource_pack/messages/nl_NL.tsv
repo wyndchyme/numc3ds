@@ -1,0 +1,9 @@
+progressScreen.dialog.title.resourcePack	Wereldhulpbronpakketten downloaden?
+progressScreen.dialog.message.resourcePackOptional	Op deze wereld zijn Hulpbronpakketten van toepassing. Wil je ze downloaden voordat je aansluit?
+progressScreen.dialog.message.resourcePackRequired	Op deze wereld zijn Hulpbronpakketten van toepassing die je moet downloaden om mee te kunnen doen. Wil je ze downloaden en meedoen?
+disconnectionScreen.resourcePack	Er is een probleem opgetreden bij het downloaden of toepassen van hulpbronpakket.
+progressScreen.title.downloading	Pakket %1 wordt gedownload
+progressScreen.title.applyingPacks	Pakket wordt gesynchroniseerd met de server…
+progressScreen.message.initializingDownload	Download wordt geïnitialiseerd
+progressScreen.message.downloadingContent	Inhoud downloaden
+progressScreen.message.copyingPacks	Wereldhulpbronpakketten worden opgeslagen

@@ -1,0 +1,50 @@
+# Entries present in the 2026-11-16 release but not produced by romfs/loc + message TSVs.
+# key hash	text
+#0c18d3c7	Hojas llamativas
+#0ed5fef9	%s chunks
+#1b9ecbe6	Sofisticada
+#246bf91c	Rápido
+#353f211b	Cierra la conexión websocket si existiera alguna.
+#35c81cd8	Los packs de recursos se aplican de abajo a arriba, lo que significa que cualquier herramienta que esté en dos packs será anulada por la del superior. En tu mundo estos packs se superponen a tus packs globales.
+#37f6e331	La versión de protocolo proporcionada no coincide con la versión de protocolo de Minecraft
+#39a40034	Uso:
+#39fb8137	La sal proporcionada no es correcta. Se esperaban 16 bytes antes de codificar en base64.
+#39fc8078	Devuelve el nombre del jugador local.
+#3cce5a1b	Packs activos
+#422805db	Ya hay otra solicitud de conexión activa
+#44a3f7b8	Paquetes de recursos
+#45225388	No se pudo conectar al servidor: %1$s.
+#48b3bece	Nubes
+#4a6d9956	Niveles de mipmap
+#4f14dcf8	Puedes cambiar esto en ajustes.
+#5de8afe3	La clave pública proporcionada no es correcta. Se esperaba una clave de 120 bytes después de formatear en PEM.
+#5fe8bb98	Distancia de renderizado
+#65c6bd64	Se ha encontrado un problema mientras se descargaba o aplicaba el paquete de recursos.
+#68471d18	Mostrar ajustes de vídeo avanzados
+#7b0d3e16	Falta el cuerpo o está mal formado
+#7f9fc323	Externo
+#8003918b	Requiere que se acepten los packs de recursos para unirse
+#85c400e3	Packs disponibles
+#86ec1f82	%s te susurra: %s
+#9b7a755b	Iluminación suave
+#9c1a4af7	Faltan requerimientos
+#9f7303ed	Este pack es un requisito necesario para el uso de otro pack que está aplicado actualmente.
+#a40731e2	Intenta conectarse al servidor WebSocket en la URL indicada.
+#a6763066	Uso: %1$s
+#af40a8d5	Tipo de solicitud no válida
+#ba469a44	Te teletransportaste hacia %1$s.
+#bfe59ea1	No se pudo vaciar el inventario de %1$s.
+#c282dc99	No se ha podido analizar el pack correctamente. Haz clic para mostrar los errores.
+#c702bb80	El modo de juego "%1$s" no es válido.
+#cf7c00d1	[%s] %s
+#d2a5c95a	%s: %s
+#d36430d3	Conexión establecida con el servidor: %1$s
+#d467b027	Tiempo atmosférico
+#daee18a8	DevConsole
+#e38a73c2	Distancia de renderizado de partículas
+#ec936271	NO
+#ecba18bf	A este pack le faltan uno o más packs necesarios de los que depende. ¿Quieres aplicarlo de todos modos?
+#f40e68db	Requerimiento necesario
+#f42c74d3	El jugador %s está demasiado lejos para escuchar el sonido
+#f8417221	Los logros de Xbox Live solo están disponibles en mundos configurados en modo supervivencia y con los trucos desactivados. Si continúas, nadie podrá conseguir logros mientras juegue en este mundo, aunque se cambie la configuración antes de jugar.
+#f8c6c3d7	Recursos

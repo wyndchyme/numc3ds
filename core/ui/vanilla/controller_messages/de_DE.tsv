@@ -1,0 +1,40 @@
+options.controllerLayout	Controller-Belegung
+controls.reset	Zurücks.
+controllerLayoutScreen.resetAllBindings	Alle Tasten zurücksetzen
+controllerLayoutScreen.confirmation.reset	Alle Tasten auf Standard zurücksetzen?
+controllerLayoutScreen.unassigned	Unbelegt
+controllerLayoutScreen.cancel	Abbrechen
+controllerLayoutScreen.activeBindingNameFormat	> %s <
+container.crafting	Handwerk
+key.jump	Springen/Hochfliegen
+key.drop	Gegenst. fallenl.
+key.attack	Angreifen/Zestören
+key.use	Benutzen/Platzier.
+key.inventory	Inventar
+key.cycleItemLeft	Gegenst. wechseln L
+key.cycleItemRight	Gegenst. wechseln R
+key.togglePerspective	Perspekt. wechseln
+key.sneak	Schleichen/Runterfliegen
+key.pause	Pause
+key.flyUpSlow	Langs. hochfliegen
+key.flyDownSlow	Langs. runterflieg.
+key.mobEffects	Kreatur-Effekte
+key.chat	Chat öffnen
+key.forward	Vorwärts gehen
+key.back	Rückwärts gehen
+key.left	Links
+key.right	Rechts
+controller.button.a	A
+controller.button.b	B
+controller.button.x	X
+controller.button.y	Y
+controller.button.l	L
+controller.button.r	R
+controller.button.zl	ZL
+controller.button.zr	ZR
+controller.button.start	START
+controller.button.select	SELECT
+controller.button.up	Steuerkreuz Oben
+controller.button.down	Steuerkreuz Unten
+controller.button.left	Steuerkreuz Links
+controller.button.right	Steuerkreuz Rechts

@@ -1,0 +1,300 @@
+{
+  "serialize_name": "StrangerThings",
+  "localization_name": "skinpack.StrangerThings",
+  "skins": [
+    {
+      "localization_name": "skin.StrangerThings.BarbaraHolland",
+      "geometry": "geometry.StrangerThings.BarbaraHolland",
+      "texture": "BarbaraHolland.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.BarbaraUpsideDown",
+      "geometry": "geometry.StrangerThings.BarbaraUpsideDown",
+      "texture": "BarbaraUpsideDown.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.Billy",
+      "geometry": "geometry.StrangerThings.Billy",
+      "texture": "Billy.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.BobNewby",
+      "geometry": "geometry.StrangerThings.BobNewby",
+      "texture": "BobNewby.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.Demogorgon",
+      "geometry": "geometry.StrangerThings.Demogorgon",
+      "texture": "Demogorgon.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.DemogorgonClosedface",
+      "geometry": "geometry.StrangerThings.DemogorgonClosedface",
+      "texture": "DemogorgonClosedface.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.DrBrenner",
+      "geometry": "geometry.StrangerThings.DrBrenner",
+      "texture": "DrBrenner.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.DrSamOwens",
+      "geometry": "geometry.StrangerThings.DrSamOwens",
+      "texture": "DrSamOwens.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.DustinHenderson",
+      "geometry": "geometry.StrangerThings.DustinHenderson",
+      "texture": "DustinHenderson.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.DustinHendersonSnowBall",
+      "geometry": "geometry.StrangerThings.DustinHendersonSnowBall",
+      "texture": "DustinHendersonSnowBall.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.DustinHendersonTunnelBandits",
+      "geometry": "geometry.StrangerThings.DustinHendersonTunnelBandits",
+      "texture": "DustinHendersonTunnelBandits.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.ElevenDress",
+      "geometry": "geometry.StrangerThings.ElevenDress",
+      "texture": "ElevenDress.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.ElevenLabwear",
+      "geometry": "geometry.StrangerThings.ElevenLabwear",
+      "texture": "ElevenLabwear.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.ElevenPunk",
+      "geometry": "geometry.StrangerThings.ElevenPunk",
+      "texture": "ElevenPunk.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.ElevenSideBag",
+      "geometry": "geometry.StrangerThings.ElevenSideBag",
+      "texture": "ElevenSideBag.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.ElevenSnowBall",
+      "geometry": "geometry.StrangerThings.ElevenSnowBall",
+      "texture": "ElevenSnowBall.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.ElevenTankgear",
+      "geometry": "geometry.StrangerThings.ElevenTankgear",
+      "texture": "ElevenTankgear.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.ElevenWig",
+      "geometry": "geometry.StrangerThings.ElevenWig",
+      "texture": "ElevenWig.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.Funshine",
+      "geometry": "geometry.StrangerThings.Funshine",
+      "texture": "Funshine.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.HazmatSuit",
+      "geometry": "geometry.StrangerThings.HazmatSuit",
+      "texture": "HazmatSuit.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.Hopper",
+      "geometry": "geometry.StrangerThings.Hopper",
+      "texture": "Hopper.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.HopperBlueJacket",
+      "geometry": "geometry.StrangerThings.HopperBlueJacket",
+      "texture": "HopperBlueJacket.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.HopperGown",
+      "geometry": "geometry.StrangerThings.HopperGown",
+      "texture": "HopperGown.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.JonathanByers",
+      "geometry": "geometry.StrangerThings.JonathanByers",
+      "texture": "JonathanByers.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.JonathanByersS2",
+      "geometry": "geometry.StrangerThings.JonathanByersS2",
+      "texture": "JonathanByersS2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.JoyceByersChristmasLightsVersion",
+      "geometry": "geometry.StrangerThings.JoyceByersChristmasLightsVersion",
+      "texture": "JoyceByersChristmasLightsVersion.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.JoyceByersS2",
+      "geometry": "geometry.StrangerThings.JoyceByersS2",
+      "texture": "JoyceByersS2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.Kali",
+      "geometry": "geometry.StrangerThings.Kali",
+      "texture": "Kali.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.LucasSinclair",
+      "geometry": "geometry.StrangerThings.LucasSinclair",
+      "texture": "LucasSinclair.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.LucasSinclairTunnelBandits",
+      "geometry": "geometry.StrangerThings.LucasSinclairTunnelBandits",
+      "texture": "LucasSinclairTunnelBandits.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.MauryBauman",
+      "geometry": "geometry.StrangerThings.MauryBauman",
+      "texture": "MauryBauman.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.Max",
+      "geometry": "geometry.StrangerThings.Max",
+      "texture": "Max.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.MaxTunnelBandits",
+      "geometry": "geometry.StrangerThings.MaxTunnelBandits",
+      "texture": "MaxTunnelBandits.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.MikeWheeler",
+      "geometry": "geometry.StrangerThings.MikeWheeler",
+      "texture": "MikeWheeler.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.MikeWheelerSnowBall",
+      "geometry": "geometry.StrangerThings.MikeWheelerSnowBall",
+      "texture": "MikeWheelerSnowBall.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.MikeWheelerTunnelBandits",
+      "geometry": "geometry.StrangerThings.MikeWheelerTunnelBandits",
+      "texture": "MikeWheelerTunnelBandits.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.MrClarke",
+      "geometry": "geometry.StrangerThings.MrClarke",
+      "texture": "MrClarke.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.NancyWheeler",
+      "geometry": "geometry.StrangerThings.NancyWheeler",
+      "texture": "NancyWheeler.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.NancyWheelerS2",
+      "geometry": "geometry.StrangerThings.NancyWheelerS2",
+      "texture": "NancyWheelerS2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.NancyWheelerSnowBall",
+      "geometry": "geometry.StrangerThings.NancyWheelerSnowBall",
+      "texture": "NancyWheelerSnowBall.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.PunkNo2Mohican",
+      "geometry": "geometry.StrangerThings.PunkNo2Mohican",
+      "texture": "PunkNo2Mohican.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.PunkNo3GirlPunk",
+      "geometry": "geometry.StrangerThings.PunkNo3GirlPunk",
+      "texture": "PunkNo3GirlPunk.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.PunkNo4AfroGirl",
+      "geometry": "geometry.StrangerThings.PunkNo4AfroGirl",
+      "texture": "PunkNo4AfroGirl.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.SteveHarrington",
+      "geometry": "geometry.StrangerThings.SteveHarrington",
+      "texture": "SteveHarrington.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.SteveHarringtonTunnelBandit",
+      "geometry": "geometry.StrangerThings.SteveHarringtonTunnelBandit",
+      "texture": "SteveHarringtonTunnelBandit.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.StrangerThings",
+      "geometry": "geometry.StrangerThings.BarbaraHolland",
+      "texture": "StrangerThings.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.TerryIves",
+      "geometry": "geometry.StrangerThings.TerryIves",
+      "texture": "TerryIves.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.WillByers",
+      "geometry": "geometry.StrangerThings.WillByers",
+      "texture": "WillByers.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StrangerThings.WillByersUpsideDown",
+      "geometry": "geometry.StrangerThings.WillByersUpsideDown",
+      "texture": "WillByersUpsideDown.3dst",
+      "type": "free"
+    }
+  ]
+}

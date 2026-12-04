@@ -1,0 +1,8 @@
+addExternalServerScreen.removeButtonLabel	Удалить
+addExternalServerScreen.removeConfirmation	Вы действительно хотите удалить этот сервер?
+gui.ok	ОК
+gui.cancel	Отмена
+numc3ds.server.featured	Рекомендуемые серверы
+numc3ds.server.saved	Сохранённые серверы
+numc3ds.server.useAddress	Адрес сервера
+numc3ds.server.useInvite	Код приглашения

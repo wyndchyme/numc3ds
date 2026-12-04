@@ -1,0 +1,150 @@
+{
+  "serialize_name": "Biome2",
+  "localization_name": "skinpack.Biome2",
+  "skins": [
+    {
+      "localization_name": "skin.Biome2.mushroom_archer_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "mushroom_archer_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.mushroom_brawler_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "mushroom_brawler_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.mushroom_brewer",
+      "geometry": "geometry.Biome2.mushroom_brewer",
+      "texture": "mushroom_brewer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.mushroom_engineer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "mushroom_engineer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.mushroom_explorer_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "mushroom_explorer_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.mushroom_farmer_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "mushroom_farmer_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.mushroom_forager",
+      "geometry": "geometry.Biome2.mushroom_forager",
+      "texture": "mushroom_forager.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.mushroom_griefer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "mushroom_griefer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.mushroom_hunter_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "mushroom_hunter_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.mushroom_miner",
+      "geometry": "geometry.Biome2.mushroom_miner",
+      "texture": "mushroom_miner.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.mushroom_shroom_glutton",
+      "geometry": "geometry.Biome2.mushroom_shroom_glutton",
+      "texture": "mushroom_shroom_glutton.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.mushroom_tamer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "mushroom_tamer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.nether_archer",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "nether_archer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.nether_banished",
+      "geometry": "geometry.Biome2.nether_banished",
+      "texture": "nether_banished.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.nether_brawler",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "nether_brawler.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.nether_brewer",
+      "geometry": "geometry.Biome2.nether_brewer",
+      "texture": "nether_brewer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.nether_engineer",
+      "geometry": "geometry.Biome2.nether_engineer",
+      "texture": "nether_engineer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.nether_explorer",
+      "geometry": "geometry.Biome2.nether_explorer",
+      "texture": "nether_explorer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.nether_extinguisher",
+      "geometry": "geometry.Biome2.nether_extinguisher",
+      "texture": "nether_extinguisher.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.nether_farmer",
+      "geometry": "geometry.Biome2.nether_farmer",
+      "texture": "nether_farmer.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.nether_griefer_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "nether_griefer_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.nether_hunter",
+      "geometry": "geometry.Biome2.nether_hunter",
+      "texture": "nether_hunter.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.nether_miner",
+      "geometry": "geometry.Biome2.nether_miner",
+      "texture": "nether_miner.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Biome2.nether_tamer_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "nether_tamer_slim.3dst",
+      "type": "free"
+    }
+  ]
+}

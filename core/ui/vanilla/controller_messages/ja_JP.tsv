@@ -1,0 +1,40 @@
+options.controllerLayout	コントローラー レイアウト
+controls.reset	リセット
+controllerLayoutScreen.resetAllBindings	すべてのボタンをリセット
+controllerLayoutScreen.confirmation.reset	すべてのボタンをデフォルトに戻しますか?
+controllerLayoutScreen.unassigned	未割り当て
+controllerLayoutScreen.cancel	キャンセル
+controllerLayoutScreen.activeBindingNameFormat	> %s <
+container.crafting	クラフト
+key.jump	ジャンプ/上昇 (飛行時)
+key.drop	アイテムを落とす
+key.attack	攻撃する/壊す
+key.use	アイテムを使用/ブロックを置く
+key.inventory	持ち物
+key.cycleItemLeft	左にアイテムを回す
+key.cycleItemRight	右にアイテムを回す
+key.togglePerspective	視点の切り替え
+key.sneak	しのび足/下降 (飛行時)
+key.pause	ポーズ
+key.flyUpSlow	ゆっくり上昇
+key.flyDownSlow	ゆっくり下降
+key.mobEffects	モブのエフェクト
+key.chat	チャットを開く
+key.forward	前進
+key.back	後退
+key.left	左猛攻撃
+key.right	右猛攻撃
+controller.button.a	A
+controller.button.b	B
+controller.button.x	X
+controller.button.y	Y
+controller.button.l	L
+controller.button.r	R
+controller.button.zl	ZL
+controller.button.zr	ZR
+controller.button.start	START
+controller.button.select	SELECT
+controller.button.up	十字ボタン 上
+controller.button.down	十字ボタン 下
+controller.button.left	十字ボタン 左
+controller.button.right	十字ボタン 右

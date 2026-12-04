@@ -1,0 +1,10 @@
+numc3ds.update.check	Sprawdź aktualizacje
+numc3ds.update.title	Aktualizacja NuMC3DS
+numc3ds.update.checking	Sprawdzanie aktualizacji...
+numc3ds.update.available	Dostępna jest nowa aktualizacja.
+numc3ds.update.install	Zainstaluj aktualizację
+numc3ds.update.installing	Pobieranie i instalowanie aktualizacji...
+numc3ds.update.current	Masz najnowszą wersję NuMC3DS.
+numc3ds.update.error	Nie udało się zaktualizować NuMC3DS.
+numc3ds.update.recovery	Nie udało się przywrócić plików. Kopie są w luma/.numc3ds-update.
+numc3ds.update.restart	Aktualizacja została zainstalowana. Zamknij i uruchom ponownie Minecrafta.

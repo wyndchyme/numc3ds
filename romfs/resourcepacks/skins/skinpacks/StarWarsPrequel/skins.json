@@ -1,0 +1,366 @@
+{
+  "serialize_name": "StarWarsPrequel",
+  "localization_name": "skinpack.StarWarsPrequel",
+  "skins": [
+    {
+      "localization_name": "skin.StarWarsPrequel.AaylaSecura",
+      "geometry": "geometry.StarWarsPrequel.AaylaSecura",
+      "texture": "AaylaSecura.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.AdiGallia",
+      "geometry": "geometry.StarWarsPrequel.AdiGallia",
+      "texture": "AdiGallia.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.AhsokaTano",
+      "geometry": "geometry.StarWarsPrequel.AhsokaTano",
+      "texture": "AhsokaTano.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.AsajjVentress",
+      "geometry": "geometry.StarWarsPrequel.AsajjVentress",
+      "texture": "AsajjVentress.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.BailOrgana",
+      "geometry": "geometry.StarWarsPrequel.BailOrgana",
+      "texture": "BailOrgana.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.BattleDressQueenAmidalav2",
+      "geometry": "geometry.StarWarsPrequel.BattleDressQueenAmidalav2",
+      "texture": "BattleDressQueenAmidalav2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.BattleDroidonC3PO",
+      "geometry": "geometry.StarWarsPrequel.BattleDroidonC3PO",
+      "texture": "BattleDroidonC3PO.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.BeruWhitesunLars",
+      "geometry": "geometry.StarWarsPrequel.BeruWhitesunLars",
+      "texture": "BeruWhitesunLars.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.BossNass",
+      "geometry": "geometry.StarWarsPrequel.BossNass",
+      "texture": "BossNass.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.BossNass_cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "BossNass_cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.C3POonBattleDroid",
+      "geometry": "geometry.StarWarsPrequel.C3POonBattleDroid",
+      "texture": "C3POonBattleDroid.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.CadBane",
+      "geometry": "geometry.StarWarsPrequel.CadBane",
+      "texture": "CadBane.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.CaptainPanaka",
+      "geometry": "geometry.StarWarsPrequel.CaptainPanaka",
+      "texture": "CaptainPanaka.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.CaptainTypho",
+      "geometry": "geometry.StarWarsPrequel.CaptainTypho",
+      "texture": "CaptainTypho.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.CloneCaptainRex",
+      "geometry": "geometry.StarWarsPrequel.CloneCaptainRex",
+      "texture": "CloneCaptainRex.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.CloneCommanderCody",
+      "geometry": "geometry.StarWarsPrequel.CloneCommanderCody",
+      "texture": "CloneCommanderCody.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.CloneCommanderGree",
+      "geometry": "geometry.StarWarsPrequel.CloneCommanderGree",
+      "texture": "CloneCommanderGree.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.CommanderBattleDroid",
+      "geometry": "geometry.StarWarsPrequel.CommanderBattleDroid",
+      "texture": "CommanderBattleDroid.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.CountDooku",
+      "geometry": "geometry.StarWarsPrequel.CountDooku",
+      "texture": "CountDooku.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.CountDooku_cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "CountDooku_cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.DarthMaul",
+      "geometry": "geometry.StarWarsPrequel.DarthMaul",
+      "texture": "DarthMaul.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.GeneralGrievous",
+      "geometry": "geometry.StarWarsPrequel.GeneralGrievous",
+      "texture": "GeneralGrievous.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.GeneralGrievous_cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "GeneralGrievous_cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.GeonosisSenatorPadmeAmidala",
+      "geometry": "geometry.StarWarsPrequel.GeonosisSenatorPadmeAmidala",
+      "texture": "GeonosisSenatorPadmeAmidala.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.GeonosisSenatorPadmeAmidala_cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "GeonosisSenatorPadmeAmidala_cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.HondoOhnaka",
+      "geometry": "geometry.StarWarsPrequel.HondoOhnaka",
+      "texture": "HondoOhnaka.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.InfantryBattleDroid",
+      "geometry": "geometry.StarWarsPrequel.InfantryBattleDroid",
+      "texture": "InfantryBattleDroid.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.JangoFett",
+      "geometry": "geometry.StarWarsPrequel.JangoFett",
+      "texture": "JangoFett.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.JediKnightAnakinSkywalker",
+      "geometry": "geometry.StarWarsPrequel.JediKnightAnakinSkywalker",
+      "texture": "JediKnightAnakinSkywalker.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.JediMasterObiWanKenobi",
+      "geometry": "geometry.StarWarsPrequel.JediMasterObiWanKenobi",
+      "texture": "JediMasterObiWanKenobi.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.KashyyykTrooper",
+      "geometry": "geometry.StarWarsPrequel.KashyyykTrooper",
+      "texture": "KashyyykTrooper.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.KiAdiMundi",
+      "geometry": "geometry.StarWarsPrequel.KiAdiMundi",
+      "texture": "KiAdiMundi.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.KitFisto",
+      "geometry": "geometry.StarWarsPrequel.KitFisto",
+      "texture": "KitFisto.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.LamaSu",
+      "geometry": "geometry.StarWarsPrequel.LamaSu",
+      "texture": "LamaSu.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.MaceWindu",
+      "geometry": "geometry.StarWarsPrequel.MaceWindu",
+      "texture": "MaceWindu.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.MagnaGuard",
+      "geometry": "geometry.StarWarsPrequel.MagnaGuard",
+      "texture": "MagnaGuard.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.MasAmedda",
+      "geometry": "geometry.StarWarsPrequel.MasAmedda",
+      "texture": "MasAmedda.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.MasAmedda_cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "MasAmedda_cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.MotherTalzin",
+      "geometry": "geometry.StarWarsPrequel.MotherTalzin",
+      "texture": "MotherTalzin.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.NabooThroneRoomQueenAmidala",
+      "geometry": "geometry.StarWarsPrequel.NabooThroneRoomQueenAmidala",
+      "texture": "NabooThroneRoomQueenAmidala.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.NuteGunray",
+      "geometry": "geometry.StarWarsPrequel.NuteGunray",
+      "texture": "NuteGunray.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.OwenLars",
+      "geometry": "geometry.StarWarsPrequel.OwenLars",
+      "texture": "OwenLars.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.PeasantDisguisePadmeAmidalav2",
+      "geometry": "geometry.StarWarsPrequel.PeasantDisguisePadmeAmidalav2",
+      "texture": "PeasantDisguisePadmeAmidalav2.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.PhaseICloneTrooper",
+      "geometry": "geometry.StarWarsPrequel.PhaseICloneTrooper",
+      "texture": "PhaseICloneTrooper.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.PilotBattleDroid",
+      "geometry": "geometry.StarWarsPrequel.PilotBattleDroid",
+      "texture": "PilotBattleDroid.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.PilotDisguisePadmeAmidala",
+      "geometry": "geometry.StarWarsPrequel.PilotDisguisePadmeAmidala",
+      "texture": "PilotDisguisePadmeAmidala.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.PloKoon",
+      "geometry": "geometry.StarWarsPrequel.PloKoon",
+      "texture": "PloKoon.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.PoggletheLesser",
+      "geometry": "geometry.StarWarsPrequel.PoggletheLesser",
+      "texture": "PoggletheLesser.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.PoggletheLesser_cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "PoggletheLesser_cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.QuiGonJinn",
+      "geometry": "geometry.StarWarsPrequel.QuiGonJinn",
+      "texture": "QuiGonJinn.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.SavageOpress",
+      "geometry": "geometry.StarWarsPrequel.SavageOpress",
+      "texture": "SavageOpress.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.SecurityBattleDroid",
+      "geometry": "geometry.StarWarsPrequel.SecurityBattleDroid",
+      "texture": "SecurityBattleDroid.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.SenatorPalpatine",
+      "geometry": "geometry.StarWarsPrequel.SenatorPalpatine",
+      "texture": "SenatorPalpatine.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.SenatorPalpatine_cape",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "SenatorPalpatine_cape.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.ShaakTi",
+      "geometry": "geometry.StarWarsPrequel.ShaakTi",
+      "texture": "ShaakTi.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.StarWarsPrequel",
+      "geometry": "geometry.StarWarsPrequel.AaylaSecura",
+      "texture": "StarWarsPrequel.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.TionMedon",
+      "geometry": "geometry.StarWarsPrequel.TionMedon",
+      "texture": "TionMedon.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.WatTambor",
+      "geometry": "geometry.StarWarsPrequel.WatTambor",
+      "texture": "WatTambor.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.Watto",
+      "geometry": "geometry.StarWarsPrequel.Watto",
+      "texture": "Watto.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.StarWarsPrequel.ZamWesell",
+      "geometry": "geometry.StarWarsPrequel.ZamWesell",
+      "texture": "ZamWesell.3dst",
+      "type": "free"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+# Entries present in the 2026-11-16 release but not produced by romfs/loc + message TSVs.
+# key hash	text
+#0c18d3c7	Schöne Blätter
+#0ed5fef9	%s Chunks
+#1b9ecbe6	Schön
+#246bf91c	Schnell
+#353f211b	Schließt eine eventuell vorhandene Websocket-Verbindung.
+#35c81cd8	Ressourcenpakete werden von unten nach oben angewendet. Dies bedeutet, dass jeder Posten, der sich in zwei Paketen befindet, durch das übergeordnete Paket überschrieben wird. Diese Pakete in deiner Welt werden zusätzlich zu deinen/deinem globalen Paket(en) angewendet.
+#37f6e331	Angegebene Protokollversion stimmt nicht mit der Protokollversion von Minecraft überein.
+#39a40034	Verwendung:
+#39fb8137	Falscher Salt-Wert. Vor der Base64-Codierung muss der Wert 16 Byte lang sein.
+#39fc8078	Gibt den lokalen Spielernamen zurück.
+#3cce5a1b	Aktive Pakete
+#422805db	Ein anderer Verbindungsversuch ist gerade aktiv
+#44a3f7b8	Ressourcenpakete
+#45225388	Verbindung zum Server fehlgeschlagen: %1$s
+#48b3bece	Wolken
+#4a6d9956	Mipmap-Level
+#4f14dcf8	Du kannst dies in den Einstellungen ändern.
+#5de8afe3	Falscher öffentlicher Schlüssel. Nach der PEM-Formatierung wird ein Schlüssel mit 120 Byte Länge erwartet.
+#5fe8bb98	Sichtweite
+#65c6bd64	Beim Herunterladen oder Anwenden des Ressourcenpakets ist ein Problem aufgetreten.
+#68471d18	Erweiterte Grafikeinstellungen anzeigen
+#7b0d3e16	Körper fehlt oder ist deformiert.
+#7f9fc323	Extern
+#8003918b	Fordere von Spielern, für den Beitritt Ressourcenpakete anzunehmen
+#85c400e3	Verfügbare Pakete
+#86ec1f82	%s flüstert dir zu: %s
+#9b7a755b	Weiche Beleuchtung
+#9c1a4af7	Fehlende Abhängigkeiten
+#9f7303ed	Dieses Paket ist eine erforderliche Abhängigkeit eines anderen Pakets, das gerade angewendet wird.
+#a40731e2	Versucht, über die angegebene URL auf den Websocket-Server zuzugreifen
+#a6763066	Syntax: %1$s
+#af40a8d5	Ungültige Anfrage
+#ba469a44	Du wurdest zu %1$s teleportiert
+#bfe59ea1	Das Inventar von %1$s konnte nicht geleert werden
+#c282dc99	Paket konnte nicht erfasst werden. Klicke hier, um Fehler anzuzeigen.
+#c702bb80	Spielmodus '%1$s' ist ungültig
+#cf7c00d1	[%s] %s
+#d2a5c95a	%s: %s
+#d36430d3	Verbindung zum Server hergestellt: %1$s
+#d467b027	Wetter
+#daee18a8	DevConsole
+#e38a73c2	Partikelsichtweite
+#ec936271	AUS
+#ecba18bf	Diesem Paket fehlt eine oder mehrere Abhängigkeit(en). Möchtest du es trotzdem benutzen?
+#f40e68db	Benötigte Abhängigkeit
+#f42c74d3	Spieler %s ist zu weit entfernt um das Geräusch zu hören
+#f8417221	Xbox Live-Erfolge sind nur in Welten im Überlebensmodus und mit deaktivierten Cheats verfügbar. Wenn du fortfährst, wird niemand jemals in dieser Welt Erfolge verdienen, auch nicht, wenn du vor dem Spielen wieder wechselst.
+#f8c6c3d7	Globale Ressourcen

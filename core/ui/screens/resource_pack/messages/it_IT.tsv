@@ -1,0 +1,9 @@
+progressScreen.dialog.title.resourcePack	Scaricare i pacchetti di risorse del mondo?
+progressScreen.dialog.message.resourcePackOptional	A questo mondo sono stati applicati pacchetti di risorse. Effettuare il download prima di unirsi?
+progressScreen.dialog.message.resourcePackRequired	A questo mondo sono stati applicati pacchetti di risorse il cui download è necessario per l'accesso. Effettuare il download e unirsi?
+disconnectionScreen.resourcePack	Si è verificato un errore durante il download o l'applicazione del pacchetto di risorse.
+progressScreen.title.downloading	Download pacchetti in corso %1
+progressScreen.title.applyingPacks	Sincronizzazione del pacchetto con il server in corso...
+progressScreen.message.initializingDownload	Avvio del download in corso
+progressScreen.message.downloadingContent	Download contenuto in corso
+progressScreen.message.copyingPacks	Salvataggio dei pacchetti di risorse del mondo in corso

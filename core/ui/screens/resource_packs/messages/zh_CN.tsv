@@ -1,0 +1,42 @@
+disconnectionScreen.resourcePack	下载或应用资源包时遇到问题。 #
+menu.resourcepacks	资源包 #
+menu.globalpacks	全局资源 #
+resourcePack.available.title.packs	可用包 #
+resourcePack.selected.title.packs	有效资源包 #
+resourcePack.description.default.level	您可以在设置中编辑这些项目。 #
+resourcePack.description.bottom.level	资源包从下到上应用。这表示两个包中的任何资产都会由更高级的资源包覆盖。您世界中的这些资源包会应用于您的全局包上方。 #
+resourcePack.header.level	要求玩家接受资源包才能加入 #
+resourcePack.requiredDependency.title	必备依赖项 #
+resourcePack.requiredDependency.body	此资源包是当前已应用的另一个资源包的必备依赖项。 #
+resourcePack.missingDependency.title	缺少依赖项 #
+resourcePack.missingDependency.body	此资源包缺少一个或多个依赖项。是否仍要应用？ #
+resourcePack.invalid.description	无法成功解析资源包。点击显示错误。 #
+resourcePack.vanilla.name	我的世界
+resourcePack.vanilla.description	经典 我的世界 资源。
+resourcePack.city.name	城市
+resourcePack.city.description	适合建筑结构。
+resourcePack.plastic.name	塑料的
+resourcePack.plastic.description	简单、多彩、活力四射。
+resourcePack.natural.name	自然
+resourcePack.natural.description	赋予您的世界更加自然的外观。
+resourcePack.fantasy.name	魔幻
+resourcePack.fantasy.description	将自己传送到骑士都是英雄的时候。
+resourcePack.cartoon.name	卡通
+resourcePack.cartoon.description	大大的眼睛！憨憨的笑容！用此包将您的世界变成卡通版吧。
+resourcePack.candy.name	糖果
+resourcePack.candy.description	用糖衣包裹你的世界，把所有的材质都变成糖浆点心。
+resourcePack.festive.description	用此白雪皑皑的季节包创造一个冬季仙境。
+resourcePack.steampunk.description	用这款受维多利亚时代启发的蒸汽朋克纹理包，创造你自己的工业革命！
+resourcePack.mario.description	在超级马力欧™混搭包中探索专属的马力欧主题世界！
+
+resourcePack.description.bottom.global	资源包从下到上应用。这表示两个包中的任何资产都会由更高级的资源包覆盖。您世界中的这些资源包会应用于这些全局包上方。这些资源仅供您使用，别人无法看到您设置的资源。在您的世界中或您加入的世界中，资源包将应用于这些全局资源上方。
+
+resourcePack.error.ingame.packs	您在一个世界中游戏时无法更改资源包。
+menu.behaviors	行为包
+resourcePack.available.title.behaviorPacks	可用的行为包
+resourcePack.selected.title.behaviorPacks	有效行为包
+resourcePack.description.default.behaviorPacks	默认的 我的世界 游戏玩法。
+resourcePack.description.bottom.behaviorPacks	行为包从下到上应用。这表示两种行为包中的任何内容都会由更高级的附加件覆盖。
+resourcePack.header.behavior	激活的行为包适用于全部玩家。
+resourcePack.warning.title	这很危险！
+resourcePack.warning.body	在选择玩一个世界后添加或删除行为包，可能破坏世界并导致您丢失所创建的内容。

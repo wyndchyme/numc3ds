@@ -1,0 +1,42 @@
+disconnectionScreen.resourcePack	リソース パックをダウンロードまたは適用中に問題が発生しました。 #
+menu.resourcepacks	リソース パック #
+menu.globalpacks	グローバル リソース #
+resourcePack.available.title.packs	利用可能なパック #
+resourcePack.selected.title.packs	使用中のパック #
+resourcePack.description.default.level	これは設定で編集可能です。 #
+resourcePack.description.bottom.level	リソース パックは下から上に適用されます。つまり 2 つのパックに入っているアセットは上にある方のパックが適用されます。あなたの世界のこれらのパックはグローバル パックの上に適用されます。 #
+resourcePack.header.level	参加にはリソース パックの受け入れが必要 #
+resourcePack.requiredDependency.title	依存関係が必要です #
+resourcePack.requiredDependency.body	このパックは現在適用されている別のパックと依存関係にあり、必要とされています。 #
+resourcePack.missingDependency.title	依存関係が失われています #
+resourcePack.missingDependency.body	このパックは 1 つ以上の依存関係が失われています。それでも適用しますか? #
+resourcePack.invalid.description	パックを解析できませんでした。クリックしてエラーを表示してください。 #
+resourcePack.vanilla.name	Minecraft
+resourcePack.vanilla.description	クラシックな Minecraft のリソース。
+resourcePack.city.name	都会
+resourcePack.city.description	建物を作るのにうってつけ。
+resourcePack.plastic.name	プラスチック
+resourcePack.plastic.description	シンプルでカラフルで生き生き。
+resourcePack.natural.name	ナチュラル
+resourcePack.natural.description	世界をより自然に描き出すようにデザインされています。
+resourcePack.fantasy.name	ファンタジー
+resourcePack.fantasy.description	騎士がヒーローだった時代に時間旅行しましょう。
+resourcePack.cartoon.name	カートゥーン
+resourcePack.cartoon.description	まん丸な目に、お茶目な笑顔。このパックで世界をカートゥーンチックに変えましょう。
+resourcePack.candy.name	キャンディー
+resourcePack.candy.description	世界を砂糖たっぷりの甘いお菓子に変身させましょう!
+resourcePack.festive.description	この雪のシーズン パックで素敵な冬の世界を作りましょう。
+resourcePack.steampunk.description	ビクトリア時代をイメージしたスチームパンクのテクスチャパックで、自分だけの産業革命を起こそう！
+resourcePack.mario.description	スーパーマリオ™ マッシュアップパックで、マリオをテーマにした特別な世界を探検しよう！
+
+resourcePack.description.bottom.global	リソース パックは下から上に適用されます。つまり 2 つのパックに入っているアセットは上にある方のパックが適用されます。あなたの世界のパックはこれらのグローバル パックの上に適用されます。これらのリソースはあなただけのものです。ここで設定したリソースは他のプレイヤーには見えません。あなたの世界またはあなたが参加した世界のリソース パックは、これらのグローバル リソースの上に適用されます。
+
+resourcePack.error.ingame.packs	世界でプレイ中はリソース パックを変更できません。
+menu.behaviors	ビヘイビアー パック
+resourcePack.available.title.behaviorPacks	利用可能なビヘイビアー パック
+resourcePack.selected.title.behaviorPacks	有効なビヘイビアー パック
+resourcePack.description.default.behaviorPacks	Minecraft のデフォルトのゲームプレイ。
+resourcePack.description.bottom.behaviorPacks	ビヘイビアー パックは下から上に適用されます。つまり 2 つのビヘイビアー パックに入っているアセットは上にある方が適用されます。
+resourcePack.header.behavior	アクティブなビヘイビア― パックをすべてのプレイヤーに適用します。
+resourcePack.warning.title	これは危険です!
+resourcePack.warning.body	世界をプレイ後にビヘイビアー パックを追加したり削除したりすると世界が破損して、これまでに作成したものが失われる可能性があります。

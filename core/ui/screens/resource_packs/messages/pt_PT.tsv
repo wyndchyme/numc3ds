@@ -1,0 +1,42 @@
+disconnectionScreen.resourcePack	Foi encontrado um problema ao transferir ou aplicar o pacote de recursos. #
+menu.resourcepacks	Pacotes de Recursos #
+menu.globalpacks	Recursos Globais #
+resourcePack.available.title.packs	Pacotes Disponíveis #
+resourcePack.selected.title.packs	Pacotes Ativos #
+resourcePack.description.default.level	Podes editá-los nas Definições. #
+resourcePack.description.bottom.level	Os pacotes de recursos são aplicados de baixo para cima. Isto quer dizer que um artigo que esteja em dois pacotes será substituído pelo pacote mais acima. Estes pacotes no teu mundo sobrepõem-se ao teu pacote global, ou aos teus pacotes globais. #
+resourcePack.header.level	Exige que os jogadores aceitem os pacotes de recursos para se juntarem ao jogo #
+resourcePack.requiredDependency.title	Dependência Necessária #
+resourcePack.requiredDependency.body	Este pacote é uma dependência necessária de outro pacote que está atualmente aplicado. #
+resourcePack.missingDependency.title	Dependências em Falta #
+resourcePack.missingDependency.body	Falta uma ou mais dependências a este pacote. Queres aplicá-lo na mesma? #
+resourcePack.invalid.description	A análise do pacote não foi bem-sucedida. Clica para apresentar os erros. #
+resourcePack.vanilla.name	Minecraft
+resourcePack.vanilla.description	Os recursos Minecraft clássicos.
+resourcePack.city.name	Cidade
+resourcePack.city.description	Ideal para construir estruturas.
+resourcePack.plastic.name	Plástico
+resourcePack.plastic.description	Simples, colorido e vibrante.
+resourcePack.natural.name	Natural
+resourcePack.natural.description	Criado para dar uma aparência mais natural aos teus mundos.
+resourcePack.fantasy.name	Fantasia
+resourcePack.fantasy.description	Transportem-se para um tempo em que os cavaleiros eram heróis.
+resourcePack.cartoon.name	Cartoon
+resourcePack.cartoon.description	Olhos esbugalhados! Sorrisos patetas! Transforma o teu mundo num desenho animado com este pacote.
+resourcePack.candy.name	Doces
+resourcePack.candy.description	Adocica o teu mundo e transforma cada textura num delicioso doce.
+resourcePack.festive.description	Cria uma deslumbrante paisagem de inverno com este pacote nevado adequado à estação.
+resourcePack.steampunk.description	Cria a tua própria Revolução Industrial com este pacote de texturas Steampunk inspirado na era vitoriana!
+resourcePack.mario.description	Explora um mundo personalizado com o tema de Mario no pacote Super Mario™ Mash-Up!
+
+resourcePack.description.bottom.global	Os pacotes de recursos são aplicados de baixo para cima. Isto quer dizer que um item que esteja em dois pacotes será substituído pelo pacote mais acima. Os pacotes nos teus mundos aplicam-se sobre estes pacotes globais. Estes recursos são apenas para ti. Ninguém mais verá os recursos que colocaste aqui. Os pacotes de recursos no teu mundo, ou nos mundos a que te juntares, aplicam-se por cima destes recursos globais.
+
+resourcePack.error.ingame.packs	Não podes alterar os pacotes de recursos enquanto estiveres a jogar num mundo.
+menu.behaviors	Pacotes Comportamentais
+resourcePack.available.title.behaviorPacks	Pacotes Comportamentais Disponíveis
+resourcePack.selected.title.behaviorPacks	Pacotes Comportamentais Ativos
+resourcePack.description.default.behaviorPacks	O jogo padrão de Minecraft.
+resourcePack.description.bottom.behaviorPacks	Os pacotes comportamentais são aplicados de baixo para cima. Isto quer dizer que qualquer coisa que esteja em dois pacotes comportamentais será substituída pelo que estiver mais acima.
+resourcePack.header.behavior	Pacotes de Comportamentos Ativos aplicam-se a todos os jogadores.
+resourcePack.warning.title	Isto é perigoso!
+resourcePack.warning.body	Se adicionares ou removeres pacotes comportamentais após jogares num mundo, podes estragar o mundo e perder tudo o que criaste.

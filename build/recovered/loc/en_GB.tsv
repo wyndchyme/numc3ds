@@ -1,0 +1,49 @@
+# Entries present in the 2026-11-16 release but not produced by romfs/loc + message TSVs.
+# key hash	text
+#0c18d3c7	Fancy Leaves
+#0ed5fef9	%s chunks
+#1b9ecbe6	Fancy
+#246bf91c	Fast
+#353f211b	Closes websocket connection if there is one.
+#35c81cd8	Resource packs are applied bottom to top. This means any asset that is in two packs will be overridden by the higher pack. These packs in your world apply on top of your global pack(s).
+#37f6e331	Provided protocol version doesn't match Minecraft's protocol version
+#39a40034	Usage:
+#39fb8137	Bad salt given. Expected a 16 bytes before base 64 encoding.
+#39fc8078	Returns the local player name.
+#3cce5a1b	Active Packs
+#422805db	Another connection request is currently running
+#44a3f7b8	Resource Packs
+#45225388	Could not connect to server: %1$s
+#48b3bece	Clouds
+#4a6d9956	Mipmap Levels
+#4f14dcf8	You can edit these in Settings.
+#5de8afe3	Bad public key given. Expected 120 byte key after PEM formatting.
+#5fe8bb98	Render Distance
+#65c6bd64	Encountered a problem while downloading or applying resource pack.
+#68471d18	Show Advanced Video Settings
+#7b0d3e16	Body is missing or malformed
+#7f9fc323	External
+#8003918b	Require players to accept resource packs to join
+#85c400e3	Available Packs
+#86ec1f82	%s whispers to you: %s
+#9b7a755b	Smooth Lighting
+#9c1a4af7	Missing Dependencies
+#9f7303ed	This pack is a required dependency of another pack that is currently applied.
+#a40731e2	Attempts to connect to the websocket server on the provided URL
+#a6763066	Usage: %1$s
+#af40a8d5	Invalid request type
+#ba469a44	You have been teleported to %1$s
+#bfe59ea1	Could not clear the inventory of %1$s
+#c282dc99	Couldn't parse pack successfully. Click to display errors.
+#c702bb80	Game mode '%1$s' is invalid
+#cf7c00d1	[%s] %s
+#d2a5c95a	%s: %s
+#d36430d3	Connection established to server: %1$s
+#daee18a8	DevConsole
+#e38a73c2	Particle Render Distance
+#ec936271	OFF
+#ecba18bf	This pack is missing one or more dependencies.  Would you like to apply it anyway?
+#f40e68db	Required Dependency
+#f42c74d3	Player %s is too far away to hear the sound
+#f8417221	Xbox Live achievements are only available in worlds set to survival mode with cheats off.  If you continue, no one will earn achievements while playing in this world ever again even if you switch back before playing.
+#f8c6c3d7	Global Resources

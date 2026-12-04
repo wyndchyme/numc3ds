@@ -1,0 +1,132 @@
+{
+  "serialize_name": "TownFolk",
+  "localization_name": "skinpack.TownFolk",
+  "skins": [
+    {
+      "localization_name": "skin.TownFolk.Bandit_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Bandit_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Bard",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Bard.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Castaway",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Castaway.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.FarmerSkin",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "FarmerSkin.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Forester",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Forester.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Gardener",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Gardener.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Mime",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Mime.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Miner",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Miner.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Monk",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Monk.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.OldLady",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "OldLady.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.OldMan",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "OldMan.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Peasant",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Peasant.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Rogue",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Rogue.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Shopkeeper_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Shopkeeper_slim.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.StrongMan",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "StrongMan.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Thief",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Thief.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.TownCrier",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "TownCrier.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.TownFolk",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "TownFolk.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Townswoman",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Townswoman.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Vagrant",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "Vagrant.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.TownFolk.Witch_slim",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "Witch_slim.3dst",
+      "type": "free"
+    }
+  ]
+}

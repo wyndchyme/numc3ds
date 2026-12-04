@@ -1,0 +1,40 @@
+options.controllerLayout	Controller Layout
+controls.reset	Reset
+controllerLayoutScreen.resetAllBindings	Reset All Buttons
+controllerLayoutScreen.confirmation.reset	Reset all buttons to default?
+controllerLayoutScreen.unassigned	Unassigned
+controllerLayoutScreen.cancel	Cancel
+controllerLayoutScreen.activeBindingNameFormat	> %s <
+container.crafting	Crafting
+key.jump	Jump/Fly Up
+key.drop	Drop Item
+key.attack	Attack/Destroy
+key.use	Use Item/Place Block
+key.inventory	Inventory
+key.cycleItemLeft	Cycle Item Left
+key.cycleItemRight	Cycle Item Right
+key.togglePerspective	Toggle Perspective
+key.sneak	Sneak/Fly Down
+key.pause	Pause
+key.flyUpSlow	Fly Up Slow
+key.flyDownSlow	Fly Down Slow
+key.mobEffects	Mob Effects
+key.chat	Open Chat
+key.forward	Walk Forwards
+key.back	Walk Backwards
+key.left	Strafe Left
+key.right	Strafe Right
+controller.button.a	A
+controller.button.b	B
+controller.button.x	X
+controller.button.y	Y
+controller.button.l	L
+controller.button.r	R
+controller.button.zl	ZL
+controller.button.zr	ZR
+controller.button.start	START
+controller.button.select	SELECT
+controller.button.up	D-pad Up
+controller.button.down	D-pad Down
+controller.button.left	D-pad Left
+controller.button.right	D-pad Right

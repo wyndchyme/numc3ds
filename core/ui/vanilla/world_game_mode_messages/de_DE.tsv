@@ -1,0 +1,9 @@
+createWorldScreen.gameMode.adventure	Abenteuer
+createWorldScreen.levelSize.infinite	Unendlich
+createWorldScreen.infiniteWarning	Unendliche Welten sind experimentell. In großer Entfernung ist die Stabilität nicht garantiert. Fortfahren?
+createWorldScreen.action.editLocal	Unendlich machen!
+generator.old	Alt
+menu.convertingLevel	Welt wird konvertiert ...
+menu.makingBackup	Backup wird angelegt ...
+menu.saving	Wird gespeichert ...
+numc3ds.worldConversion.failed	Die Welt konnte nicht konvertiert werden.

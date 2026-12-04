@@ -1,0 +1,24 @@
+{
+  "serialize_name": "Base",
+  "localization_name": "skinpack.Base",
+  "skins": [
+    {
+      "localization_name": "skin.Base.alex",
+      "geometry": "geometry.humanoid.customSlim",
+      "texture": "alex.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Base.dummy",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "dummy.3dst",
+      "type": "free"
+    },
+    {
+      "localization_name": "skin.Base.steve",
+      "geometry": "geometry.humanoid.custom",
+      "texture": "steve.3dst",
+      "type": "free"
+    }
+  ]
+}
