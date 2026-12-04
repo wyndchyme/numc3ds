@@ -84,8 +84,12 @@ $(OBJ)/hook_manager_sizing.o: core/hook_manager.cpp | $(GENERATED)
 	@mkdir -p $(@D)
 	$(CXX) $(CORE_CXXFLAGS) -DNUMC3DS_NATIVE_FILE_SIZE=0x80000 -c $< -o $@
 
-$(OBJ)/core_sizing.elf: $(CORE_OBJS) $(OBJ)/hook_manager_sizing.o core/core.ld
-	$(CORE_LD) $(CORE_OBJS) $(OBJ)/hook_manager_sizing.o $(CORE_LIBS) -o $@
+# The object list goes to the linker in a response file: ~1000 paths overflow Windows' 32K command line (MSYS2).
+$(OBJ)/core_objs.rsp: $(CORE_OBJS)
+	$(file >$@,$(CORE_OBJS))
+
+$(OBJ)/core_sizing.elf: $(CORE_OBJS) $(OBJ)/core_objs.rsp $(OBJ)/hook_manager_sizing.o core/core.ld
+	$(CORE_LD) @$(OBJ)/core_objs.rsp $(OBJ)/hook_manager_sizing.o $(CORE_LIBS) -o $@
 
 $(GEN)/native_size.h: $(OBJ)/core_sizing.elf $(TOOL)/pack_native.py FORCE
 	@size=$(if $(NATIVE_FILE_SIZE),$(NATIVE_FILE_SIZE),$$($(PYTHON) $(TOOL)/pack_native.py $< /dev/null --print-size --slack $(NATIVE_SLACK))) && \
@@ -95,8 +99,8 @@ $(GEN)/native_size.h: $(OBJ)/core_sizing.elf $(TOOL)/pack_native.py FORCE
 $(OBJ)/hook_manager.o: core/hook_manager.cpp $(GEN)/native_size.h
 	$(CXX) $(CORE_CXXFLAGS) -include $(GEN)/native_size.h -c $< -o $@
 
-$(OBJ)/core.elf: $(CORE_OBJS) $(OBJ)/hook_manager.o core/core.ld
-	$(CORE_LD) -Wl,-Map=$(OBJ)/core.map $(CORE_OBJS) $(OBJ)/hook_manager.o $(CORE_LIBS) -o $@
+$(OBJ)/core.elf: $(CORE_OBJS) $(OBJ)/core_objs.rsp $(OBJ)/hook_manager.o core/core.ld
+	$(CORE_LD) -Wl,-Map=$(OBJ)/core.map @$(OBJ)/core_objs.rsp $(OBJ)/hook_manager.o $(CORE_LIBS) -o $@
 
 $(OUT)/native.bin: $(OBJ)/core.elf $(GEN)/native_size.h $(TOOL)/pack_native.py
 	@mkdir -p $(@D)
@@ -174,7 +178,7 @@ $(OBJ)/romfs.stamp: $(ROMFS_SRC) $(OUT)/native.bin $(OBJ)/CombinedAudioOld3DS.bi
 	cp -a $(B)/recovered/romfs/. $(SD)/romfs/
 	$(PYTHON) $(TOOL)/build_lang.py --src . --out $(SD)/romfs/loc
 	cd romfs/resourcepacks/skins/skinpacks && find . -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | LC_ALL=C sort -f \
-	  > $(CURDIR)/$(SD)/romfs/resourcepacks/skins/skinpacks/pack-index.txt
+	  > "$(CURDIR)/$(SD)/romfs/resourcepacks/skins/skinpacks/pack-index.txt"
 	mkdir -p $(SD)/romfs/numc3ds && cp $(OUT)/native.bin $(SD)/romfs/numc3ds/native.bin
 	cp $(OBJ)/CombinedAudioOld3DS.bin $(SD)/romfs/sounds/CombinedAudioOld3DS.bin
 	@touch $@
