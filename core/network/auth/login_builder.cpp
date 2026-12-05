@@ -240,7 +240,8 @@ static int build_client_payload(LoginText *output, const Identity *identity, con
             "3DS\",\"DeviceOS\":-1,\"DefaultInputMode\":2,\"CurrentInputMode\":2,\"UIProfile\":0,\"GuiScale\":0,"
             "\"LanguageCode\":") ||
         !login_text_append_json_string(output, language) ||
-        !login_text_append_literal(output, ",\"NuMC3DSHostPause\":true,\"NuMC3DSNativePacks\":true}")) {
+        !login_text_append_literal(output,
+                                   ",\"NuMC3DSHostPause\":true,\"NuMC3DSNativePacks\":true,\"NuMC3DSCapes\":true}")) {
         return 0;
     }
     return 1;
