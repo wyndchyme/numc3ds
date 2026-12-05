@@ -11,6 +11,7 @@
 #include "../commands/native_types.h"
 #include "../../state.h"
 #include "../../seams.h"
+#include "../../diagnostics/network/cape_trace.h"
 
 using StrCtorFn = void (*)(void *out, const char *text, void *scratch);
 using StrDtorFn = void (*)(void *out);
@@ -21,10 +22,14 @@ using SkinDtorFn = void *(*)(void *skin);
 using SkinInfoGetModelFn = void *(*)(void *skin_info);
 using SkinRepositoryGetSkinFn = void *(*)(void *repo, const NativeGstdString *skin_name);
 using SkinInfoResolveSkinFn = void (*)(void *skin_info);
+using SkinInfoSetSkinIdFn = void (*)(void *skin_info, u32 category, u32 cape_geometry);
+using GetObjectFn = void *(*)(void *);
 
 enum {
     REMOTE_SKIN_MAX_SLOTS = 256,
     REMOTE_SKIN_3DST_MAX = 0x20 + 64 * 64 * 4,
+    REMOTE_CAPE_3DST_MAX = 0x20 + SKIN_CAPE_RGBA_LENGTH,
+    REMOTE_CAPE_PATH_MAX = 96,
     REMOTE_GEOMETRY_BYTE_LIMIT = 1024 * 1024,
     REMOTE_SKIN_NAME_LIMIT = 256
 };
@@ -68,6 +73,16 @@ constinit static u32 s_remote_geometry_bytes{};
 constinit static NuMC3DS_Hook s_skin_repo_get_skin_hook{};
 constinit static NuMC3DS_Hook s_skin_info_get_model_hook{};
 constinit static NuMC3DS_Hook s_skin_info_resolve_hook{};
+/* the local player's cape: it draws from its own SkinInfo (its selected skin), not from its PlayerList entry.
+   s_local_cape_dirty: a new cape (or none) waits for the local SkinInfo's next resolve, s_local_target caches which
+   SkinInfo that is while waiting, s_local_cape_applied: the local model currently has our cape */
+constinit static char s_local_cape_name[48]{};
+constinit static int s_local_cape_dirty{};
+constinit static int s_local_cape_applied{};
+constinit static SkinInfoCapeView *s_local_target{};
+
+static_assert(sizeof(NUMC3DS_SKINS_DIR "/remote/") - 1 + 40 + sizeof("_cape.png") <= REMOTE_CAPE_PATH_MAX,
+              "cape texture path fits its buffers");
 
 const char *remote_skin_service_wire_id(const void *skin) {
     for (u32 i = 0; i < s_remote_slot_count; i++) {
@@ -324,11 +339,11 @@ int remote_skin_service_register(const u8 *uuid_16, const char *skin_id, const u
         }
     }
 
-    char cape_png_path[96];
+    char cape_png_path[REMOTE_CAPE_PATH_MAX];
     cape_png_path[0] = '\0';
     if (cape_rgba_len) {
-        char cape_file_path[128];
-        u8 *encoded_cape = static_cast<u8 *>(s->host.heap_alloc(REMOTE_SKIN_3DST_MAX));
+        char cape_file_path[REMOTE_CAPE_PATH_MAX];
+        u8 *encoded_cape = static_cast<u8 *>(s->host.heap_alloc(REMOTE_CAPE_3DST_MAX));
         u32 cape_encoded_len = 0;
         cape_file_path[0] = '\0';
         string_concat(cape_file_path, sizeof(cape_file_path), NUMC3DS_SKINS_DIR "/remote/");
@@ -336,7 +351,7 @@ int remote_skin_service_register(const u8 *uuid_16, const char *skin_id, const u
         string_concat(cape_file_path, sizeof(cape_file_path), "_cape.3dst");
         /* a cape that fails to save only loses the cape, the skin itself still registers */
         if (encoded_cape && skin_wire_encode_3dst(cape_rgba, SKIN_CAPE_WIDTH, SKIN_CAPE_HEIGHT, encoded_cape,
-                                                  REMOTE_SKIN_3DST_MAX, &cape_encoded_len)) {
+                                                  REMOTE_CAPE_3DST_MAX, &cape_encoded_len)) {
             wt_fs_delete_file(cape_file_path);
             if (wt_fs_create_file(cape_file_path, static_cast<long long>(cape_encoded_len)) &&
                 wt_fs_open_file(cape_file_path, 1, &file)) {
@@ -397,6 +412,10 @@ int remote_skin_service_register(const u8 *uuid_16, const char *skin_id, const u
     copy_text(slot->registered_name, reg_name, sizeof(slot->registered_name) - 1);
     slot->content_hash = content_hash;
     slot->has_cape = cape_png_path[0] != '\0';
+    if (cape_rgba_len) {
+        DIAGNOSTIC_IF_ENABLED(NET_LOG_INFO,
+                              diagnostic_remote_skin_cape(reg_name, slot->has_cape ? "saved" : "save_failed"));
+    }
 
     slot->skin_name_scratch = 0;
     reinterpret_cast<StrCtorFn>(SEAM_StrCtor)(&slot->skin_name_str, slot->registered_name, &slot->skin_name_scratch);
@@ -464,6 +483,10 @@ void remote_skin_service_reset() {
     }
     s_remote_slots = nullptr;
     s_remote_slot_count = 0;
+    s_local_cape_name[0] = '\0';
+    s_local_cape_dirty = 0;
+    s_local_cape_applied = 0;
+    s_local_target = nullptr;
     s_remote_geometry_bytes = 0;
     wt_fs_delete_tree(NUMC3DS_SKINS_DIR "/remote");
 }
@@ -512,17 +535,91 @@ static const RemoteSkinSlot *find_slot_by_name(const NativeGstdString *name) {
     return nullptr;
 }
 
+static const RemoteSkinSlot *find_cape_slot(const char *name) {
+    if (!s_remote_slots || !name) {
+        return nullptr;
+    }
+    for (u32 i = 0; i < s_remote_slot_count; i++) {
+        const RemoteSkinSlot *slot = &s_remote_slots[i];
+        if (slot->is_valid && slot->has_cape && streq(slot->registered_name, name)) {
+            return slot;
+        }
+    }
+    return nullptr;
+}
+
 static int native_strings_equal(const NativeGstdString *a, const NativeGstdString *b) {
     const char *a_bytes = nullptr;
     const char *b_bytes = nullptr;
     u32 a_length = 0;
     u32 b_length = 0;
+    if (a->handle == b->handle) {
+        return 1; /* the usual case: resolveSkin shares one buffer between both names once they match */
+    }
     int a_ok = native_string_view(a, &a_bytes, &a_length);
     int b_ok = native_string_view(b, &b_bytes, &b_length);
     if (!a_ok || !b_ok) {
         return a_ok == b_ok;
     }
     return a_length == b_length && compare_mem(a_bytes, b_bytes, a_length) == 0;
+}
+
+static void set_cape_texture(SkinInfoCapeView *info, const char *registered_name) {
+    char cape_path[REMOTE_CAPE_PATH_MAX];
+    const char *current = nullptr;
+    u32 current_length = 0;
+    cape_texture_path(registered_name, cape_path, sizeof(cape_path));
+    if (!native_string_view(&info->cape_texture, &current, &current_length) ||
+        current_length != text_len(cape_path) || compare_mem(current, cape_path, current_length)) {
+        NativeGstdString path;
+        native_string_construct(&path, cape_path);
+        native_string_assign(&info->cape_texture, &path);
+        native_string_release(&path);
+    }
+}
+
+void remote_skin_service_set_local_cape(const char *registered_name) {
+    if (registered_name) {
+        copy_text(s_local_cape_name, registered_name, sizeof(s_local_cape_name) - 1);
+    } else {
+        s_local_cape_name[0] = '\0';
+    }
+    s_local_cape_dirty = 1;
+    s_local_target = nullptr;
+}
+
+static SkinInfoCapeView *local_skin_info() {
+    void *game = s ? s->host.minecraft_game : nullptr;
+    void *client = game ? reinterpret_cast<GetObjectFn>(SEAM_MinecraftGame_getClientInstance)(game) : nullptr;
+    void *level = client ? reinterpret_cast<GetObjectFn>(SEAM_ClientInstance_getLevel)(client) : nullptr;
+    void *player = level ? reinterpret_cast<GetObjectFn>(SEAM_Level_getPrimaryLocalPlayer)(level) : nullptr;
+    return player ? reinterpret_cast<SkinInfoCapeView *>(static_cast<u8 *>(player) + SEAM_Player_skinInfoOffset)
+                  : nullptr;
+}
+
+/* the local SkinInfo after a skin change or a new self cape: give its model the cape part, or take ours off */
+static void apply_local_cape(SkinInfoCapeView *info, int skin_changed) {
+    if (s_local_cape_name[0] && find_cape_slot(s_local_cape_name)) {
+        if (info->cape_geometry != SKIN_CAPE_GEOMETRY_KEY) {
+            u32 category = info->category;
+            info->category = 0; /* setSkinId returns early for an unchanged category */
+            reinterpret_cast<SkinInfoSetSkinIdFn>(SEAM_SkinInfo_setSkinId)(info, category, SKIN_CAPE_GEOMETRY_KEY);
+        }
+        set_cape_texture(info, s_local_cape_name);
+        s_local_cape_applied = 1;
+        DIAGNOSTIC_IF_ENABLED(NET_LOG_INFO, diagnostic_skin_info_cape(s_local_cape_name, info->cape_geometry, 1));
+    } else if (s_local_cape_applied) {
+        s_local_cape_applied = 0;
+        if (!skin_changed) {
+            /* resolve the selected skin again next frame, so the model is exactly what the skin itself has (built-in
+               cape skins keep their own capes) */
+            NativeGstdString empty;
+            native_string_construct(&empty, "");
+            native_string_assign(&info->current_name, &empty);
+            native_string_release(&empty);
+            info->category = 0;
+        }
+    }
 }
 
 static void on_skin_info_resolve_skin(void *skin_info) {
@@ -532,26 +629,41 @@ static void on_skin_info_resolve_skin(void *skin_info) {
         original(skin_info);
         return;
     }
-    if (!native_strings_equal(&info->wanted_name, &info->current_name) &&
-        (find_slot_by_name(&info->wanted_name) || find_slot_by_name(&info->current_name))) {
+    /* this runs every frame for every drawn player: only do work when the skin changes */
+    int changed = !native_strings_equal(&info->wanted_name, &info->current_name);
+    if (changed && (find_slot_by_name(&info->wanted_name) || find_slot_by_name(&info->current_name))) {
         /* remote skins often share a category (Steve/Alex): without this setSkinId keeps the old model, so a cape
            would stay after it was removed, or a new cape would have no cape part to draw on */
         info->category = 0;
     }
     original(skin_info);
 
-    const RemoteSkinSlot *slot = find_slot_by_name(&info->current_name);
-    if (slot && slot->has_cape && info->cape_geometry == SKIN_CAPE_GEOMETRY_KEY) {
-        char cape_path[96];
-        const char *current = nullptr;
-        u32 current_length = 0;
-        cape_texture_path(slot->registered_name, cape_path, sizeof(cape_path));
-        if (!native_string_view(&info->cape_texture, &current, &current_length) ||
-            current_length != text_len(cape_path) || compare_mem(current, cape_path, current_length)) {
-            NativeGstdString path;
-            native_string_construct(&path, cape_path);
-            native_string_assign(&info->cape_texture, &path);
-            native_string_release(&path);
+    if (changed) {
+        const RemoteSkinSlot *slot = find_slot_by_name(&info->current_name);
+        if (slot && slot->has_cape) {
+            int ready = info->cape_geometry == SKIN_CAPE_GEOMETRY_KEY;
+            if (ready) {
+                set_cape_texture(info, slot->registered_name);
+            }
+            DIAGNOSTIC_IF_ENABLED(NET_LOG_INFO,
+                                  diagnostic_skin_info_cape(slot->registered_name, info->cape_geometry, ready));
+        }
+    }
+    if (changed && (s_local_cape_name[0] || s_local_cape_applied)) {
+        /* a skin change is rare: look the local player up fresh (it may have respawned into a new SkinInfo) */
+        if (info == local_skin_info()) {
+            s_local_cape_dirty = 0;
+            s_local_target = nullptr;
+            apply_local_cape(info, 1);
+        }
+    } else if (s_local_cape_dirty) {
+        if (!s_local_target) {
+            s_local_target = local_skin_info();
+        }
+        if (info == s_local_target) {
+            s_local_cape_dirty = 0;
+            s_local_target = nullptr;
+            apply_local_cape(info, 0);
         }
     }
 }

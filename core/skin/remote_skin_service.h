@@ -12,5 +12,7 @@ int remote_skin_service_register(const u8 *uuid_16, const char *skin_id, const u
                                  const u8 *cape_rgba, u32 cape_rgba_len, char *out_registered_name,
                                  u32 out_capacity);
 void remote_skin_service_reset();
+/* the local player's cape, from its own PlayerList entry: a registered remote skin name, or null for none */
+void remote_skin_service_set_local_cape(const char *registered_name);
 
 #endif

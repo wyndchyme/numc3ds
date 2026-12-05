@@ -21,6 +21,8 @@ constexpr char NUMC3DS_SKIN_PACK_NAME[] = "Custom Skins";
 enum { SKIN_MODEL_REGULAR = 0, SKIN_MODEL_SLIM = 1, SKIN_MODEL_CUSTOM_3D = 2 };
 
 /* Server capes ride on the PlayerList skin data: skin pixels, then SKIN_CAPE_MARKER, then a 64x32 RGBA cape.
+   The viewer's own entry uses SKIN_CAPE_SELF_MARKER instead, with or without a cape after it (the server gives
+   players a UUID of its own, so the client can't recognise its own entry otherwise).
    Servers only send this to clients that log in with "NuMC3DSCapes":true (older builds reject the length). */
 enum : u32 {
     SKIN_CAPE_WIDTH = 64u,
@@ -31,6 +33,7 @@ enum : u32 {
     SKIN_CAPE_GEOMETRY_KEY = 0x9963E573u,
 };
 inline constexpr char SKIN_CAPE_MARKER[SKIN_CAPE_MARKER_LENGTH + 1] = "NuCp";
+inline constexpr char SKIN_CAPE_SELF_MARKER[SKIN_CAPE_MARKER_LENGTH + 1] = "NuCs";
 
 struct CustomSkinEntry {
     char name[48];
