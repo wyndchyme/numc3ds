@@ -13,6 +13,8 @@ int inventory_session_controller(void *client, int binding, int source, int pres
 void inventory_session_refresh(void *screen);
 void inventory_session_refresh(void *screen, int pressed_binding);
 void inventory_session_before_pop(void *game, int count);
+/* empties the carried stack without returning or dropping it. returns whether the screen has a session */
+int inventory_session_discard_carried(void *screen);
 void inventory_session_render(void *screen, u32 mask);
 void inventory_session_frame(void *screen, u32 mask);
 int inventory_session_owns_direction(void *screen, int source);
