@@ -12,6 +12,7 @@
 #include "inventory_navigation.h"
 #include "inventory_tabs.h"
 #include "inventory_hints.h"
+#include "inventory_reopen.h"
 #include "hook_manager.h"
 #include "ui_runtime.h"
 #include "ui_seam_bridge.h"
@@ -66,6 +67,7 @@ struct InventorySession {
     bool center_on_tab(int index);
     void place_into(const InventorySlot *slots, u32 count);
     void return_carried();
+    void discard_carried();
     void destroy_session();
     void screen_ready(void *screen);
     int ensure_session(void *screen);
@@ -220,6 +222,18 @@ void InventorySession::return_carried() {
     inventory_native_drop(&this->native, &this->model, inventory_stack_count(&this->model.carried));
     this->held = 0;
     this->direction = this->touch_owned = 0;
+    this->pressed_control = nullptr;
+}
+
+/* the server reopened this screen: its slots are authoritative, so the carried stack is discarded, not returned
+   or dropped (that would duplicate it) */
+void InventorySession::discard_carried() {
+    this->touch_drop_pending = false;
+    inventory_gestures_cancel(&this->gestures);
+    inventory_stack_set_count(&this->model.carried, 0);
+    this->held = 0;
+    this->direction = this->touch_owned = 0;
+    this->primary_pending = 0;
     this->pressed_control = nullptr;
 }
 
@@ -894,6 +908,15 @@ void inventory_session_before_pop(void *game, int count) {
     }
 }
 
+int inventory_session_discard_carried(void *screen) {
+    InventorySession *context = session_for(screen, false);
+    if (!context) {
+        return 0;
+    }
+    context->discard_carried();
+    return 1;
+}
+
 static void on_touch_position(void *screen, int raw_x, int raw_y) {
     reinterpret_cast<void (*)(void *, int, int)>(touch_position_hook.trampoline)(screen, raw_x, raw_y);
     if (InventorySession *context = session_for(screen)) {
@@ -992,6 +1015,10 @@ void InventorySession::on_action_tips(void *screen, int show_quick_move) {
 
 int inventory_session_install() {
     int result = inventory_native_install();
+    if (result) {
+        return result;
+    }
+    result = inventory_reopen_install();
     if (result) {
         return result;
     }

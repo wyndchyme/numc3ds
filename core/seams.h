@@ -718,6 +718,7 @@
 #define SEAM_SynchedEntityData_find 0x006F2CECu
 
 #define SEAM_Player_getPlayer 0x0025118Cu            /* from MinecraftGame* */
+#define SEAM_Player_containerManagerOffset 0x125C /* weak_ptr<ContainerManagerModel>: object, then control block */
 #define SEAM_Player_enderChestContainerOffset 0x1910 /* serialized by Player add/readAdditionalSaveData */
 #define SEAM_Player_setPlayerGameType 0x00601900u
 #define SEAM_Player_setRespawnPosition 0x00602328u
@@ -2435,6 +2436,7 @@
 #define SEAM_ClientNetworkHandler_handleChunkRadiusUpdatedPacket 0x00600640u
 #define SEAM_Player_setChunkRadius 0x00600660u
 #define SEAM_Level_findFirstPlayer 0x007212A8u
+#define SEAM_ClientNetworkHandler_handleContainerOpenPacket 0x0048ED2Cu
 #define SEAM_ClientNetworkHandler_handleContainerSetContentPacket 0x0049056Cu
 #define SEAM_ClientNetworkHandler_handleFullChunkMapPacket 0x0049A77Cu
 #define SEAM_ClientNetworkHandler_handleMapInfoRequestPacket 0x003250C0u
