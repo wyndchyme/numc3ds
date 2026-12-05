@@ -720,6 +720,7 @@
 #define SEAM_Player_getPlayer 0x0025118Cu            /* from MinecraftGame* */
 #define SEAM_Player_containerManagerOffset 0x125C /* weak_ptr<ContainerManagerModel>: object, then control block */
 #define SEAM_Player_enderChestContainerOffset 0x1910 /* serialized by Player add/readAdditionalSaveData */
+#define SEAM_Player_skinInfoOffset 0x1868 /* Player::getSkin (0x006069A8) returns player+0x1868, the SkinInfo */
 #define SEAM_Player_setPlayerGameType 0x00601900u
 #define SEAM_Player_setRespawnPosition 0x00602328u
 #define SEAM_Player_setRespawnDimensionId 0x00603FA4u
