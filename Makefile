@@ -27,6 +27,12 @@ NATIVE_SLACK ?= 0x1000
 NATIVE_FILE_SIZE ?=
 # 1: Old 3DS performance diagnostics in the SD log (entity/heap census, client-cost timers, allocation timing)
 PERF_DIAGNOSTICS ?= 0
+# In-game updater channel: the release root (the manifest is <root>latest/download/update-v1.manifest, files are
+# <root>download/<tag>/<sha256>.bin) and the uncompressed P-384 public key (hex) that manifests must be signed with.
+# To build for your own channel, set both in update.local.mk (not committed); build/tools/make_update.py makes the key.
+-include update.local.mk
+UPDATE_RELEASE_ROOT ?= https://github.com/ItsPoofy/NuMC3DS-Releases/releases/
+UPDATE_PUBLIC_KEY   ?= 04af98461f3157253d950f7b55b8e705f0de1b25816bd160352de47a756d08d24ecdd840cb80794a051dac5bb743c7728425ff85cbbba98528ee94456d94a5992efef8545954c2f7da59ca2c90ed7be83aa15465638a490cdef4fa4f5c64c1ce30
 
 B    := build
 OBJ  := $(B)/obj
@@ -65,7 +71,8 @@ $(OBJ)/core/shared/runtime/libc_memory.cpp.o: CORE_CXXFLAGS += -fno-builtin -fno
 # Hot chunk-generation code: speed over size
 $(OBJ)/core/core/opt/levelgen/noise_fast.cpp.o: CORE_CXXFLAGS += -O2
 
-GENERATED := $(GEN)/numc3ds_perf_diagnostics.h $(GEN)/numc3ds_build.h $(GEN)/numc3ds_resource_content.h $(GEN)/builtin_pack_sizes.h
+GENERATED := $(GEN)/numc3ds_perf_diagnostics.h $(GEN)/numc3ds_build.h $(GEN)/numc3ds_update_channel.h \
+             $(GEN)/numc3ds_resource_content.h $(GEN)/builtin_pack_sizes.h
 
 $(OBJ)/core/%.cpp.o: %.cpp | $(GENERATED)
 	@mkdir -p $(@D)
@@ -118,6 +125,9 @@ $(GEN)/numc3ds_perf_diagnostics.h: FORCE
 
 $(GEN)/numc3ds_build.h: FORCE
 	$(call write_if_changed,'#pragma once\n#define NUMC3DS_BUILD_NUMBER $(BUILD_NUMBER)\n#define NUMC3DS_BUILD_LABEL "$(BUILD_LABEL)"\n')
+
+$(GEN)/numc3ds_update_channel.h: FORCE
+	$(call write_if_changed,'#pragma once\n#define NUMC3DS_UPDATE_RELEASE_ROOT "$(UPDATE_RELEASE_ROOT)"\n#define NUMC3DS_UPDATE_PUBLIC_KEY "$(UPDATE_PUBLIC_KEY)"\n')
 
 $(GEN)/numc3ds_resource_content.h: $(B)/recovered/resource_content.h
 	@mkdir -p $(@D) && cp $< $@

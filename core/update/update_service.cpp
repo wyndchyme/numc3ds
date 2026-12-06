@@ -35,9 +35,7 @@ void check(void *context) {
     HttpsResponse response{};
     response.bytes = current.document;
     response.capacity = sizeof(current.document);
-    const bool downloaded = update_download(
-        "https://github.com/ItsPoofy/NuMC3DS-Releases/releases/latest/download/update-v1.manifest",
-        response, 20000, failure, sizeof(failure));
+    const bool downloaded = update_download(UpdateManifestUrl, response, 20000, failure, sizeof(failure));
     UpdateState result = UpdateState::Error;
     if (downloaded && update_manifest_parse(current.manifest, current.document, response.length)) {
         if (current.manifest.build <= NUMC3DS_BUILD_NUMBER) {

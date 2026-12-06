@@ -1,4 +1,7 @@
 /build/obj/
 /build/gen/
 /build/out/
+/build/releases/
 __pycache__/
+/update.local.mk
+*.pem
