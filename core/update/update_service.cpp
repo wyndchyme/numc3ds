@@ -9,11 +9,12 @@
 namespace {
 struct UpdateJob {
     UpdateManifest manifest;
+    u8 *verify_buffer;
     u8 document[UpdateManifestLimit + 1];
 };
 
 constinit std::atomic<UpdateState> phase{UpdateState::Idle};
-constinit std::atomic<u32> progress{};
+constinit UpdateInstallProgress progress{};
 constinit SdkThread thread{};
 constinit UpdateJob *job{};
 constinit char failure[256]{};
@@ -54,7 +55,8 @@ void check(void *context) {
 
 void install(void *context) {
     auto &current = *static_cast<UpdateJob *>(context);
-    const auto result = update_install(current.manifest, progress, failure, sizeof(failure));
+    const auto result = update_install(current.manifest, progress, current.verify_buffer,
+                                       current.verify_buffer ? UpdateVerifyBufferBytes : 0, failure, sizeof(failure));
     finish(result == UpdateInstallResult::Complete ? UpdateState::Restart :
            result == UpdateInstallResult::RollbackFailed ? UpdateState::Recovery : UpdateState::Error);
 }
@@ -71,6 +73,7 @@ bool update_check() {
             finish(UpdateState::Error);
             return false;
         }
+        job->verify_buffer = nullptr;
     }
     zero(&job->manifest, sizeof(job->manifest));
     phase.store(UpdateState::Checking, std::memory_order_release);
@@ -86,7 +89,12 @@ bool update_accept() {
     if (update_state() != UpdateState::Available || !joined()) {
         return false;
     }
-    progress.store(0, std::memory_order_relaxed);
+    /* allocated here on the main thread and freed in update_dismiss; without it the installer hashes in 8 KB reads */
+    if (!job->verify_buffer) {
+        job->verify_buffer = static_cast<u8 *>(s->host.heap_alloc(UpdateVerifyBufferBytes));
+    }
+    progress.percent.store(0, std::memory_order_relaxed);
+    progress.step.store(UpdateInstallStep::Verifying, std::memory_order_relaxed);
     phase.store(UpdateState::Installing, std::memory_order_release);
     if (!sdk_thread_start(&thread, &s->host, install, job, 65536, 0x32, SDK_THREAD_BACKGROUND_CORE)) {
         copy_text_checked(failure, sizeof(failure), "Could not start the update installer.");
@@ -101,6 +109,9 @@ void update_dismiss() {
     if ((state == UpdateState::Available || state == UpdateState::Current || state == UpdateState::Error ||
          state == UpdateState::Recovery) && joined()) {
         if (job) {
+            if (job->verify_buffer) {
+                s->host.heap_free(job->verify_buffer);
+            }
             s->host.heap_free(job);
             job = nullptr;
         }
@@ -109,6 +120,7 @@ void update_dismiss() {
 }
 
 UpdateState update_state() { return phase.load(std::memory_order_acquire); }
-u32 update_progress() { return progress.load(std::memory_order_relaxed); }
+u32 update_progress() { return progress.percent.load(std::memory_order_relaxed); }
+UpdateInstallStep update_install_step() { return progress.step.load(std::memory_order_relaxed); }
 const char *update_notes() { return job ? job->manifest.notes : ""; }
 const char *update_error() { return failure; }

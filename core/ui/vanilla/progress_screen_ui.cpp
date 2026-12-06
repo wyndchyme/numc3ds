@@ -180,6 +180,11 @@ static void on_progress_render(void *screen, int touch_x, int touch_y, int use_s
             message = &phase;
             phase_ready = 1;
         }
+    } else if (updater) {
+        if (patch_notes_update_progress_message(handler, &phase)) {
+            message = &phase;
+            phase_ready = 1;
+        }
     } else if (pack_message_key) {
         if (ui_localized_string(pack_message_key, nullptr, &phase)) {
             message = &phase;

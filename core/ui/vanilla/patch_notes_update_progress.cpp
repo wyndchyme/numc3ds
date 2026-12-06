@@ -35,7 +35,7 @@ int status(const UpdateProgress *) {
 
 void message(u32 *out, const UpdateProgress *handler) {
     if (handler->installing) {
-        ui_localized_string("numc3ds.update.installing", "Downloading and installing update...", out);
+        patch_notes_update_progress_message(handler, out);
     } else {
         ui_localized_string("numc3ds.update.checking", "Checking for updates...", out);
     }
@@ -80,4 +80,19 @@ bool patch_notes_update_progress_matches(const void *handler) {
 
 bool patch_notes_update_progress_has_bar(const void *handler) {
     return static_cast<const UpdateProgress *>(handler)->installing;
+}
+
+bool patch_notes_update_progress_message(const void *handler, u32 *out) {
+    if (!static_cast<const UpdateProgress *>(handler)->installing) {
+        return false;
+    }
+    switch (update_install_step()) {
+    case UpdateInstallStep::Verifying:
+        return ui_localized_string("numc3ds.update.verifying", "Checking installed files...", out);
+    case UpdateInstallStep::Downloading:
+        return ui_localized_string("numc3ds.update.downloading", "Downloading update...", out);
+    case UpdateInstallStep::Applying:
+        return ui_localized_string("numc3ds.update.applying", "Installing update...", out);
+    }
+    return ui_localized_string("numc3ds.update.installing", "Downloading and installing update...", out);
 }
