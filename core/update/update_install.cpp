@@ -17,6 +17,21 @@ constexpr char dictionaries[] = "sdmc:/Minecraft 3DS/keyboard/languages";
 constexpr char update_root[] = "sdmc:/luma/.numc3ds-update";
 constexpr char language_prefix[] = "language-files/";
 constexpr u32 io_bytes = 8192;
+/* the bar: 0-40% hashing installed files, 40-95% downloading, 95-100% replacing */
+constexpr u32 verify_percent = 40;
+constexpr u32 download_percent = 95;
+
+struct VerifyProgress {
+    u64 done;
+    u64 total;
+    std::atomic<u32> *percent;
+
+    void report(u64 extra) const {
+        const u64 total_bytes = this->total ? this->total : 1;
+        const u64 bytes = this->done + extra < total_bytes ? this->done + extra : total_bytes;
+        this->percent->store(static_cast<u32>(bytes * verify_percent / total_bytes), std::memory_order_relaxed);
+    }
+};
 
 bool destination(char *out, const char *title_root, const char *relative) {
     if (text_starts_with(relative, language_prefix)) {
@@ -107,7 +122,8 @@ bool check_required_file(const UpdateManifest &manifest, const char *title_root,
     return false;
 }
 
-LocalFile local_file(const char *path, const UpdateEntry &entry, u8 *buffer) {
+LocalFile local_file(const char *path, const UpdateEntry &entry, u8 *buffer, u32 buffer_size,
+                     const VerifyProgress &progress) {
     WtFsFile file{};
     s32 open_result = 0;
     if (!wt_fs_open_file_result(path, 0, &file, &open_result)) {
@@ -131,13 +147,14 @@ LocalFile local_file(const char *path, const UpdateEntry &entry, u8 *buffer) {
             br_sha256_init(&hash);
             u32 offset = 0;
             while (offset < entry.size) {
-                const u32 request = entry.size - offset < io_bytes ? entry.size - offset : io_bytes;
+                const u32 request = entry.size - offset < buffer_size ? entry.size - offset : buffer_size;
                 u32 read = 0;
                 if (!wt_fs_read(&file, offset, buffer, request, &read) || read != request) {
                     break;
                 }
                 br_sha256_update(&hash, buffer, read);
                 offset += read;
+                progress.report(offset);
             }
             if (offset == entry.size) {
                 u8 digest[32];
@@ -171,7 +188,10 @@ bool flush_download(DownloadFile &file) {
     }
     file.written += written;
     file.buffered = 0;
-    file.progress->store(static_cast<u32>((file.finished + file.written) * 95 / file.total), std::memory_order_relaxed);
+    file.progress->store(
+        verify_percent +
+            static_cast<u32>((file.finished + file.written) * (download_percent - verify_percent) / file.total),
+        std::memory_order_relaxed);
     return true;
 }
 
@@ -347,9 +367,17 @@ bool save_backup_index(const UpdateManifest &manifest, const char *transaction) 
 }
 }  // namespace
 
-UpdateInstallResult update_install(UpdateManifest &manifest, std::atomic<u32> &progress, char *error, u32 error_size) {
+UpdateInstallResult update_install(UpdateManifest &manifest, UpdateInstallProgress &status, u8 *verify_buffer,
+                                   u32 verify_buffer_size, char *error, u32 error_size) {
+    auto &progress = status.percent;
     u64 total = 0;
     u8 buffer[io_bytes];
+    if (!verify_buffer || verify_buffer_size < io_bytes) {
+        verify_buffer = buffer;
+        verify_buffer_size = sizeof(buffer);
+    }
+    status.step.store(UpdateInstallStep::Verifying, std::memory_order_relaxed);
+    progress.store(0, std::memory_order_relaxed);
     s64 title_id = 0;
     if (R_FAILED(svcGetProcessInfo(&title_id, CUR_PROCESS_HANDLE, luma_process_title_id)) || !title_id) {
         copy_text_checked(error, error_size, "Could not identify the running Minecraft title.");
@@ -377,6 +405,10 @@ UpdateInstallResult update_install(UpdateManifest &manifest, std::atomic<u32> &p
     if (!check_required_file(manifest, title_root, UpdateNativeModulePath, error, error_size)) {
         return UpdateInstallResult::Failed;
     }
+    VerifyProgress verified{0, 0, &progress};
+    for (u32 i = 0; i < manifest.count; ++i) {
+        verified.total += manifest.entries[i].size;
+    }
     for (u32 i = 0; i < manifest.count; ++i) {
         auto &entry = manifest.entries[i];
         char path[WT_FS_MAX_PATH];
@@ -384,7 +416,9 @@ UpdateInstallResult update_install(UpdateManifest &manifest, std::atomic<u32> &p
             copy_text_checked(error, error_size, "An update file has an invalid destination.");
             return UpdateInstallResult::Failed;
         }
-        const LocalFile local = local_file(path, entry, buffer);
+        const LocalFile local = local_file(path, entry, verify_buffer, verify_buffer_size, verified);
+        verified.done += entry.size;
+        verified.report(0);
         if (local == LocalFile::Error || (entry.remove && local == LocalFile::Different)) {
             copy_text_checked(
                 error, error_size,
@@ -406,6 +440,8 @@ UpdateInstallResult update_install(UpdateManifest &manifest, std::atomic<u32> &p
         copy_text_checked(error, error_size, "Could not create the update folder on the SD card.");
         return UpdateInstallResult::Failed;
     }
+    progress.store(verify_percent, std::memory_order_relaxed);
+    status.step.store(UpdateInstallStep::Downloading, std::memory_order_relaxed);
     u64 finished = 0;
     for (u32 i = 0; i < manifest.count; ++i) {
         auto &entry = manifest.entries[i];
@@ -421,6 +457,8 @@ UpdateInstallResult update_install(UpdateManifest &manifest, std::atomic<u32> &p
             finished += entry.size;
         }
     }
+    progress.store(download_percent, std::memory_order_relaxed);
+    status.step.store(UpdateInstallStep::Applying, std::memory_order_relaxed);
     if (!save_backup_index(manifest, transaction)) {
         copy_text_checked(error, error_size, "Could not save the update backup index.");
         wt_fs_delete_tree(transaction);
