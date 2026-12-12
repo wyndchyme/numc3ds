@@ -17,9 +17,9 @@ static float response(float axis) {
     return axis < 0.f ? -square : square;
 }
 
-static float clamp(float value, float maximum) {
-    if (value < 0.f) {
-        return 0.f;
+static float clamp(float value, float minimum, float maximum) {
+    if (value < minimum) {
+        return minimum;
     }
     return value > maximum ? maximum : value;
 }
@@ -35,6 +35,11 @@ void inventory_pointer_axes(InventoryPointer *pointer, float x, float y) {
 }
 
 int inventory_pointer_step(InventoryPointer *pointer, float seconds, float sensitivity, float width, float height) {
+    return inventory_pointer_step_in(pointer, seconds, sensitivity, 0.f, 0.f, width, height);
+}
+
+int inventory_pointer_step_in(InventoryPointer *pointer, float seconds, float sensitivity, float left, float top,
+                              float right, float bottom) {
     float x = pointer->axis_x;
     float y = pointer->axis_y;
     if (magnitude(x) <= axis_epsilon && magnitude(y) <= axis_epsilon) {
@@ -73,7 +78,11 @@ int inventory_pointer_step(InventoryPointer *pointer, float seconds, float sensi
         ramp = pointer->ramp_seconds / interval;
     }
     float distance = ramp * sensitivity * 260.f * seconds;
-    pointer->x = clamp(pointer->x + response(x) * distance, width);
-    pointer->y = clamp(pointer->y + response(y) * distance, height);
+    pointer->x = clamp(pointer->x + response(x) * distance, left, right);
+    pointer->y = clamp(pointer->y + response(y) * distance, top, bottom);
+    if (pointer->y >= 0.f && top < 0.f) {
+        /* below the virtual top screen the cursor keeps to the narrower bottom screen */
+        pointer->x = clamp(pointer->x, 0.f, right + left);
+    }
     return 0;
 }

@@ -1,6 +1,7 @@
 #include "inventory_navigation.h"
 #include "inventory_slots.h"
 #include "hook_manager.h"
+#include "chest_layout.h"
 
 namespace {
 constexpr int grid_first = 200;
@@ -146,6 +147,9 @@ int inventory_navigation_page(void *screen, const UiButtonView *anchor, int dire
     }
     u32 vtable = *static_cast<const u32 *>(screen);
     if (vtable == SEAM_NewChestScreen_vtable) {
+        if (chest_layout_active(screen)) {
+            return 0; /* every slot is on screen, no pages */
+        }
         if (inventory_slots_focused(screen) != anchor) {
             return 0;
         }

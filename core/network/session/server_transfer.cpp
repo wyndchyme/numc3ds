@@ -36,6 +36,7 @@ static_assert(offsetof(JoinCallback, invoke) == 12);
 static_assert(sizeof(JoinCallback) == 16);
 
 constinit NuMC3DS_Hook frame_hook{};
+constinit bool leave_requested{};
 
 int manage_join(JoinCallback *destination, const JoinCallback *source, int operation) {
     if (operation == 1) {
@@ -124,12 +125,31 @@ void process_transfer(void *game) {
     progress_trace_flush();
 }
 
+void process_leave(void *game) {
+    if (!leave_requested) {
+        return;
+    }
+    leave_requested = false;
+    auto *view = static_cast<MinecraftGameView *>(game);
+    if (view->clients_begin != view->clients_end &&
+        reinterpret_cast<void *(*)(void *)>(SEAM_ClientInstance_getLevel)(*view->clients_begin)) {
+        progress_trace("disconnect", "leave-world", "", 0, 0, 0);
+        reinterpret_cast<void (*)(void *, int)>(SEAM_MinecraftGame_leaveGame)(game, 0);
+        progress_trace_flush();
+    }
+}
+
 void frame(void *game, u32 second, u32 third, u32 fourth) {
     // MCPE consumes transfers at the next game tick, outside the old session's packet callbacks
+    process_leave(game);
     process_transfer(game);
     reinterpret_cast<void (*)(void *, u32, u32, u32)>(frame_hook.trampoline)(game, second, third, fourth);
 }
 }  // namespace
+
+void server_transfer_request_leave() {
+    leave_requested = true;
+}
 
 int server_transfer_install() {
     return hook_install_layer_pair(&frame_hook, SEAM_RenderFrameAndDispatchClients, frame, 0xE92D4FF0u, 0xE1A04000u);

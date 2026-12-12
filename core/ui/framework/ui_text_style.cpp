@@ -7,6 +7,7 @@
 #include "ui_text_shadow.h"
 #include "ui_button_pack_colors.h"
 #include "../vanilla/inventory_slot_feedback.h"
+#include "../inventory/chest_layout.h"
 
 enum {
     INVENTORY_LABEL_COMPONENT_WORD = 2,
@@ -184,6 +185,19 @@ static void on_container_labels(int *screen, u32 use_screen) {
 
 [[gnu::pcs("aapcs-vfp")]] static void on_container_render(void *screen, void *x, void *y, unsigned mask,
                                                           float partial_tick) {
+    if (chest_layout_close_if_orphaned(screen)) {
+        return; /* the chest is gone: draw nothing until the screen pops */
+    }
+    if (chest_layout_active(screen)) {
+        /* two-screen chests draw both screens themselves: no dirt, the world stays visible behind the chest */
+        if (mask & UI_SCREEN_TOP) {
+            chest_layout_render(screen, mask & ~UI_SCREEN_BOTTOM);
+        }
+        if (mask & UI_SCREEN_BOTTOM) {
+            chest_layout_render(screen, mask & ~UI_SCREEN_TOP);
+        }
+        return;
+    }
     void *previous = rendering_container;
     unsigned previous_mask = container_render_mask;
     rendering_container = screen;

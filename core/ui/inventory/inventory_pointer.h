@@ -15,5 +15,8 @@ void inventory_pointer_axes(InventoryPointer *pointer, float x, float y);
 /* on release after a flick shorter than 0.5 s, returns 1/2/3/4 for up/down/left/right
    returns zero otherwise and updates the cursor while the stick is held */
 int inventory_pointer_step(InventoryPointer *pointer, float seconds, float sensitivity, float width, float height);
+/* the same, clamping the cursor to [left, right) x [top, bottom) */
+int inventory_pointer_step_in(InventoryPointer *pointer, float seconds, float sensitivity, float left, float top,
+                              float right, float bottom);
 
 #endif

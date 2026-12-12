@@ -17,3 +17,7 @@ options.numc3ds.chatSize	聊天大小
 options.numc3ds.chatSmall	小
 options.numc3ds.chatMedium	中
 options.numc3ds.chatDefault	預設
+options.numc3ds.guiLayout	介面配置
+options.numc3ds.guiNuMC3DS	NuMC3DS（預設）
+options.numc3ds.guiClassic	經典
+options.numc3ds.guiLayoutServer	介面配置（由伺服器設定）

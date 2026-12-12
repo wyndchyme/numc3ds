@@ -10,8 +10,9 @@
 #include "../framework/ui_input.h"
 #include "../../render/fog_control.h"
 #include "../../settings/video_settings.h"
+#include "../../settings/gui_layout.h"
 
-enum { VIDEO_LEAVES_ID = 2400, VIDEO_ADVANCED_ID, VIDEO_LIGHTING_ID, VIDEO_HUD_ID, VIDEO_FOG_ID };
+enum { VIDEO_LEAVES_ID = 2400, VIDEO_ADVANCED_ID, VIDEO_LIGHTING_ID, VIDEO_HUD_ID, VIDEO_FOG_ID, VIDEO_GUI_ID };
 
 constexpr int GRAPHICS_CATEGORY = 3;
 
@@ -42,6 +43,7 @@ constinit static unsigned base_count{};
 constinit static int rebuild_pending{};
 constinit static UiControlSet switches{};
 constinit static UiShared hud_control{};
+constinit static UiShared gui_control{};
 constinit static UiMenuBindings input_bindings{};
 constinit static UiShared advanced_native_rows[2]{};
 constinit static UiNativeVtable input_vtable{};
@@ -53,6 +55,10 @@ static void *hud_dropdown() {
     return hud_control.object;
 }
 
+static void *gui_dropdown() {
+    return gui_control.object;
+}
+
 static bool graphics_active(void *screen) {
     return screen && screen == owner && static_cast<UiOptionsScreenView *>(screen)->category == GRAPHICS_CATEGORY;
 }
@@ -60,6 +66,8 @@ static bool graphics_active(void *screen) {
 static void hud_changed(void *, int id) {
     if (owner && id == VIDEO_HUD_ID) {
         video_settings_set(VIDEO_HUD_LOCATION, ui_dropdown_value(hud_dropdown()));
+    } else if (owner && id == VIDEO_GUI_ID && gui_layout_server_override() == GUI_LAYOUT_NO_OVERRIDE) {
+        video_settings_set(VIDEO_GUI_LAYOUT, ui_dropdown_value(gui_dropdown()));
     }
 }
 
@@ -71,19 +79,43 @@ static void *hud_listener_vtable[] = {nullptr, nullptr, reinterpret_cast<void *>
 static UiDropdownListener hud_listener{hud_listener_vtable};
 static const char *const hud_choices[] = {"options.numc3ds.hudTop", "options.numc3ds.hudBottom"};
 static const UiDropdownOptions hud_options{hud_choices, 2, &hud_listener};
+static const char *const gui_choices[] = {"options.numc3ds.guiNuMC3DS", "options.numc3ds.guiClassic"};
+static const UiDropdownOptions gui_options{gui_choices, 2, &hud_listener};
 
 static void cancel_hud_dropdown(void *dropdown) {
     auto *control = static_cast<UiDropdownView *>(dropdown);
     ui_dropdown_set_value(dropdown, control->previous_index);
-    hud_changed(nullptr, VIDEO_HUD_ID);
+    hud_changed(nullptr, dropdown == gui_dropdown() ? VIDEO_GUI_ID : VIDEO_HUD_ID);
     ui_dropdown_close(dropdown);
 }
 
+/* the open dropdown, else the selected one when OK opens it */
+static void *input_dropdown(int binding) {
+    void *dropdowns[] = {hud_dropdown(), gui_dropdown()};
+    for (void *dropdown : dropdowns) {
+        if (ui_dropdown_opened(dropdown)) {
+            return dropdown;
+        }
+    }
+    for (void *dropdown : dropdowns) {
+        if (dropdown && static_cast<UiElementView *>(dropdown)->selected && binding == input_bindings.ok) {
+            return dropdown;
+        }
+    }
+    return nullptr;
+}
+
+static void *opened_dropdown() {
+    if (ui_dropdown_opened(hud_dropdown())) {
+        return hud_dropdown();
+    }
+    return ui_dropdown_opened(gui_dropdown()) ? gui_dropdown() : nullptr;
+}
+
 static void mapped(void *screen, int binding, int event) {
-    void *dropdown = hud_dropdown();
+    void *dropdown = graphics_active(screen) ? input_dropdown(binding) : nullptr;
     bool opened = ui_dropdown_opened(dropdown);
-    if (graphics_active(screen) && dropdown &&
-        (opened || (static_cast<UiElementView *>(dropdown)->selected && binding == input_bindings.ok))) {
+    if (dropdown) {
         int direction = ui_input_navigation_direction(input_bindings, binding);
         if (opened && binding == input_bindings.cancel) {
             cancel_hud_dropdown(dropdown);
@@ -98,8 +130,8 @@ static void mapped(void *screen, int binding, int event) {
 }
 
 static void move(void *screen, int source, int direction, unsigned slot) {
-    void *dropdown = hud_dropdown();
-    if (graphics_active(screen) && ui_dropdown_opened(dropdown)) {
+    void *dropdown = opened_dropdown();
+    if (graphics_active(screen) && dropdown) {
         ui_dropdown_move(dropdown, direction);
         return;
     }
@@ -318,6 +350,7 @@ void video_options_ui_destroy(void *screen) {
     }
     ui_controls_destroy(&switches);
     ui_shared_release(&hud_control);
+    ui_shared_release(&gui_control);
     for (unsigned index = 0; index < sizeof(sliders) / sizeof(sliders[0]); index++) {
         sliders[index].slider = nullptr;
     }
@@ -333,7 +366,42 @@ void video_options_ui_destroy(void *screen) {
     rebuild_pending = 0;
 }
 
-int video_options_ui_build(void *screen, UiSharedVector *graphics) {
+/* GUI Layout: a dropdown row kept with the base rows, so the Advanced rebuild leaves it alone */
+static int insert_gui_row(void *screen, UiSharedVector *graphics, void *before_row) {
+    UiShared row{};
+    if (!ui_dropdown_create(screen, VIDEO_GUI_ID, 0, 0, 240, 24, &gui_options, &gui_control)) {
+        return 0;
+    }
+    ui_screen_remove_button(screen, gui_control.object);
+    /* server override: show its choice, leave the player's setting alone */
+    const bool by_server = gui_layout_server_override() != GUI_LAYOUT_NO_OVERRIDE;
+    ui_dropdown_set_value(gui_dropdown(), gui_layout_effective());
+    if (by_server) {
+        static_cast<UiElementView *>(gui_dropdown())->active = 0;
+    }
+    if (!ui_option_row_create_shared(&gui_control, by_server ? "options.numc3ds.guiLayoutServer" : "options.numc3ds.guiLayout",
+                                     by_server ? "GUI Layout (set by server)" : "GUI Layout", nullptr, &row)) {
+        ui_shared_release(&gui_control);
+        return 0;
+    }
+    reinterpret_cast<void (*)(void *, const UiShared *)>(SEAM_OptionsVector_push)(graphics, &row);
+    ui_shared_release(&row);
+    UiShared *target = graphics->end - 1;
+    for (UiShared *entry = graphics->begin; entry < graphics->end - 1; entry++) {
+        if (before_row && entry->object == before_row) {
+            target = entry;
+            break;
+        }
+    }
+    UiShared moved = graphics->end[-1];
+    for (UiShared *entry = graphics->end - 1; entry > target; entry--) {
+        entry[0] = entry[-1];
+    }
+    *target = moved;
+    return 1;
+}
+
+int video_options_ui_build(void *screen, UiSharedVector *graphics, void *before_row) {
     video_options_ui_destroy(owner);
     if (!screen || !graphics || !graphics->begin || graphics->end - graphics->begin < 3) {
         return 0;
@@ -350,6 +418,7 @@ int video_options_ui_build(void *screen, UiSharedVector *graphics) {
         row[-2] = *row;
     }
     graphics->end -= 2;
+    insert_gui_row(screen, graphics, before_row);
     base_count = static_cast<unsigned>(graphics->end - graphics->begin);
     if (!append_rows(screen)) {
         discard_rows();
@@ -359,24 +428,31 @@ int video_options_ui_build(void *screen, UiSharedVector *graphics) {
 }
 
 void video_options_ui_before_select_category(void *screen, int category) {
-    void *dropdown = hud_dropdown();
-    if (!screen || screen != owner || !dropdown || category == GRAPHICS_CATEGORY) {
+    if (!screen || screen != owner || category == GRAPHICS_CATEGORY) {
         return;
     }
-    if (ui_dropdown_opened(dropdown)) {
-        cancel_hud_dropdown(dropdown);
+    void *dropdowns[] = {hud_dropdown(), gui_dropdown()};
+    for (void *dropdown : dropdowns) {
+        if (!dropdown) {
+            continue;
+        }
+        if (ui_dropdown_opened(dropdown)) {
+            cancel_hud_dropdown(dropdown);
+        }
+        reinterpret_cast<void (*)(void *, int)>(SEAM_GuiElement_setSelected)(dropdown, 0);
     }
-    reinterpret_cast<void (*)(void *, int)>(SEAM_GuiElement_setSelected)(dropdown, 0);
 }
 
 void video_options_ui_draw_popup(void *screen, int x, int y, unsigned flags) {
     if (graphics_active(screen) && (flags & UI_SCREEN_BOTTOM)) {
         ui_dropdown_draw_popup(screen, hud_dropdown(), x, y);
+        ui_dropdown_draw_popup(screen, gui_dropdown(), x, y);
     }
 }
 
 int video_options_ui_dispatch(void *screen, void *button) {
-    return graphics_active(screen) && (button == hud_dropdown() || ui_controls_dispatch(&switches, button));
+    return graphics_active(screen) &&
+           (button == hud_dropdown() || button == gui_dropdown() || ui_controls_dispatch(&switches, button));
 }
 
 int video_options_ui_update(void *screen) {

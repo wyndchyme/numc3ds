@@ -20,6 +20,8 @@ void inventory_session_frame(void *screen, u32 mask);
 int inventory_session_owns_direction(void *screen, int source);
 /* returns whether the session belongs to this screen. id can be INVENTORY_NO_SLOT */
 int inventory_session_hover(void *screen, int *id);
+/* the cursor position in screen (or two-screen virtual) coordinates and whether a stack is carried */
+int inventory_session_pointer(void *screen, float *x, float *y, int *carrying);
 int inventory_session_install();
 int inventory_session_reserve(void *screen, u32 slots);
 void inventory_session_cancel_gesture(void *screen);

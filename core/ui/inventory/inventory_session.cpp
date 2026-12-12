@@ -1,6 +1,7 @@
 #include <memory>
 #include "game_views.h"
 #include "ui_heap.h"
+#include "chest_layout.h"
 #include "inventory_session.h"
 #include "inventory_gestures.h"
 #include "inventory_native.h"
@@ -13,6 +14,7 @@
 #include "inventory_tabs.h"
 #include "inventory_hints.h"
 #include "inventory_reopen.h"
+#include "inventory_close.h"
 #include "hook_manager.h"
 #include "ui_runtime.h"
 #include "ui_seam_bridge.h"
@@ -697,11 +699,19 @@ int InventorySession::hovered_id(void *screen, int *id) {
 }
 
 void InventorySession::render(void *screen, u32 mask) {
-    if (!(mask & UI_SCREEN_BOTTOM) || !ensure_session(screen)) {
+    float x = this->pointer.x;
+    float y = this->pointer.y;
+    u32 target = UI_SCREEN_BOTTOM;
+    if (y < 0.f && chest_layout_active(screen)) {
+        /* the cursor is over the chest on the top screen */
+        target = UI_SCREEN_TOP;
+        x += CHEST_LAYOUT_TOP_OFFSET_X;
+        y += CHEST_LAYOUT_TOP_OFFSET_Y;
+    }
+    if (!(mask & target) || !ensure_session(screen)) {
         return;
     }
-    inventory_presentation_draw(&this->presentation, screen, &this->model.carried,
-                                this->pointer.x, this->pointer.y, !this->touch);
+    inventory_presentation_draw(&this->presentation, screen, &this->model.carried, x, y, !this->touch);
 }
 
 void InventorySession::touch_move(void *screen, int x, int y) {
@@ -778,9 +788,10 @@ void InventorySession::frame(void *screen, u32 mask) {
         float old_x = this->pointer.x;
         float old_y = this->pointer.y;
         int was_moving = this->pointer.moving;
-        int direction = inventory_pointer_step(&this->pointer, elapsed * 0.001f, controller_cursor_sensitivity,
-                                               (static_cast<UiScreenView *>(screen))->width,
-                                               (static_cast<UiScreenView *>(screen))->height);
+        float left, top, right, bottom;
+        chest_layout_bounds(screen, &left, &top, &right, &bottom);
+        int direction = inventory_pointer_step_in(&this->pointer, elapsed * 0.001f, controller_cursor_sensitivity,
+                                                  left, top, right, bottom);
         if (was_moving && !this->pointer.moving) {
             UiButtonView *anchor = inventory_focus_find(screen, this->flick_origin);
             UiButtonView *current = hovered_button();
@@ -881,6 +892,18 @@ const InventoryNative *inventory_session_context(void *screen) {
 int inventory_session_hover(void *screen, int *id) {
     InventorySession *context = session_for(screen, false);
     return context ? context->hovered_id(screen, id) : 0;
+}
+
+int inventory_session_pointer(void *screen, float *x, float *y, int *carrying) {
+    InventorySession *context = session_for(screen, false);
+    int unused;
+    if (!context || !context->hovered_id(screen, &unused)) {
+        return 0;
+    }
+    *x = context->pointer.x;
+    *y = context->pointer.y;
+    *carrying = inventory_stack_count(&context->model.carried) != 0;
+    return 1;
 }
 
 void inventory_session_render(void *screen, u32 mask) {
@@ -1022,7 +1045,15 @@ int inventory_session_install() {
     if (result) {
         return result;
     }
+    result = inventory_close_install();
+    if (result) {
+        return result;
+    }
     result = inventory_navigation_install();
+    if (result) {
+        return result;
+    }
+    result = chest_layout_install();
     if (result) {
         return result;
     }

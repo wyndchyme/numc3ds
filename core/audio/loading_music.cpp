@@ -5,6 +5,7 @@
 #include "seams.h"
 #include "rt.h"
 #include "state.h"
+#include "game_views.h"
 
 enum {
     BACKEND_ACTIVE_SOUND_HASH = 0x84,
@@ -31,6 +32,7 @@ constinit static NuMC3DS_Hook play_hook{};
 constinit static NuMC3DS_Hook fade_hook{};
 constinit static NuMC3DS_Hook update_hook{};
 constinit static NuMC3DS_Hook stop_hook{};
+constinit static NuMC3DS_Hook situational_hook{};
 constinit static int title_screen_reached{};
 constinit static void *loading_screen{};
 constinit static void *loading_game{};
@@ -160,6 +162,19 @@ static void on_sound_update(void *backend) {
     music_streams_update(backend);
 }
 
+/* during a dimension change the local player has no BlockSource and the native selector reads through null
+   (kick mid-change); keep the current context until the player has a region again */
+static void *on_situational_music(void *game) {
+    void *player = reinterpret_cast<void *(*)(void *)>(SEAM_Player_getPlayer)(game);
+    if (player && !static_cast<EntityView *>(player)->region) {
+        void *manager = *reinterpret_cast<void **>(static_cast<u8 *>(game) + SEAM_MinecraftGame_musicManagerOffset);
+        void *current =
+            manager ? *reinterpret_cast<void **>(static_cast<u8 *>(manager) + MUSIC_MANAGER_CONTEXT) : nullptr;
+        return current ? current : reinterpret_cast<void *>(SEAM_MusicManager_menuContext);
+    }
+    return reinterpret_cast<void *(*)(void *)>(situational_hook.trampoline)(game);
+}
+
 void loading_music_begin(void *screen, void *game) {
     if (loading_screen == screen) {
         return;
@@ -193,6 +208,11 @@ int loading_music_install_hook() {
         return result;
     }
     result = hook_install_pair(&fade_hook, SEAM_SoundEngine_fadeToStopMusic, on_fade_music, 0xE5D01119u, 0xE3510000u);
+    if (result) {
+        return result;
+    }
+    result = hook_install_pair(&situational_hook, SEAM_MinecraftGame_getSituationalMusic, on_situational_music,
+                               0xE92D47F0u, 0xE1A04000u);
     if (result) {
         return result;
     }

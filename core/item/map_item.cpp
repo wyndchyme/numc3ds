@@ -315,6 +315,7 @@ void *on_empty_map_use(void *item_ptr, void *held, void *player) {
 #include "map_sample_math.h"
 #include "map_update_schedule.h"
 #include "map_marker_orientation.h"
+#include "map_player_tracking.h"
 #include "map_upload_guard.h"
 #include "../render/item_frame_map.h"
 
@@ -336,6 +337,10 @@ int map_item_install_hooks() {
         return result;
     }
     result = map_marker_orientation_install();
+    if (result) {
+        return result;
+    }
+    result = map_player_tracking_install();
     if (result) {
         return result;
     }

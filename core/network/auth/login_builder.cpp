@@ -1,5 +1,6 @@
 #include "../../../diagnostics/network/auth_trace.h"
 #include "login_builder.h"
+#include "../../settings/gui_layout.h"
 #include "../protocol/byte_order.h"
 #include "connection_request.h"
 #include "identity.h"
@@ -241,7 +242,8 @@ static int build_client_payload(LoginText *output, const Identity *identity, con
             "\"LanguageCode\":") ||
         !login_text_append_json_string(output, language) ||
         
-        !login_text_append_literal(output, ",\"NuMC3DSHostPause\":true,\"NuMC3DSNativePacks\":true," "\"NuMC3DSCapes\":true,\"NuMC3DSInventoryReopen\":true}")) {
+        !login_text_append_literal(output, ",\"NuMC3DSHostPause\":true,\"NuMC3DSNativePacks\":true," "\"NuMC3DSCapes\":true,\"NuMC3DSInventoryReopen\":true,\"NuMC3DSInventoryClose\":true,\"NuMC3DSGuiLayout\":true,\"NuMC3DSSessionKey\":") ||
+        !login_text_append_json_string(output, gui_layout_session_key()) || !login_text_append_literal(output, "}")) {
       
         return 0;
     }
@@ -249,6 +251,7 @@ static int build_client_payload(LoginText *output, const Identity *identity, con
 }
 
 int login_builder_build(NativeGstdString *payload, const char *username) {
+    gui_layout_new_session();
     Identity *identity = nullptr;
     SkinWireAsset skin;
     LoginText certificate_payload;

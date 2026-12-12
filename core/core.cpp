@@ -149,6 +149,7 @@
 #include "skin/custom_skin_service.h"
 #include "resourcepack/resource_pack_hooks.h"
 #include "network/network_module.h"
+#include "network/session/stale_player_guard.h"
 #include "extension.h"
 #include "../diagnostics/sd_logger.h"
 
@@ -191,6 +192,7 @@ static const SubsystemRegistration subsystems[] = {
     {"ui_text_style", ui_text_style_install_hooks},
     {"inventory_slot_feedback", inventory_slot_feedback_install},
     {"inventory_session", inventory_session_install},
+    {"stale_player_guard", stale_player_guard_install},
     {"world_transfer", world_transfer_install_hook},
     {"world_settings_ui", world_settings_ui_install_hooks},
     {"achievement_banner", achievement_banner_install_hooks},

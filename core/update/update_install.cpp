@@ -433,10 +433,21 @@ UpdateInstallResult update_install(UpdateManifest &manifest, UpdateInstallProgre
     }
     char transaction[WT_FS_MAX_PATH];
     char title_updates[WT_FS_MAX_PATH];
-    if (!wt_fs_join(title_updates, sizeof(title_updates), update_root, title_name) || !wt_fs_mkdirs(title_updates) ||
-        !wt_fs_join(transaction, sizeof(transaction), title_updates, "build-") ||
-        !append_u32_checked(transaction, sizeof(transaction), manifest.build) || wt_fs_exists(transaction, nullptr) ||
-        !wt_fs_create_directory(transaction)) {
+    /* an older build-<N> (kept backup or interrupted update) stays, use build-<N>.1, .2, ... */
+    bool created = wt_fs_join(title_updates, sizeof(title_updates), update_root, title_name) &&
+                   wt_fs_mkdirs(title_updates);
+    for (u32 attempt = 0; created && attempt < 32; ++attempt) {
+        created = wt_fs_join(transaction, sizeof(transaction), title_updates, "build-") &&
+                  append_u32_checked(transaction, sizeof(transaction), manifest.build) &&
+                  (!attempt || (append_text_checked(transaction, sizeof(transaction), ".") &&
+                                append_u32_checked(transaction, sizeof(transaction), attempt)));
+        if (created && !wt_fs_exists(transaction, nullptr)) {
+            created = wt_fs_create_directory(transaction);
+            break;
+        }
+        created = created && attempt + 1 < 32;
+    }
+    if (!created) {
         copy_text_checked(error, error_size, "Could not create the update folder on the SD card.");
         return UpdateInstallResult::Failed;
     }

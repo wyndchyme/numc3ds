@@ -17,3 +17,7 @@ options.numc3ds.chatSize	Dimensione chat
 options.numc3ds.chatSmall	Piccola
 options.numc3ds.chatMedium	Media
 options.numc3ds.chatDefault	Predefinita
+options.numc3ds.guiLayout	Layout interfaccia
+options.numc3ds.guiNuMC3DS	NuMC3DS (predefinito)
+options.numc3ds.guiClassic	Classico
+options.numc3ds.guiLayoutServer	Layout interfaccia (impostato dal server)

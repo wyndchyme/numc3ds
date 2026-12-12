@@ -114,7 +114,7 @@ static void format_u32_hex(u32 value, char *out_hex) {
 static void cape_texture_path(const char *registered_name, char *out, u32 capacity);
 
 static u32 hash_skin_content(const char *skin_id, const u8 *rgba_bytes, u32 rgba_len, const char *geometry_name,
-                             const u8 *cape_rgba, u32 cape_len) {
+                             const u8 *geometry_data, u32 geometry_data_len, const u8 *cape_rgba, u32 cape_len) {
     u32 hash = 2166136261u;
     if (skin_id) {
         for (u32 index = 0; skin_id[index]; index++) {
@@ -134,6 +134,10 @@ static u32 hash_skin_content(const char *skin_id, const u8 *rgba_bytes, u32 rgba
     }
     for (u32 index = 0; index < cape_len; index++) {
         hash ^= cape_rgba[index];
+        hash *= 16777619u;
+    }
+    for (u32 index = 0; geometry_data && index < geometry_data_len; index++) {
+        hash ^= geometry_data[index];
         hash *= 16777619u;
     }
     return hash;
@@ -276,14 +280,16 @@ int remote_skin_service_register(const u8 *uuid_16, const char *skin_id, const u
     }
 
     format_uuid_hex(uuid_16, uuid_hex);
-    u32 content_hash = hash_skin_content(skin_id, rgba_bytes, rgba_len, geometry_name, cape_rgba, cape_rgba_len);
+    u32 content_hash = hash_skin_content(skin_id, rgba_bytes, rgba_len, geometry_name, geometry_data,
+                                         geometry_data_len, cape_rgba, cape_rgba_len);
     copy_text(reg_name, uuid_hex, sizeof(reg_name) - 1);
     format_u32_hex(content_hash, reg_name + 32);
 
+    /* entities with the same skin share one slot, so a server's holograms and NPCs
+       write their skin to the SD card once instead of once per spawned entity */
     for (u32 i = 0; i < s_remote_slot_count; i++) {
         RemoteSkinSlot *existing = &s_remote_slots[i];
-        if (existing->is_valid && existing->content_hash == content_hash &&
-            compare_mem(existing->uuid_hex, uuid_hex, 33u) == 0) {
+        if (existing->is_valid && existing->content_hash == content_hash) {
             copy_text(out_registered_name, existing->registered_name, out_capacity - 1);
             return 1;
         }

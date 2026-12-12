@@ -17,3 +17,7 @@ options.numc3ds.chatSize	Chatgrootte
 options.numc3ds.chatSmall	Klein
 options.numc3ds.chatMedium	Gemiddeld
 options.numc3ds.chatDefault	Standaard
+options.numc3ds.guiLayout	GUI-indeling
+options.numc3ds.guiNuMC3DS	NuMC3DS (standaard)
+options.numc3ds.guiClassic	Klassiek
+options.numc3ds.guiLayoutServer	GUI-indeling (ingesteld door server)

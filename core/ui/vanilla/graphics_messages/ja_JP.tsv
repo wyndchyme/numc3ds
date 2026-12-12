@@ -17,3 +17,7 @@ options.numc3ds.chatSize	チャットの大きさ
 options.numc3ds.chatSmall	小
 options.numc3ds.chatMedium	中
 options.numc3ds.chatDefault	標準
+options.numc3ds.guiLayout	GUIレイアウト
+options.numc3ds.guiNuMC3DS	NuMC3DS（デフォルト）
+options.numc3ds.guiClassic	クラシック
+options.numc3ds.guiLayoutServer	GUIレイアウト（サーバー設定）
