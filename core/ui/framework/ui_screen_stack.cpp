@@ -5,6 +5,7 @@
 #include "hook_manager.h"
 #include "seams.h"
 #include "ui_types.h"
+#include "../inventory/inventory_close.h"
 
 namespace {
 
@@ -29,6 +30,8 @@ int process_pending_requests(ScreenStackView *stack) {
             stack->pending_pops = static_cast<int>(limit);
         }
     }
+    inventory_close_before_pops(stack, stack->screens.begin, stack->screens.end, stack->pending_pops,
+                                stack->pending_pushes.begin != stack->pending_pushes.end);
     return reinterpret_cast<int (*)(ScreenStackView *)>(pending_requests_hook.trampoline)(stack);
 }
 

@@ -9,6 +9,7 @@
 #include "../../../../diagnostics/commands/command_test_runner.h"
 #include "network/session/world_session_lifecycle.h"
 #include "commands/server/server_commands.h"
+#include "settings/gui_layout.h"
 
 #include "diagnostics/network_debug.h"
 
@@ -30,6 +31,7 @@ static void on_leave_game(void *game, int exit_session) {
     global_resources_restore(game);
     chat_ui_flush_session();
     remote_skin_service_reset();
+    gui_layout_server_reset(); /* the server's GUI Layout lasts one session */
 }
 
 int chat_session_lifecycle_install_hook() {

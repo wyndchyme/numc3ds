@@ -17,3 +17,7 @@ options.numc3ds.chatSize	Taille du chat
 options.numc3ds.chatSmall	Petite
 options.numc3ds.chatMedium	Moyenne
 options.numc3ds.chatDefault	Par défaut
+options.numc3ds.guiLayout	Disposition de l'interface
+options.numc3ds.guiNuMC3DS	NuMC3DS (par défaut)
+options.numc3ds.guiClassic	Classique
+options.numc3ds.guiLayoutServer	Disposition de l'interface (définie par le serveur)

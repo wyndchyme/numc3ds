@@ -3,11 +3,16 @@
 #include "../../internal.h"
 #include "../../hook_manager.h"
 #include "../../ui/screens/chat/chat_ui.h"
+#include "../../settings/gui_layout.h"
 
 constinit static NuMC3DS_Hook receive_hook{};
 using ReceiveTextFn = void (*)(void *, void *, void *);
 
 static void on_receive_text(void *handler, void *sender, void *packet) {
+    /* server settings messages (see gui_layout.h) never reach chat */
+    if (packet && gui_layout_server_message(static_cast<NativeTextPacketView *>(packet)->message)) {
+        return;
+    }
     /* the native handler has no display branch for TextPacket::Chat (1) */
     if (packet && static_cast<NativeTextPacketView *>(packet)->type == 1) {
         const char *source = static_cast<NativeTextPacketView *>(packet)->source;

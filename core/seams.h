@@ -687,6 +687,8 @@
 #define SEAM_Entity_xRotOffset 0x1F0u
 #define SEAM_Entity_yRotOffset 0x1F4u
 #define SEAM_Entity_packetSenderOffset 0x18EC        /* Entity+0x18EC sender ptr */
+#define SEAM_ContainerClosePacket_vtable 0x009BDCE0u  /* as built by LocalPlayer::closeContainer (001978AC) */
+#define SEAM_ClientNetworkHandler_handleContainerClosePacket 0x0048FBC0u
 #define SEAM_Entity_containerComponentOffset 0xD6C   /* Entity+0xD6C = optional ContainerComponent* */
 #define SEAM_ContainerComponent_containerOffset 0x04 /* component +0x04 = FillingContainer* */
 #define SEAM_ContainerComponent_ownerOffset 0x08     /* component +0x08 = its Entity* */
@@ -765,6 +767,8 @@
 #define SEAM_CopyEntityName 0x00724730u
 #define SEAM_ClientInstance_getLevel 0x00124DC8u
 #define SEAM_ClientInstance_handlePlayerTargetActionInput 0x003E7208u
+#define SEAM_ClientInstance_processPlayerTargetInput 0x00251A90u
+#define SEAM_LocalPlayer_vtable 0x0099C31Cu
 #define SEAM_ClientInstance_getGui 0x00225EACu
 #define SEAM_GameEvent_broadcast 0x001A8BB8u
 #define SEAM_TitleMessage_clearMessages 0x001F2090u
@@ -995,6 +999,7 @@
 #define SEAM_MinecraftGame_pushScreen 0x00226054u
 #define SEAM_MinecraftGame_schedulePopScreen 0x001A82FCu
 #define SEAM_ScreenStack_processPendingRequests 0x001A88D8u
+#define SEAM_MinecraftGame_screenStackOffset 0x6Cu   /* MinecraftGame+0x6C ScreenStack*, read by schedulePopScreen */
 #define SEAM_MinecraftGame_getClientInstance 0x0022BF04u
 #define SEAM_GuiData_clearTitleMessages 0x00252084u
 #define SEAM_GuiData_resetTitle 0x001F202Cu
@@ -1507,6 +1512,8 @@
 
 /* music scheduler, native fading and per-channel volume */
 #define SEAM_MusicManager_tick 0x001DADD4u
+#define SEAM_MinecraftGame_getSituationalMusic 0x00229BE0u /* reads the local player's BlockSource dimension */
+#define SEAM_MinecraftGame_musicManagerOffset 0xE0u
 #define SEAM_MusicManager_menuContext 0x00AC6268u /* 00229BE0 default context */
 #define SEAM_SoundEngine_playMusic 0x001AE1F8u
 #define SEAM_SoundEngine_fadeToStopMusic 0x001AD380u
@@ -2603,6 +2610,11 @@
 #define SEAM_MapItemSavedData_setDirty 0x00327858u
 #define SEAM_MapItemSavedData_updateTrackedDecorations 0x003244B8u
 #define SEAM_MapItemSavedData_addDecoration 0x003248E8u
+/* tickCarriedBy's Level::forEachPlayer callback, kept as a std::function invoker in the literal pool */
+#define SEAM_MapItemSavedData_trackPlayerInvokerLiteral 0x0032488Cu
+#define SEAM_MapItemSavedData_trackPlayerInvoker 0x008CCBECu
+/* the tracked-marker update drops a marker whose entity this fetch can't find */
+#define SEAM_MapItemSavedData_trackedEntityFetchCall 0x003263B4u
 #define SEAM_MapItem_defaultBounds 0x00B2E560
 #define SEAM_MapItem_updateMapData 0x0072C384u
 #define SEAM_MapItem_updateMapData_getChunkCall 0x0072C8A4u

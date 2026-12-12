@@ -2,6 +2,7 @@
 #include "inventory_native.h"
 #include "inventory_slots.h"
 #include "inventory_tabs.h"
+#include "chest_layout.h"
 
 const UiSharedVector *inventory_focus_controls(void *screen, u32 group) {
     const UiScreenView *view = static_cast<const UiScreenView *>(screen);
@@ -23,9 +24,12 @@ static int eligible(const UiButtonView *button, const int *screen) {
         return 0;
     }
     const UiElementView *element = &button->element;
+    /* two-screen chests place their chest slots in a virtual area above the bottom screen */
+    float left, top, right, bottom;
+    chest_layout_bounds(screen, &left, &top, &right, &bottom);
     return element->active && element->visible && (element->screen_mask & UI_SCREEN_BOTTOM) && element->width > 0 &&
-           element->height > 0 && element->x < screen[4] && element->y < screen[5] && element->x + element->width > 0 &&
-           element->y + element->height > 0;
+           element->height > 0 && element->x < right && element->y < bottom && element->x + element->width > left &&
+           element->y + element->height > top;
 }
 
 static float length(float x, float y) {
@@ -77,10 +81,11 @@ UiButtonView *inventory_focus_at(void *screen, float x, float y) {
 }
 
 int inventory_focus_outside(void *screen, float x, float y) {
-    const int *view = static_cast<const int *>(screen);
     /* these inventory screens fill their viewport, Unoccupied space between
        controls belongs to the inventory, including the grid gutters */
-    return x < 0.f || y < 0.f || x >= view[4] || y >= view[5];
+    float left, top, right, bottom;
+    chest_layout_bounds(screen, &left, &top, &right, &bottom);
+    return x < left || y < top || x >= right || y >= bottom;
 }
 
 bool inventory_focus_drop_gap(void *screen, float x, float y) {

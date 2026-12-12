@@ -22,6 +22,7 @@
 #include "../invites/invite_session.h"
 #include "../invites/invite_connection.h"
 #include "connection_failure.h"
+#include "server_transfer.h"
 #include "ui/screens/server_browser/server_network_status.h"
 
 using NetworkHandlerHostFn = int (*)(void *, u32, u32, u32);
@@ -358,6 +359,7 @@ static void on_screen_chooser_set_disconnect_screen(void *chooser, const NativeG
     progress_trace_flush();
     server_pack_session_reset();
     remote_skin_service_reset();
+    server_transfer_request_leave();
     const auto invite_error = connection_failure_invite_override();
     if (server_pack_session_failure_pending()) {
         NativeGstdString localized = {};

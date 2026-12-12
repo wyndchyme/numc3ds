@@ -3,6 +3,7 @@
 #include "../hook_manager.h"
 #include "../state.h"
 #include "../settings/video_settings.h"
+#include "../util/string_util.h"
 
 struct EntityRenderVector {
     float x, y, z;
@@ -16,6 +17,31 @@ enum {
     MAX_RAY_STEPS = 160,
     CACHE_SIZE = 64
 };
+
+enum {
+    SYNCHED_SCALE_ID = 39,
+    SYNCHED_TYPE_FLOAT = 3,
+    SYNCHED_ITEM_TYPE = 0x4,
+    SYNCHED_ITEM_VALUE = 0xC
+};
+
+/* SynchedEntityData starts with a vector of DataItem pointers indexed by id */
+static int invisible_scale(const void *entity) {
+    const u8 *const *const *items =
+        reinterpret_cast<const u8 *const *const *>(static_cast<const EntityView *>(entity)->synched_data);
+    const u8 *const *begin = items[0];
+    const u8 *const *end = items[1];
+    if (!begin || end - begin <= SYNCHED_SCALE_ID) {
+        return 0;
+    }
+    const u8 *item = begin[SYNCHED_SCALE_ID];
+    if (!item || item[SYNCHED_ITEM_TYPE] != SYNCHED_TYPE_FLOAT) {
+        return 0;
+    }
+    float scale;
+    cp(&scale, item + SYNCHED_ITEM_VALUE, sizeof(scale));
+    return scale < 0.01f;
+}
 
 struct OcclusionEntry {
     const void *entity;
@@ -110,6 +136,11 @@ static int occluded(const void *entity, EntityRenderVector camera, EntityRenderV
 /* replaces renderQueuedEntities' draw of each queued world entity, GUI
    previews and block-entity renderers use other calls and stay unaffected */
 static void render_entity(void *dispatcher, void *entity, float a) {
+    /* server holograms are players shrunk out of sight, their name tags are drawn
+       by a separate pass so the model can be skipped */
+    if (invisible_scale(entity)) {
+        return;
+    }
     const float *position = static_cast<const EntityView *>(entity)->position;
     EntityRenderVector camera =
         reinterpret_cast<EntityRenderVector (*)()>(SEAM_BlockEntityRenderDispatcher_getCameraPosition)();

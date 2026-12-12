@@ -33,7 +33,7 @@ enum : s8 { WINDOW_TYPE_INVENTORY = -1 };
 
 constinit static NuMC3DS_Hook open_hook{};
 
-static bool is_inventory_screen(u32 vtable) {
+bool inventory_is_player_inventory_screen(u32 vtable) {
     return vtable == SEAM_ContainerInventoryScreen_vtable || vtable == SEAM_CraftingScreen_vtable ||
            vtable == SEAM_ContainerCreativeScreen_vtable;
 }
@@ -71,7 +71,7 @@ static void *reopened_screen(const void *handler, const ContainerOpenPacketView 
        screen for the rest. With a dialog or another screen on top the game's own path runs */
     InventoryNative candidate{};
     if (!inventory_native_open(&candidate, screen) ||
-        inventory != is_inventory_screen(*static_cast<const u32 *>(screen))) {
+        inventory != inventory_is_player_inventory_screen(*static_cast<const u32 *>(screen))) {
         return nullptr;
     }
     return screen;

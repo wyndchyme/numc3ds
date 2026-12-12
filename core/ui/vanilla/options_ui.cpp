@@ -370,7 +370,7 @@ static void append_graphics_controls(void *screen) {
                       &options_state.hide_hud_row);
     append_switch_row(screen, &graphics_controls, graphics, OPTIONS_HIDE_HAND, hand_visibility_hidden(),
                       &options_state.hide_hand_row);
-    video_options_ui_build(screen, graphics);
+    video_options_ui_build(screen, graphics, options_state.hide_hand_row);
 }
 
 static void append_in_game_world_controls(void *screen) {

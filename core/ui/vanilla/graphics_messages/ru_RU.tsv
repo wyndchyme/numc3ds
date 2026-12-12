@@ -17,3 +17,7 @@ options.numc3ds.chatSize	Размер чата
 options.numc3ds.chatSmall	Маленький
 options.numc3ds.chatMedium	Средний
 options.numc3ds.chatDefault	По умолчанию
+options.numc3ds.guiLayout	Макет интерфейса
+options.numc3ds.guiNuMC3DS	NuMC3DS (по умолчанию)
+options.numc3ds.guiClassic	Классический
+options.numc3ds.guiLayoutServer	Макет интерфейса (задан сервером)
