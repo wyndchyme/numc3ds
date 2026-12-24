@@ -618,6 +618,7 @@
 #define SEAM_EntityFactory_createEntity 0x00212968u
 #define SEAM_EntityFactory_createEntityByDefinition 0x004DF64Cu
 #define SEAM_Entity_applyDefinitionGroupStack 0x005EE2B8u
+#define SEAM_EntityDefinition_buildGroupStack 0x004726DCu /* (result, stack in entity, flag) */
 #define SEAM_EntityDefinition_buildGroupRange 0x00472BF0u
 #define SEAM_EntityDefinition_initializeResolved 0x00489B64u
 #define SEAM_EntityDefinition_getChecked 0x003BB504u
