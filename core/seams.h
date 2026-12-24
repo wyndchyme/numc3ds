@@ -438,6 +438,11 @@
 #define SEAM_BlockEntity_setChanged 0x00172FB0u
 #define SEAM_ChunkSource_getFeatureId 0x0017C654u
 #define SEAM_ChunkSource_findNearestFeature 0x0017E898u
+#define SEAM_StructureFeature_findInCells 0x003452ACu /* out from the start in rings of cells, stack args: spacing.. */
+#define SEAM_Level_setupPlayerMaps 0x005C5E44u        /* (level, player), once while entering a world */
+#define SEAM_World_chunksWide 0x00A35058u
+#define SEAM_World_chunksDeep 0x00A3505Cu
+#define SEAM_World_centerChunk 0x00A35060u /* x, z */
 #define SEAM_ChunkPos_ctorBlockPos 0x0064CA6Cu
 #define SEAM_GetLevelChunk 0x0017AB3Cu
 #define SEAM_LightTexture_getColorForUV 0x001D9440u
