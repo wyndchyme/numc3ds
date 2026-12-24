@@ -1155,6 +1155,9 @@
 #define SEAM_SavingScreen_tick 0x001E40D4u
 #define SEAM_Level_saveLevelSavedData 0x005C81C8u
 #define SEAM_Level_serializeSavedDataCall 0x005C8268u
+#define SEAM_Level_storeMapValueCall 0x005C82A8u /* blx r3 (storage, name, value, r3 function) */
+#define SEAM_Level_loadMapValueCall 0x005C5868u  /* blx r3 (result, storage, name, r3 function) */
+#define SEAM_Level_destructor 0x005D0F68u
 #define SEAM_WriteCompoundTagEntryPayload 0x004EF5E4u
 #define SEAM_Level_flushPendingAndGetLevelStorage 0x005C5C10u
 #define SEAM_SavingScreen_dtor 0x001E4538u
@@ -1370,6 +1373,7 @@
 #define SEAM_FixedSlotStorageDB_readRecord 0x001BDCF8u
 #define SEAM_FixedSlotStorageDB_writeRecord 0x001BDD84u
 #define SEAM_FixedSlotStorageDB_deleteRecord 0x001BE60Cu
+#define SEAM_FixedSlotValueDatabase_readSlotCall 0x001F53BCu
 #define SEAM_FixedSlotValueDatabase_validateRecord 0x001F53F4u
 #define SEAM_FixedSlotValueDatabase_readValue 0x001F53FCu
 #define SEAM_FixedSlotValueDatabase_readFailed 0x001F544Cu

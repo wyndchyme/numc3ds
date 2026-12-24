@@ -50,6 +50,8 @@
 #include "world/structure_search_fast.h"
 #include "world/block_entity_tick_scratch.h"
 #include "world/chunk_storage_fast.h"
+#include "world/map_save_fast.h"
+#include "world/value_read_fast.h"
 #include "network/player_entity_scan_fast.h"
 #include "entity/inventory_sync_fast.h"
 #include "fs/directory_size_fast.h"
@@ -194,6 +196,12 @@ int opt_install_hooks() {
         return r;
     }
     if ((r = biome_read_fast_install_hooks())) {
+        return r;
+    }
+    if ((r = map_save_fast_install())) {
+        return r;
+    }
+    if ((r = value_read_fast_install())) {
         return r;
     }
     if ((r = chunk_deserialize_fast_install_hooks())) {
