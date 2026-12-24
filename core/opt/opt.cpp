@@ -47,6 +47,7 @@
 #include "world/biome_read_fast.h"
 #include "world/chunk_deserialize_fast.h"
 #include "world/chunk_tick_fast.h"
+#include "world/block_arrival_fast.h"
 #include "world/block_entity_tick_scratch.h"
 #include "world/chunk_storage_fast.h"
 #include "network/player_entity_scan_fast.h"
@@ -187,6 +188,9 @@ int opt_install_hooks() {
         return r;
     }
     if ((r = raw_biome_cache_install())) {
+        return r;
+    }
+    if ((r = block_arrival_fast_install_hook())) {
         return r;
     }
     if ((r = biome_read_fast_install_hooks())) {
