@@ -1277,6 +1277,8 @@
 #define SEAM_MinecraftGame_getResourcePackRepository 0x006C16B4u
 #define SEAM_ResourcePackManager_rebuildPackGroup 0x003D9704u
 #define SEAM_ResourcePackManager_setPackStack 0x003D9D74u
+#define SEAM_ResourcePackManager_stacksChanged 0x00701160u      /* would merging the stacks again give another result */
+#define SEAM_MinecraftGame_leaveGame_dropPacksCall 0x00231510u /* the second of two, this one reloads */
 #define SEAM_ResourcePackStack_constructorFromPacks 0x00379F80u
 #define SEAM_ResourcePackStack_getSplitStacks 0x006F1B40u
 #define SEAM_ResourcePackStackOwnedPointer_destroy 0x008BA474u
