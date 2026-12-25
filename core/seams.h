@@ -438,6 +438,11 @@
 #define SEAM_BlockEntity_setChanged 0x00172FB0u
 #define SEAM_ChunkSource_getFeatureId 0x0017C654u
 #define SEAM_ChunkSource_findNearestFeature 0x0017E898u
+#define SEAM_StructureFeature_findInCells 0x003452ACu /* out from the start in rings of cells, stack args: spacing.. */
+#define SEAM_Level_setupPlayerMaps 0x005C5E44u        /* (level, player), once while entering a world */
+#define SEAM_World_chunksWide 0x00A35058u
+#define SEAM_World_chunksDeep 0x00A3505Cu
+#define SEAM_World_centerChunk 0x00A35060u /* x, z */
 #define SEAM_ChunkPos_ctorBlockPos 0x0064CA6Cu
 #define SEAM_GetLevelChunk 0x0017AB3Cu
 #define SEAM_LightTexture_getColorForUV 0x001D9440u
@@ -613,6 +618,7 @@
 #define SEAM_EntityFactory_createEntity 0x00212968u
 #define SEAM_EntityFactory_createEntityByDefinition 0x004DF64Cu
 #define SEAM_Entity_applyDefinitionGroupStack 0x005EE2B8u
+#define SEAM_EntityDefinition_buildGroupStack 0x004726DCu /* (result, stack in entity, flag) */
 #define SEAM_EntityDefinition_buildGroupRange 0x00472BF0u
 #define SEAM_EntityDefinition_initializeResolved 0x00489B64u
 #define SEAM_EntityDefinition_getChecked 0x003BB504u
@@ -1149,6 +1155,9 @@
 #define SEAM_SavingScreen_tick 0x001E40D4u
 #define SEAM_Level_saveLevelSavedData 0x005C81C8u
 #define SEAM_Level_serializeSavedDataCall 0x005C8268u
+#define SEAM_Level_storeMapValueCall 0x005C82A8u /* blx r3 (storage, name, value, r3 function) */
+#define SEAM_Level_loadMapValueCall 0x005C5868u  /* blx r3 (result, storage, name, r3 function) */
+#define SEAM_Level_destructor 0x005D0F68u
 #define SEAM_WriteCompoundTagEntryPayload 0x004EF5E4u
 #define SEAM_Level_flushPendingAndGetLevelStorage 0x005C5C10u
 #define SEAM_SavingScreen_dtor 0x001E4538u
@@ -1268,6 +1277,8 @@
 #define SEAM_MinecraftGame_getResourcePackRepository 0x006C16B4u
 #define SEAM_ResourcePackManager_rebuildPackGroup 0x003D9704u
 #define SEAM_ResourcePackManager_setPackStack 0x003D9D74u
+#define SEAM_ResourcePackManager_stacksChanged 0x00701160u      /* would merging the stacks again give another result */
+#define SEAM_MinecraftGame_leaveGame_dropPacksCall 0x00231510u /* the second of two, this one reloads */
 #define SEAM_ResourcePackStack_constructorFromPacks 0x00379F80u
 #define SEAM_ResourcePackStack_getSplitStacks 0x006F1B40u
 #define SEAM_ResourcePackStackOwnedPointer_destroy 0x008BA474u
@@ -1325,6 +1336,8 @@
 #define SEAM_FixedSlotStorageDB_recordIndex_clear 0x0089F8CCu
 #define SEAM_FixedSlotStorageDB_decodeRecord 0x001BEB80u
 #define SEAM_FixedSlotStorageDB_loadRecord 0x001BEDC4u
+#define SEAM_SaveDiscardedChunks_serializeCall 0x0049BAECu
+#define SEAM_SaveDiscardedChunks_saveCall 0x0049BB00u /* 21 or more unloaded chunks per job */
 #define SEAM_FixedSlotStorageDB_saveRecord 0x001BEF58u
 #define SEAM_FixedSlotStorageDB_saveRecord_guardHook 0x001BEF68u
 #define SEAM_FixedSlotStorageDB_saveRecord_guardResume 0x001BEF70u
@@ -1364,6 +1377,7 @@
 #define SEAM_FixedSlotStorageDB_readRecord 0x001BDCF8u
 #define SEAM_FixedSlotStorageDB_writeRecord 0x001BDD84u
 #define SEAM_FixedSlotStorageDB_deleteRecord 0x001BE60Cu
+#define SEAM_FixedSlotValueDatabase_readSlotCall 0x001F53BCu
 #define SEAM_FixedSlotValueDatabase_validateRecord 0x001F53F4u
 #define SEAM_FixedSlotValueDatabase_readValue 0x001F53FCu
 #define SEAM_FixedSlotValueDatabase_readFailed 0x001F544Cu
