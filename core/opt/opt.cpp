@@ -54,6 +54,7 @@
 #include "world/value_read_fast.h"
 #include "world/leave_reload_fast.h"
 #include "world/loot_table_fast.h"
+#include "world/leave_writes_fast.h"
 #include "network/player_entity_scan_fast.h"
 #include "entity/inventory_sync_fast.h"
 #include "fs/directory_size_fast.h"
@@ -210,6 +211,9 @@ int opt_install_hooks() {
         return r;
     }
     if ((r = loot_table_fast_install())) {
+        return r;
+    }
+    if ((r = leave_writes_fast_install())) {
         return r;
     }
     if ((r = chunk_deserialize_fast_install_hooks())) {

@@ -1336,6 +1336,8 @@
 #define SEAM_FixedSlotStorageDB_recordIndex_clear 0x0089F8CCu
 #define SEAM_FixedSlotStorageDB_decodeRecord 0x001BEB80u
 #define SEAM_FixedSlotStorageDB_loadRecord 0x001BEDC4u
+#define SEAM_SaveDiscardedChunks_serializeCall 0x0049BAECu
+#define SEAM_SaveDiscardedChunks_saveCall 0x0049BB00u /* 21 or more unloaded chunks per job */
 #define SEAM_FixedSlotStorageDB_saveRecord 0x001BEF58u
 #define SEAM_FixedSlotStorageDB_saveRecord_guardHook 0x001BEF68u
 #define SEAM_FixedSlotStorageDB_saveRecord_guardResume 0x001BEF70u
