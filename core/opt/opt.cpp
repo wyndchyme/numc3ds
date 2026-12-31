@@ -53,6 +53,7 @@
 #include "world/leave_writes_fast.h"
 #include "world/chunk_storage_fast.h"
 #include "world/leave_reload_fast.h"
+#include "world/map_turns_fast.h"
 #include "network/player_entity_scan_fast.h"
 #include "entity/inventory_sync_fast.h"
 #include "world/map_save_fast.h"
@@ -218,6 +219,9 @@ int opt_install_hooks() {
         return r;
     }
     if ((r = chunk_tick_fast_install_hooks())) {
+        return r;
+    }
+    if ((r = map_turns_fast_install())) {
         return r;
     }
     if ((r = player_entity_scan_fast_install())) {

@@ -2617,6 +2617,8 @@
 #define SEAM_InGamePlayScreen_renderBottomScreen 0x006762BCu
 #define SEAM_InGamePlayScreen_groundColor 0x00B16C38u
 #define SEAM_InGamePlayScreen_updateMapData 0x00675488u
+#define SEAM_InGamePlayScreen_updateMapData_tickCall 0x00675DA8u /* own world, the client's is 0x00675A54 */
+#define SEAM_ItemInstance_inventoryTick 0x001D0DE0u
 #define SEAM_InGamePlayScreen_renderHeldMaps 0x00677D3Cu
 #define SEAM_HudScreen_destructor 0x00679340u
 #define SEAM_InGamePlayScreen_uploadMapTexture 0x00677574u
