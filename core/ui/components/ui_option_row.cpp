@@ -19,6 +19,8 @@ struct AlignedOptionRow {
     const char *section_key, *section_text;
     UiOptionRowFormat format;
     void *format_context;
+    int indent;
+    int indented_x;
 };
 
 constinit static UiNativeVtable aligned_vtable{};
@@ -50,6 +52,13 @@ int ui_option_row_create_bound_shared(const UiShared *child, const void *option,
 
 static void layout_aligned_row(void *object) {
     const UiElementView *reference = (static_cast<AlignedOptionRow *>(object))->horizontal_reference;
+    AlignedOptionRow *row = static_cast<AlignedOptionRow *>(object);
+    UiElementView *bounds = static_cast<UiElementView *>(object);
+    /* the list sets x again before most layouts, but not before all of them */
+    if (row->indent && bounds->x != row->indented_x) {
+        bounds->x += row->indent;
+        row->indented_x = bounds->x;
+    }
     native_layout(object);
     if (!reference) {
         return;
@@ -94,6 +103,15 @@ int ui_option_row_set_formatter(void *object, UiOptionRowFormat format, void *co
     row->format = format;
     row->format_context = context;
     return 1;
+}
+
+void ui_option_row_set_indent(void *object, int indent) {
+    AlignedOptionRow *row = static_cast<AlignedOptionRow *>(object);
+    if (row && *reinterpret_cast<void **>(row) == aligned_vtable.entries && !row->indent) {
+        row->indent = indent;
+        /* no layout yet, the list has not given the row its place */
+        row->indented_x = -1;
+    }
 }
 
 void ui_option_row_set_section(void *object, const char *key, const char *text) {
@@ -147,6 +165,8 @@ int ui_option_row_create_shared(const UiShared *child, const char *label_key, co
         (static_cast<AlignedOptionRow *>(object))->section_text = nullptr;
         (static_cast<AlignedOptionRow *>(object))->format = nullptr;
         (static_cast<AlignedOptionRow *>(object))->format_context = nullptr;
+        (static_cast<AlignedOptionRow *>(object))->indent = 0;
+        (static_cast<AlignedOptionRow *>(object))->indented_x = 0;
         ui_native_vtable_apply(object, 0, &aligned_vtable);
         layout_aligned_row(object);
     } else {

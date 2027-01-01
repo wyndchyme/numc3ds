@@ -9,6 +9,7 @@ void video_options_ui_destroy(void *screen);
 void video_options_ui_before_select_category(void *screen, int category);
 int video_options_ui_dispatch(void *screen, void *button);
 /* rebuilds changed rows after input dispatch has returned */
+void video_options_ui_relocalize();
 int video_options_ui_update(void *screen);
 void video_options_ui_draw_popup(void *screen, int x, int y, unsigned flags);
 

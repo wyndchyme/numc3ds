@@ -38,3 +38,7 @@ options.numc3ds.memoryGuard	Memory Guard
 options.numc3ds.autosave	Autosave
 options.numc3ds.autosaveMinutes	%s min
 options.framerateLimit	Max Framerate
+options.numc3ds.groupScreen	Screen & Chat
+options.numc3ds.groupWorld	World
+options.numc3ds.groupDetails	Details & Distance
+options.numc3ds.groupPerformance	Performance

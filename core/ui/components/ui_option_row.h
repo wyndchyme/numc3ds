@@ -2,6 +2,8 @@
 #define NUMC3DS_UI_OPTION_ROW_H
 
 #include "ui_types.h"
+/* moves the caption and the control to the right */
+void ui_option_row_set_indent(void *row, int indent);
 void ui_option_row_set_section(void *row, const char *key, const char *text);
 using UiOptionRowFormat = void (*)(void *context, char *text, unsigned capacity);
 /* the formatter context is borrowed for the lifetime of the row */

@@ -467,6 +467,7 @@ static void on_options_render(void *screen, int param2, int param3, unsigned fla
             copy_text(options_state.language_label, language, sizeof(options_state.language_label) - 1);
             options_custom_tabs_relocalize(screen);
             ui_controls_relocalize(&graphics_controls);
+            video_options_ui_relocalize();
             ui_controls_relocalize(&game_controls);
         }
         render_distance_ui_update(screen);

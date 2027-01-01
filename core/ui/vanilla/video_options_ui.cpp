@@ -19,9 +19,11 @@ constexpr int VIDEO_PNG_SKINS_ID = 2425;
 constexpr int VIDEO_MEMORY_GUARD_ID = 2428;
 
 enum { VIDEO_SOLID_LEAVES_ID = 2440 };
-enum { VIDEO_LEAVES_ID = 2400, VIDEO_LEAF_FACES_ID, VIDEO_ADVANCED_ID, VIDEO_LIGHTING_ID, VIDEO_FOG_ID = 2405, VIDEO_GUI_ID, VIDEO_DRAWING_ID, VIDEO_WORLD_EXIT_ID };
+enum { VIDEO_LEAVES_ID = 2400, VIDEO_LEAF_FACES_ID, VIDEO_LIGHTING_ID = 2403, VIDEO_FOG_ID = 2405, VIDEO_GUI_ID, VIDEO_DRAWING_ID, VIDEO_WORLD_EXIT_ID };
 
 constexpr int VIDEO_STRUCTURES_ID = 2420;
+constexpr int GROUP_WIDTH = 240;
+constexpr int GROUP_INDENT = 10;
 
 constexpr int VIDEO_DROPPED_ITEMS_ID = 2426;
 
@@ -38,9 +40,6 @@ struct VideoSlider {
     int step;
     void *slider;
 };
-
-/* the first ones are always there, the rest are advanced */
-constexpr unsigned BASIC_SLIDERS = 3;
 
 static VideoSlider sliders[] = {
     {VIDEO_CHAT_SIZE, "options.numc3ds.chatSize", "Chat Size", VIDEO_CHAT_SMALL, VIDEO_CHAT_REGULAR, 1, nullptr},
@@ -64,7 +63,9 @@ constinit static int reveal_pending{};
 constinit static UiControlSet switches{};
 constinit static UiShared gui_control{};
 constinit static UiMenuBindings input_bindings{};
-constinit static UiShared advanced_native_rows[2]{};
+/* Hide GUI, GUI Layout and Hide Hand, shown inside a group */
+constinit static UiShared screen_rows[3]{};
+constinit static unsigned screen_row_count{};
 constinit static UiNativeVtable input_vtable{};
 using InputFn = void (*)(void *, int, int);
 constinit static InputFn native_mapped{};
@@ -200,10 +201,6 @@ static void pressed(void *screen, void *button) {
         case VIDEO_MOBS_ID:
             video_settings_set(VIDEO_FAST_MOB_SETUP, enabled);
             break;
-        case VIDEO_ADVANCED_ID:
-            video_settings_set(VIDEO_ADVANCED, enabled);
-            rebuild_pending = 1;
-            break;
         case VIDEO_MAPS_ID:
             video_settings_set(VIDEO_FAST_MAP_SAVING, enabled);
             break;
@@ -237,7 +234,39 @@ static void pressed(void *screen, void *button) {
     }
 }
 
+enum VideoGroup { GROUP_SCREEN, GROUP_WORLD, GROUP_DETAILS, GROUP_PERFORMANCE, GROUP_COUNT };
+constexpr int VIDEO_GROUP_ID = 2430;
+/* kept until the game closes, one bit per group */
+constinit static unsigned open_groups{};
+
+static void group_pressed(void *screen, void *button) {
+    const unsigned group = static_cast<unsigned>(ui_button_id(button) - VIDEO_GROUP_ID);
+    if (screen != owner || group >= GROUP_COUNT) {
+        return;
+    }
+    open_groups ^= 1u << group;
+    if (gui_dropdown()) {
+        reinterpret_cast<void (*)(void *, int)>(SEAM_GuiElement_setSelected)(gui_dropdown(), 0);
+    }
+    rebuild_pending = 1;
+}
+
+static constexpr UiControlSpec group_spec(VideoGroup group, const char *key, const char *text) {
+    return {.id = VIDEO_GROUP_ID + group,
+            .kind = UI_CTRL_GRID_BUTTON,
+            .label_key = key,
+            .label_text = text,
+            .width = GROUP_WIDTH,
+            .height = 24,
+            .visible = 1,
+            .on_press = group_pressed};
+}
+
 static const UiControlSpec switch_specs[] = {
+    group_spec(GROUP_SCREEN, "options.numc3ds.groupScreen", "Screen & Chat"),
+    group_spec(GROUP_WORLD, "options.numc3ds.groupWorld", "World"),
+    group_spec(GROUP_DETAILS, "options.numc3ds.groupDetails", "Details & Distance"),
+    group_spec(GROUP_PERFORMANCE, "options.numc3ds.groupPerformance", "Performance"),
     {.id = VIDEO_LEAVES_ID,
      .kind = UI_CTRL_SWITCH,
      .label_key = "options.transparentleaves",
@@ -272,12 +301,6 @@ static const UiControlSpec switch_specs[] = {
      .kind = UI_CTRL_SWITCH,
      .label_key = "options.numc3ds.fastMobSetup",
      .label_text = "Fast Mob Setup",
-     .visible = 1,
-     .on_press = pressed},
-    {.id = VIDEO_ADVANCED_ID,
-     .kind = UI_CTRL_SWITCH,
-     .label_key = "options.showAdvancedVideoSettings",
-     .label_text = "Show Advanced Video Settings",
      .visible = 1,
      .on_press = pressed},
     {.id = VIDEO_MAPS_ID,
@@ -416,6 +439,76 @@ static int append_slider(void *screen, VideoSlider *slider) {
     return built;
 }
 
+static int append_slider(void *screen, VideoSetting setting) {
+    for (auto &slider : sliders) {
+        if (slider.setting == setting) {
+            return append_slider(screen, &slider);
+        }
+    }
+    return 0;
+}
+
+static int append_switch(void *screen, int id, int enabled) {
+    return options_append_switch_row(screen, &switches, rows, id, enabled, nullptr);
+}
+
+static int append_switch(void *screen, int id, VideoSetting setting) {
+    return append_switch(screen, id, video_settings_get(setting));
+}
+
+static int append_screen_rows(void *screen) {
+    for (unsigned index = 0; index < screen_row_count; index++) {
+        reinterpret_cast<void (*)(void *, const UiShared *)>(SEAM_OptionsVector_push)(rows, &screen_rows[index]);
+    }
+    return append_slider(screen, VIDEO_CHAT_SIZE);
+}
+
+static int append_world_rows(void *screen) {
+    void *options = (reinterpret_cast<void *(*)(void *)>(SEAM_MinecraftGame_getOptions))(ui_screen_game(screen));
+    const int leaves = options && (static_cast<const OptionsView *>(options))->transparent_leaves != 0;
+    return append_switch(screen, VIDEO_LEAVES_ID, leaves) &&
+           append_switch(screen, VIDEO_LIGHTING_ID, VIDEO_SMOOTH_LIGHTING) &&
+           append_switch(screen, VIDEO_DYNAMIC_LIGHTS_ID, VIDEO_DYNAMIC_LIGHTS) &&
+           append_slider(screen, VIDEO_CLOUDS) && append_slider(screen, VIDEO_WEATHER) &&
+           append_switch(screen, VIDEO_FOG_ID, fog_control_enabled()) &&
+           append_switch(screen, VIDEO_DROPPED_ITEMS_ID, VIDEO_3D_DROPPED_ITEMS) &&
+           append_switch(screen, VIDEO_PNG_SKINS_ID, VIDEO_PNG_SKINS);
+}
+
+static int append_detail_rows(void *screen) {
+    return append_slider(screen, VIDEO_MIPMAP_LEVELS) && append_slider(screen, VIDEO_PARTICLES) &&
+           append_slider(screen, VIDEO_PARTICLE_DISTANCE) && append_slider(screen, VIDEO_ENTITY_DISTANCE);
+}
+
+static int append_performance_rows(void *screen) {
+    return append_slider(screen, VIDEO_MAX_FRAMERATE) &&
+           append_switch(screen, VIDEO_MEMORY_GUARD_ID, VIDEO_MEMORY_GUARD) &&
+           append_switch(screen, VIDEO_DRAWING_ID, VIDEO_FAST_CHUNK_DRAWING) &&
+           append_switch(screen, VIDEO_LEAF_FACES_ID, VIDEO_LEAF_FACE_CULLING) &&
+           append_switch(screen, VIDEO_SOLID_LEAVES_ID, VIDEO_SOLID_FAR_LEAVES) &&
+           append_switch(screen, VIDEO_MOBS_ID, VIDEO_FAST_MOB_SETUP) &&
+           append_switch(screen, VIDEO_STRUCTURES_ID, VIDEO_FAST_STRUCTURE_SEARCH) &&
+           append_switch(screen, VIDEO_MAPS_ID, VIDEO_FAST_MAP_SAVING) &&
+           append_switch(screen, VIDEO_WORLD_EXIT_ID, VIDEO_FAST_WORLD_EXIT) &&
+           append_switch(screen, VIDEO_LEAVE_WRITES_ID, VIDEO_SKIP_LEAVE_WRITES) &&
+           append_switch(screen, VIDEO_LOOT_TABLES_ID, VIDEO_KEEP_LOOT_TABLES);
+}
+
+/* "+ World" while closed, "- World" while open */
+void video_options_ui_relocalize() {
+    for (unsigned group = 0; owner && group < GROUP_COUNT; group++) {
+        const int id = VIDEO_GROUP_ID + static_cast<int>(group);
+        const UiControlSpec *spec = ui_controls_spec(&switches, id);
+        void *button = ui_controls_find(&switches, id);
+        if (!spec || !button) {
+            continue;
+        }
+        char label[96] = {open_groups & 1u << group ? '-' : '+', ' '};
+        ui_localized_label(label + 2, sizeof(label) - 2, spec->label_key, spec->label_text);
+        ui_button_set_label(button, label);
+    }
+}
+
 static int append_rows(void *screen) {
     switches.specs = switch_specs;
     switches.spec_count = sizeof(switch_specs) / sizeof(switch_specs[0]);
@@ -423,63 +516,20 @@ static int append_rows(void *screen) {
     if (ui_controls_build(screen, &switches) < 0) {
         return 0;
     }
-    void *options = (reinterpret_cast<void *(*)(void *)>(SEAM_MinecraftGame_getOptions))(ui_screen_game(screen));
-    int leaves = options && (static_cast<const OptionsView *>(options))->transparent_leaves != 0;
-    if (!options_append_switch_row(screen, &switches, rows, VIDEO_LEAVES_ID, leaves, nullptr) ||
-        !options_append_switch_row(screen, &switches, rows, VIDEO_LIGHTING_ID,
-                                   video_settings_get(VIDEO_SMOOTH_LIGHTING), nullptr) ||
-        !options_append_switch_row(screen, &switches, rows, VIDEO_PNG_SKINS_ID, video_settings_get(VIDEO_PNG_SKINS),
-                                   nullptr) ||
-        !append_slider(screen, &sliders[0]) ||
-        !append_slider(screen, &sliders[1]) ||
-        !options_append_switch_row(screen, &switches, rows, VIDEO_DYNAMIC_LIGHTS_ID,
-                                   video_settings_get(VIDEO_DYNAMIC_LIGHTS), nullptr) ||
-        !append_slider(screen, &sliders[2]) ||
-        !options_append_switch_row(screen, &switches, rows, VIDEO_ADVANCED_ID, video_settings_get(VIDEO_ADVANCED),
-                                   nullptr)) {
-        return 0;
-    }
-    if (!video_settings_get(VIDEO_ADVANCED)) {
-        return 1;
-    }
-    for (const auto &row : advanced_native_rows) {
-        reinterpret_cast<void (*)(void *, const UiShared *)>(SEAM_OptionsVector_push)(rows, &row);
-    }
-    if (!options_append_switch_row(screen, &switches, rows, VIDEO_STRUCTURES_ID,
-                                   video_settings_get(VIDEO_FAST_STRUCTURE_SEARCH), nullptr)) {
-        return 0;
-    }
-    if (!options_append_switch_row(screen, &switches, rows, VIDEO_DROPPED_ITEMS_ID,
-                                   video_settings_get(VIDEO_3D_DROPPED_ITEMS), nullptr) ||
-        !options_append_switch_row(screen, &switches, rows, VIDEO_LEAF_FACES_ID,
-                                   video_settings_get(VIDEO_LEAF_FACE_CULLING), nullptr) ||
-        !options_append_switch_row(screen, &switches, rows, VIDEO_SOLID_LEAVES_ID,
-                                   video_settings_get(VIDEO_SOLID_FAR_LEAVES), nullptr) ||
-        !options_append_switch_row(screen, &switches, rows, VIDEO_MOBS_ID,
-                                   video_settings_get(VIDEO_FAST_MOB_SETUP), nullptr) ||
-        !options_append_switch_row(screen, &switches, rows, VIDEO_FOG_ID, fog_control_enabled(), nullptr) ||
-        !options_append_switch_row(screen, &switches, rows, VIDEO_MAPS_ID,
-                                   video_settings_get(VIDEO_FAST_MAP_SAVING), nullptr) ||
-        !options_append_switch_row(screen, &switches, rows, VIDEO_DRAWING_ID,
-                                   video_settings_get(VIDEO_FAST_CHUNK_DRAWING), nullptr) ||
-        !options_append_switch_row(screen, &switches, rows, VIDEO_WORLD_EXIT_ID,
-                                   video_settings_get(VIDEO_FAST_WORLD_EXIT), nullptr) ||
-        !options_append_switch_row(screen, &switches, rows, VIDEO_MEMORY_GUARD_ID,
-                                   video_settings_get(VIDEO_MEMORY_GUARD), nullptr)) {
-        return 0;
-    }
-    if (!options_append_switch_row(screen, &switches, rows, VIDEO_LEAVE_WRITES_ID,
-                                   video_settings_get(VIDEO_SKIP_LEAVE_WRITES), nullptr)) {
-        return 0;
-    }
-    for (unsigned index = BASIC_SLIDERS; index < sizeof(sliders) / sizeof(sliders[0]); index++) {
-        if (!append_slider(screen, &sliders[index])) {
+    video_options_ui_relocalize();
+    static int (*const append_group[GROUP_COUNT])(void *) = {append_screen_rows, append_world_rows, append_detail_rows,
+                                                             append_performance_rows};
+    for (unsigned group = 0; group < GROUP_COUNT; group++) {
+        if (!options_append_unlabeled_control_row(&switches, rows, VIDEO_GROUP_ID + static_cast<int>(group), nullptr)) {
             return 0;
         }
-    }
-    if (!options_append_switch_row(screen, &switches, rows, VIDEO_LOOT_TABLES_ID,
-                                   video_settings_get(VIDEO_KEEP_LOOT_TABLES), nullptr)) {
-        return 0;
+        const int first = static_cast<int>(rows->end - rows->begin);
+        if (open_groups & 1u << group && !append_group[group](screen)) {
+            return 0;
+        }
+        for (UiShared *row = rows->begin + first; row < rows->end; row++) {
+            ui_option_row_set_indent(row->object, GROUP_INDENT);
+        }
     }
     return 1;
 }
@@ -507,19 +557,20 @@ void video_options_ui_destroy(void *screen) {
         *static_cast<const void **>(screen) = input_vtable.source_entries;
         ui_native_vtable_destroy(&input_vtable);
     }
-    for (auto &row : advanced_native_rows) {
+    for (auto &row : screen_rows) {
         ui_shared_release(&row);
     }
+    screen_row_count = 0;
     owner = nullptr;
     rows = nullptr;
     rebuild_pending = 0;
     reveal_pending = 0;
 }
 
-/* GUI Layout: a dropdown row kept with the base rows, so the Advanced rebuild leaves it alone */
+/* GUI Layout: a dropdown row kept for the whole life of the screen, opening a group does not remake it */
 static int insert_gui_row(void *screen, UiSharedVector *graphics, void *before_row) {
     UiShared row{};
-    if (!ui_dropdown_create(screen, VIDEO_GUI_ID, 0, 0, 240, 24, &gui_options, &gui_control)) {
+    if (!ui_dropdown_create(screen, VIDEO_GUI_ID, 0, 0, GROUP_WIDTH - GROUP_INDENT, 24, &gui_options, &gui_control)) {
         return 0;
     }
     ui_screen_remove_button(screen, gui_control.object);
@@ -561,14 +612,14 @@ int video_options_ui_build(void *screen, UiSharedVector *graphics, void *before_
     }
     owner = screen;
     rows = graphics;
-    for (unsigned i = 0; i < 2; ++i) {
-        advanced_native_rows[i] = graphics->begin[i + 1];
-    }
-    for (UiShared *row = graphics->begin + 3; row < graphics->end; ++row) {
-        row[-2] = *row;
-    }
-    graphics->end -= 2;
+    /* the last two rows are Hide GUI and Hide Hand, GUI Layout goes between them. all three move into a group */
+    const unsigned native_count = static_cast<unsigned>(graphics->end - graphics->begin) - 2;
     insert_gui_row(screen, graphics, before_row);
+    screen_row_count = static_cast<unsigned>(graphics->end - graphics->begin) - native_count;
+    for (unsigned index = 0; index < screen_row_count; index++) {
+        screen_rows[index] = graphics->begin[native_count + index];
+    }
+    graphics->end -= screen_row_count;
     base_count = static_cast<unsigned>(graphics->end - graphics->begin);
     if (!append_rows(screen)) {
         discard_rows();
