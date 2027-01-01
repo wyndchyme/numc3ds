@@ -4,6 +4,7 @@
 #include "../../seams.h"
 #include "../../runtime/auxiliary_workers.h"
 #include "../../opt/levelgen/structure_test_fast.h"
+#include "../../render/block_edit_schedule.h"
 #include "../../util/math_util.h"
 #include "chunk_build_order_policy.h"
 #include "level_chunk_builder_data.h"
@@ -549,6 +550,7 @@ static void center_view(void *view, const float *position, float minimum_distanc
 }
 
 static void destruct_view(void *view) {
+    block_edit_schedule_release_player_source(view);
     ObservedView **link = &observed_views;
     while (*link && (*link)->view != view) {
         link = &(*link)->next;
@@ -569,6 +571,7 @@ static void destruct_view(void *view) {
 static void remove_listener_and_release_dimension(void *level, void *dimension) {
     chunk_preparation_progress_release_dimension(dimension);
     release_dimension(dimension);
+    block_edit_schedule_release_dimension(dimension);
     structure_test_fast_reset();
     reinterpret_cast<void (*)(void *, void *)>(SEAM_Level_removeBlockSourceListener)(level, dimension);
 }

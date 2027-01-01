@@ -2364,6 +2364,7 @@
 #define SEAM_Level_tickPlayers_moveView 0x008CD714u
 #define SEAM_Level_tickPlayers_tickWorld 0x008CD6E0u
 #define SEAM_PlayerChunkSource_vtable 0x009B8008u
+#define SEAM_ChunkViewSource_vtable 0x009AE90Cu /* the chunks around one section, for building its mesh */
 #define SEAM_PlayerChunkSource_constructor 0x00374224u /* : player, parent source, block radius */
 #define SEAM_PlayerChunkSource_setRadius 0x00374178u   /* : updates radius and recenters the view */
 #define SEAM_PlayerChunkSource_pendingRequestHook 0x0014AB8Cu
