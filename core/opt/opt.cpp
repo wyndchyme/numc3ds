@@ -60,6 +60,7 @@
 #include "fs/directory_size_fast.h"
 #include "fs/romfs_table_cache.h"
 #include "world/loot_table_fast.h"
+#include "world/tick_lookups_fast.h"
 
 #include "entity/entity_fast.h"
 #include "entity/entity_loading_preloads.h"
@@ -246,6 +247,9 @@ int opt_install_hooks() {
         return r;
     }
     if ((r = entity_definition_merge_install())) {
+        return r;
+    }
+    if ((r = tick_lookups_fast_install())) {
         return r;
     }
     if ((r = entity_fast_install_hooks())) {

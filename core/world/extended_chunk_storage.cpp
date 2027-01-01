@@ -1,4 +1,6 @@
 #include "extended_chunk_storage.h"
+#include "../util/math_util.h"
+#include "chunk/chunk_grid.h"
 #include "chunk/level_chunk_storage.h"
 #include "chunk/level_chunk_dirty.h"
 #include "chunk/level_chunk_blocks.h"
@@ -65,6 +67,13 @@ static void on_generate_unloaded_chunk_aabb(void *bs, const float *aabb, void *o
     if (aabb[0] < -32000000.0f || aabb[0] > 32000000.0f || aabb[3] < -32000000.0f || aabb[3] > 32000000.0f ||
         aabb[2] < -32000000.0f || aabb[2] > 32000000.0f || aabb[5] < -32000000.0f || aabb[5] > 32000000.0f ||
         (aabb[3] - aabb[0]) > 512.0f || (aabb[5] - aabb[2]) > 512.0f || aabb[3] < aabb[0] || aabb[5] < aabb[2]) {
+        return;
+    }
+    /* Every mob that moves asks this. It adds a box for each missing chunk from 16 blocks before to 32 behind, usually none.
+       The game looks up 16 chunks to find out, and forgets the one the mob is in. Its BlockPos(Vec3) is patched to round down. */
+    const ChunkGridView *grid = chunk_grid_of(bs);
+    if (grid && chunk_grid_all_loaded(grid, (fast_floor(aabb[0]) - 16) >> 4, (fast_floor(aabb[2]) - 16) >> 4,
+                                      (fast_floor(aabb[3]) + 32) >> 4, (fast_floor(aabb[5]) + 32) >> 4)) {
         return;
     }
     reinterpret_cast<GenerateUnloadedChunkAABBFn>(gen_unloaded_aabb_hook.trampoline)(bs, aabb, out_vec);

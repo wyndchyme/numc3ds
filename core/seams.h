@@ -400,6 +400,10 @@
 #define SEAM_Level_liveLightningTime 0x13C  /* Level+0x13C i32 */
 
 #define SEAM_GameRules_getBool 0x0073D1F8u
+/* map<gstd::string, T>::find(result, map, name) */
+#define SEAM_GameRuleMap_find 0x0084C224u
+#define SEAM_AttributeMap_find 0x008436A4u
+#define SEAM_PlayerChunkSource_getExistingChunk 0x002C0FC8u
 #define SEAM_GameRule_getBool 0x00732FA4u
 #define SEAM_GameRule_setBool 0x006511E8u
 #define SEAM_GameRule_setInt 0x00651184u
